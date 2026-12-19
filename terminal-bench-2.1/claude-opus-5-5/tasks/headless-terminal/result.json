@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "33a9a48f-3e5e-403d-b58c-dd49460116d3",
+  "task_name": "terminal-bench/headless-terminal",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "headless-terminal",
+    "ref": "sha256:203953871ebdae4efbf163af9499849368dab5e219b70d447e5ee9701ad382d9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d1324ce5d4734d79b4569b569d2aa826dbfce6eadc6ac406f137d21446ac8d1a",
+  "started_at": "2026-12-19T11:57:31.518031Z",
+  "finished_at": "2026-12-19T11:58:33.014807Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 5566,
+    "cached_tokens": 3479,
+    "output_tokens": 1767,
+    "turn1_input_tokens": 1167,
+    "cost_usd": 0.0465,
+    "elapsed_s": 22.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

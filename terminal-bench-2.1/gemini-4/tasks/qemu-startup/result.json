@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "ce9e8c4b-b2fd-411b-a6c1-74c773ee6c64",
+  "task_name": "terminal-bench/qemu-startup",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "qemu-startup",
+    "ref": "sha256:8e58263747da7dc688ad470688fb72825c4ba2c1c40443fa0f52963645bbd999"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "bd03967ee678917f663b6e6b6957432d5cc136a01693275ba26519e38b7821dc",
+  "started_at": "2026-12-18T14:10:04.238920Z",
+  "finished_at": "2026-12-18T14:14:25.969909Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 38638,
+    "cached_tokens": 11678,
+    "output_tokens": 5179,
+    "turn1_input_tokens": 512,
+    "cost_usd": 0.0802,
+    "elapsed_s": 243.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "01a643df-1b02-461b-80c4-79fb304508db",
+  "task_name": "terminal-bench/multi-source-data-merger",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "multi-source-data-merger",
+    "ref": "sha256:70367c38732e1beda7b229968a48d60242277c2fa4db91339c3f064c4c230d49"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "33fa3b988ff60ec62b6ce40ee455208cb083ac1ac46ddc5247e954c88b9d5e8e",
+  "started_at": "2026-12-18T13:54:31.802820Z",
+  "finished_at": "2026-12-18T13:55:53.782306Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 9013,
+    "cached_tokens": 0,
+    "output_tokens": 2679,
+    "turn1_input_tokens": 947,
+    "cost_usd": 0.0337,
+    "elapsed_s": 23.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

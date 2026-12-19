@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1cb7df81-9077-4615-86bb-d44fc2cf07e0",
+  "task_name": "terminal-bench/mteb-leaderboard",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mteb-leaderboard",
+    "ref": "sha256:484f6d7008a05b5b8640fc6618a384b8c9447cd76f85416c8a595028d29bff9c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f4c2fa1f189121ba4a0f654a270b92bfa2dad319c3315d89184f71c5c346a497",
+  "started_at": "2026-12-18T13:51:59.413245Z",
+  "finished_at": "2026-12-18T13:59:12.572549Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 69045,
+    "cached_tokens": 39685,
+    "output_tokens": 3667,
+    "turn1_input_tokens": 531,
+    "cost_usd": 0.0745,
+    "elapsed_s": 364.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "ab89b5fe-4db6-41f8-8886-88579e3cfdf3",
+  "task_name": "terminal-bench/fix-ocaml-gc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "fix-ocaml-gc",
+    "ref": "sha256:2031f3d5224b891fe443a31526b569eb756be2f88b663cb025448af9c4f97e2c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "811cace6625023ba2bed90b8a07aa23affc6bebf77e8e5870f6c8c61e5107ae2",
+  "started_at": "2026-12-18T12:52:28.651008Z",
+  "finished_at": "2026-12-18T13:18:55.524158Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 159246,
+    "cached_tokens": 112999,
+    "output_tokens": 3222,
+    "turn1_input_tokens": 522,
+    "cost_usd": 0.102,
+    "elapsed_s": 883.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

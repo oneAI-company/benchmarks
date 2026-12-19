@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "92696ae0-b29a-451d-8cc4-20710442e90f",
+  "task_name": "terminal-bench/large-scale-text-editing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "large-scale-text-editing",
+    "ref": "sha256:1f1cddc3df15e452fe2d3c6928f6b1e5b5330a7ae67cab373a0d089ea7d334a2"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e2851ab29f9dc799ae4ba2ad8f7495ccd1625476a3954dde8cec09771e41208a",
+  "started_at": "2026-12-19T12:25:18.597802Z",
+  "finished_at": "2026-12-19T12:27:13.594594Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 5238,
+    "cached_tokens": 3936,
+    "output_tokens": 727,
+    "turn1_input_tokens": 1380,
+    "cost_usd": 0.0219,
+    "elapsed_s": 41.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

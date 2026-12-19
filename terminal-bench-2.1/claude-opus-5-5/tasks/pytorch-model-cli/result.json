@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "dff8f124-5b76-4141-bd91-35e48c0ac299",
+  "task_name": "terminal-bench/pytorch-model-cli",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "pytorch-model-cli",
+    "ref": "sha256:6f11544dcc81a380dc4611902961f5520259c462d9fceb413419d66ab9a96c79"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e8438573f503c2d98ad71905862638bfa485470010d15d5b092821e0096b9daa",
+  "started_at": "2026-12-19T12:57:54.980045Z",
+  "finished_at": "2026-12-19T13:00:51.405159Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 27165,
+    "cached_tokens": 23351,
+    "output_tokens": 2298,
+    "turn1_input_tokens": 1071,
+    "cost_usd": 0.0697,
+    "elapsed_s": 52.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

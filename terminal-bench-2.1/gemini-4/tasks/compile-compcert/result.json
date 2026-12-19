@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "89da90d3-03f7-400b-beec-bcd8a6054045",
+  "task_name": "terminal-bench/compile-compcert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "compile-compcert",
+    "ref": "sha256:22bde2a73d62fa46f5ab96f710561a72e8d1aa4266f008605a17f174622ad785"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "48aa77171fd532f9c3ccf3d19c90f9585c84e800340f3b4e2b9536ea9e73d989",
+  "started_at": "2026-12-18T11:51:07.416883Z",
+  "finished_at": "2026-12-18T12:12:44.439224Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 153785,
+    "cached_tokens": 102361,
+    "output_tokens": 3429,
+    "turn1_input_tokens": 500,
+    "cost_usd": 0.1105,
+    "elapsed_s": 1267.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

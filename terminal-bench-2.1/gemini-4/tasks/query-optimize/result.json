@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "9a92f665-eb8a-4c03-8e60-733512f9420b",
+  "task_name": "terminal-bench/query-optimize",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "query-optimize",
+    "ref": "sha256:169496ea6843cb403b0860132675baf7aa0df0ac8b86221068e27d86395260f4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "593405b6a2f6970f0f4c2ca2aff455a3b32bce3eecf8b506cfeeb0fe93b14838",
+  "started_at": "2026-12-18T14:10:30.446986Z",
+  "finished_at": "2026-12-18T14:30:57.251329Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 14065,
+    "cached_tokens": 2441,
+    "output_tokens": 3387,
+    "turn1_input_tokens": 565,
+    "cost_usd": 0.043,
+    "elapsed_s": 78.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

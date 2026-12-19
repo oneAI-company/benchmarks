@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7eb06151-fec7-4d2a-92cd-497ec3b43347",
+  "task_name": "terminal-bench/hf-model-inference",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "hf-model-inference",
+    "ref": "sha256:01370f37e61286f920dfca1e471496640ebcc8d06e1cc48d874c790715dbd4ad"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "66ef04e259d5846b2106181c2a22bc1bbc391421a9fd9bf070e7320b022ae256",
+  "started_at": "2026-12-18T13:19:10.808175Z",
+  "finished_at": "2026-12-18T13:20:31.647305Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 7000,
+    "cached_tokens": 0,
+    "output_tokens": 1892,
+    "turn1_input_tokens": 755,
+    "cost_usd": 0.0247,
+    "elapsed_s": 36.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

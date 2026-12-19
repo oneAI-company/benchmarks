@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "5a4305a3-643b-490a-9c3f-90c6609058d9",
+  "task_name": "terminal-bench/sqlite-with-gcov",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sqlite-with-gcov",
+    "ref": "sha256:9f9bd57fbf9f4831e9031755e83aea6b9d60d2b2d54e8a12d48cff4dca3c231d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "243352f9b742b39a4a21fe51a1d88c04cc45ede977e83cc968c9becfaf3f1de2",
+  "started_at": "2026-12-19T14:27:59.330138Z",
+  "finished_at": "2026-12-19T14:29:22.198891Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 7841,
+    "cached_tokens": 6273,
+    "output_tokens": 1010,
+    "turn1_input_tokens": 1003,
+    "cost_usd": 0.0293,
+    "elapsed_s": 53.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "70c10321-85e4-4b4c-ab39-99a76b94a762",
+  "task_name": "terminal-bench/largest-eigenval",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "largest-eigenval",
+    "ref": "sha256:1b6f17c344d23e97435ba3fa93400d141f6bb7763ed2014fab418830983791b3"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "40a3fe4b82d167abbf65fe4a3d86be67c1f06ed141b5cf7662b6b2391dc06313",
+  "started_at": "2026-12-19T12:25:12.473466Z",
+  "finished_at": "2026-12-19T12:25:44.281082Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 7087,
+    "cached_tokens": 4657,
+    "output_tokens": 980,
+    "turn1_input_tokens": 1170,
+    "cost_usd": 0.0327,
+    "elapsed_s": 10.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

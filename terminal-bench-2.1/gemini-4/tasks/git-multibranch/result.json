@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "04d26181-c77e-43c7-b8f0-83708d010807",
+  "task_name": "terminal-bench/git-multibranch",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-multibranch",
+    "ref": "sha256:7759a92a373c967dd31535975bad8659410644025673fe62385444fd2605c5fa"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "abe8a7f8f9dcb0e2170740e4735559b368cecd925ddee09c9ed81a7c67dce90a",
+  "started_at": "2026-12-18T13:22:19.972567Z",
+  "finished_at": "2026-12-18T13:25:08.808112Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 10459,
+    "cached_tokens": 0,
+    "output_tokens": 3527,
+    "turn1_input_tokens": 695,
+    "cost_usd": 0.0422,
+    "elapsed_s": 45.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

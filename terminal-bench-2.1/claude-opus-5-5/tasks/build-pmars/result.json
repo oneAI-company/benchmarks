@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "fcf532ed-4137-4ced-9573-093b9b68f23c",
+  "task_name": "terminal-bench/build-pmars",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "build-pmars",
+    "ref": "sha256:63f0449b276f081986740c941ea9372068b310a02b062c1e5e3400f575241893"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d8b362b978357ecfe110604103166aeb7c1379bf97da88fd66ea200db54c6a37",
+  "started_at": "2026-12-19T10:11:22.023189Z",
+  "finished_at": "2026-12-19T10:12:25.838922Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 9538,
+    "cached_tokens": 7671,
+    "output_tokens": 1012,
+    "turn1_input_tokens": 1131,
+    "cost_usd": 0.0311,
+    "elapsed_s": 34.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "d0b77d47-e451-45ce-82a8-6b8e99e66926",
+  "task_name": "terminal-bench/qemu-alpine-ssh",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "qemu-alpine-ssh",
+    "ref": "sha256:60b7050b0e0aa51641208cf65766743d340e59575db2c4d2f8628240846c2a28"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "48bb495efc325f96892d45c341d8997c4a13b71bbe7051119f28dcaa7970df4f",
+  "started_at": "2026-12-19T13:04:51.220470Z",
+  "finished_at": "2026-12-19T13:07:42.666109Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 9372,
+    "cached_tokens": 7170,
+    "output_tokens": 1133,
+    "turn1_input_tokens": 1013,
+    "cost_usd": 0.0351,
+    "elapsed_s": 123.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

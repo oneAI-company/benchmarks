@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "d21c6b5d-82de-4c9c-b582-65db27bf92c0",
+  "task_name": "terminal-bench/modernize-scientific-stack",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "modernize-scientific-stack",
+    "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8b7ed959204af91e65a1c364773fce48530405fa42083e2e77037ecf028cddf7",
+  "started_at": "2026-12-18T13:55:37.061017Z",
+  "finished_at": "2026-12-18T13:56:35.538665Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 6801,
+    "cached_tokens": 0,
+    "output_tokens": 1001,
+    "turn1_input_tokens": 737,
+    "cost_usd": 0.0177,
+    "elapsed_s": 13.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

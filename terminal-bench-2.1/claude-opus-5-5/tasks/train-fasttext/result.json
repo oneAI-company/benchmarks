@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b0ae08ea-9ec3-4856-bee6-344b7d114e2c",
+  "task_name": "terminal-bench/train-fasttext",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "train-fasttext",
+    "ref": "sha256:460fc0818971ec83545a76805267b65459128fad52e68c26a199a0d74022badb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f521c0d2f312c54d2ba22574c94cfe2e646969cc744974ab9faf68aead2bc1b2",
+  "started_at": "2026-12-19T14:24:22.010086Z",
+  "finished_at": "2026-12-19T14:36:05.699307Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 48020,
+    "cached_tokens": 43149,
+    "output_tokens": 2706,
+    "turn1_input_tokens": 997,
+    "cost_usd": 0.0871,
+    "elapsed_s": 628.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

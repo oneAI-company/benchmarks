@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7ce3d431-1cb1-480f-8cde-c5d6403bcfeb",
+  "task_name": "terminal-bench/sqlite-with-gcov",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sqlite-with-gcov",
+    "ref": "sha256:9f9bd57fbf9f4831e9031755e83aea6b9d60d2b2d54e8a12d48cff4dca3c231d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "243352f9b742b39a4a21fe51a1d88c04cc45ede977e83cc968c9becfaf3f1de2",
+  "started_at": "2026-12-18T14:35:46.923926Z",
+  "finished_at": "2026-12-18T14:39:40.394117Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 24995,
+    "cached_tokens": 0,
+    "output_tokens": 990,
+    "turn1_input_tokens": 483,
+    "cost_usd": 0.0449,
+    "elapsed_s": 202.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

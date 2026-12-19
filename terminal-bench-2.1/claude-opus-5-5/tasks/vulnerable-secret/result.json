@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "dbbed3b8-ba3a-4f37-9e96-41f63645a88e",
+  "task_name": "terminal-bench/vulnerable-secret",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "vulnerable-secret",
+    "ref": "sha256:d76dfa9e256487c5542905b892156f694137aeef784e1abf3f41e15a8c946eac"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "08ff9cb3cd416576bed330e9b92191ce0acbf5322f64714b6955ea6638361256",
+  "started_at": "2026-12-19T14:36:20.861668Z",
+  "finished_at": "2026-12-19T14:37:07.087076Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 1036,
+    "cached_tokens": 836,
+    "output_tokens": 0,
+    "turn1_input_tokens": 1036,
+    "cost_usd": 0.0012,
+    "elapsed_s": 1.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

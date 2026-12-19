@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2bdc62ff-6e7f-4ab0-9810-c3b032b66ebd",
+  "task_name": "terminal-bench/gcode-to-text",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "gcode-to-text",
+    "ref": "sha256:7dd2af04820e71ecaba96bc493cbffa16317e96816c6c8003385c034adf6c23b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0ce9e2f5430d6cad157437ae0fc23f581c3f6ce3ee3eb9233484a554011557ed",
+  "started_at": "2026-12-18T12:52:28.663906Z",
+  "finished_at": "2026-12-18T12:53:34.669762Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 18986,
+    "cached_tokens": 0,
+    "output_tokens": 2545,
+    "turn1_input_tokens": 485,
+    "cost_usd": 0.0476,
+    "elapsed_s": 29.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

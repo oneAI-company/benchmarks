@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "634b171d-58ee-46c7-9165-9f062ab020ac",
+  "task_name": "terminal-bench/db-wal-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "db-wal-recovery",
+    "ref": "sha256:07e9193513bfce038b9f9d84962ecc85683eee0a642d14ee6fb7104b086ddab4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c18abdc4fdc3a01bf374c55a9700708fe6a9662077d29db81abb692f0a3c5f6f",
+  "started_at": "2026-12-18T12:14:00.906268Z",
+  "finished_at": "2026-12-18T12:15:18.020325Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 5886,
+    "cached_tokens": 0,
+    "output_tokens": 1405,
+    "turn1_input_tokens": 617,
+    "cost_usd": 0.0194,
+    "elapsed_s": 38.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "01fd65bf-a6db-43a9-bd79-20eb1575d371",
+  "task_name": "terminal-bench/bn-fit-modify",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "bn-fit-modify",
+    "ref": "sha256:b5f9644970c17ad9ddb46b7266f7bcd87c761d77d7e6f55d7cfe7284d5ff66e9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "de87a0c253c75b7dfbc68a2fcf120d5bd77b1df632c7469e3d0a3b74321d26c2",
+  "started_at": "2026-12-18T11:03:50.741681Z",
+  "finished_at": "2026-12-18T11:05:18.968385Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 16134,
+    "cached_tokens": 0,
+    "output_tokens": 3978,
+    "turn1_input_tokens": 769,
+    "cost_usd": 0.0541,
+    "elapsed_s": 36.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a3612ae2-1419-45da-9f3b-c5aa443c9e13",
+  "task_name": "terminal-bench/regex-log",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "regex-log",
+    "ref": "sha256:802c16cfd132e6c457529cb864be5a757c1b23b6cadc57f2d01983cb0110292a"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "31dc6115c061b96539a5287090ce41a7a89d3201c291b9b843bd70e416f35c39",
+  "started_at": "2026-12-19T13:38:04.804369Z",
+  "finished_at": "2026-12-19T13:39:03.883995Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 3129,
+    "cached_tokens": 2102,
+    "output_tokens": 1286,
+    "turn1_input_tokens": 1270,
+    "cost_usd": 0.0313,
+    "elapsed_s": 11.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

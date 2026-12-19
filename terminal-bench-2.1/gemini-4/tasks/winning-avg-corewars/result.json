@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2354a09b-88cc-4248-b382-02d805d4a566",
+  "task_name": "terminal-bench/winning-avg-corewars",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "winning-avg-corewars",
+    "ref": "sha256:a9f2c630fb7d656e96f3a42ade600a8abcb500631d153d62d5ceb2df073bc256"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "ef26211fb0bfc03ae2fddb937acce4df425861a40090d627a267edb3fb15e356",
+  "started_at": "2026-12-18T14:54:10.333829Z",
+  "finished_at": "2026-12-18T15:04:02.903166Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 460887,
+    "cached_tokens": 389420,
+    "output_tokens": 38114,
+    "turn1_input_tokens": 732,
+    "cost_usd": 0.8459,
+    "elapsed_s": 558.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

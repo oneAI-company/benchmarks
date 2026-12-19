@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "6f6702a7-62b1-43e7-bde8-e87d1bed8460",
+  "task_name": "terminal-bench/mcmc-sampling-stan",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mcmc-sampling-stan",
+    "ref": "sha256:443cd2b94ed797944793e97a56527a5dc0f8ad40f78ed418fe1b2e367cf22546"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "6fdb210250c823349d76470d9e3239817fae480378dafe759fd1867346d347cf",
+  "started_at": "2026-12-18T13:25:57.821689Z",
+  "finished_at": "2026-12-18T13:51:45.580522Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 145437,
+    "cached_tokens": 95978,
+    "output_tokens": 4425,
+    "turn1_input_tokens": 802,
+    "cost_usd": 0.1146,
+    "elapsed_s": 1325.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "8f34c392-7610-4da8-9e7e-463f30ee1c5d",
+  "task_name": "terminal-bench/openssl-selfsigned-cert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "openssl-selfsigned-cert",
+    "ref": "sha256:d4afa2bd2a9ba1420db8d6cfde42ffdb4873ae2d955c35014e8da94444c83302"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "2b70d5535b5873f644fad37b76dbef86a1e42162e018c7bc06316e5e2521929a",
+  "started_at": "2026-12-19T12:53:50.593609Z",
+  "finished_at": "2026-12-19T12:54:39.024279Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 4248,
+    "cached_tokens": 2241,
+    "output_tokens": 1260,
+    "turn1_input_tokens": 1409,
+    "cost_usd": 0.0357,
+    "elapsed_s": 10.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

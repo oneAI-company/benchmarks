@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "dcc6894c-dc4a-4d98-a772-75afb8c21c9a",
+  "task_name": "terminal-bench/torch-pipeline-parallelism",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "torch-pipeline-parallelism",
+    "ref": "sha256:db605337c749a872cea7b5b413429b3915bb4c3efe0f7875f0c46ce81bd8c4fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "31e565558cd22598a3c2069f771d9d0eee26fb843b77f7b03e00ad4c336fbce9",
+  "started_at": "2026-12-18T14:50:58.623814Z",
+  "finished_at": "2026-12-18T14:54:08.818451Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 12705,
+    "cached_tokens": 0,
+    "output_tokens": 4862,
+    "turn1_input_tokens": 857,
+    "cost_usd": 0.0556,
+    "elapsed_s": 50.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

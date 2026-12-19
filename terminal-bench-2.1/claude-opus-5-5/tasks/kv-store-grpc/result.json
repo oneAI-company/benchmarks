@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "e66c7556-1214-4133-8ed4-55d2ab2fcdc6",
+  "task_name": "terminal-bench/kv-store-grpc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "kv-store-grpc",
+    "ref": "sha256:973c5d4c111fb61a344457936f1c36400acd2d9e44389e7b319586fe23a7a307"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "901a4dd5c3078d5155043875a0d07f3583f462c73f919b52855c025e680b1edd",
+  "started_at": "2026-12-19T12:23:37.107858Z",
+  "finished_at": "2026-12-19T12:24:28.883011Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 6787,
+    "cached_tokens": 3860,
+    "output_tokens": 1565,
+    "turn1_input_tokens": 1284,
+    "cost_usd": 0.0467,
+    "elapsed_s": 23.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "721f74e5-60e7-47cf-af77-672d38d572c2",
+  "task_name": "terminal-bench/mailman",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mailman",
+    "ref": "sha256:831b3ed00807153963c05f91599443e4839099521d1d56db811c5547ab280dbe"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "ab0557da8fe78e716eecfa52622c0c3f5ae8ab68aa22dc3b532b54520b279413",
+  "started_at": "2026-12-18T13:28:21.744537Z",
+  "finished_at": "2026-12-18T13:33:45.945253Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 69154,
+    "cached_tokens": 44273,
+    "output_tokens": 3042,
+    "turn1_input_tokens": 669,
+    "cost_usd": 0.0635,
+    "elapsed_s": 188.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

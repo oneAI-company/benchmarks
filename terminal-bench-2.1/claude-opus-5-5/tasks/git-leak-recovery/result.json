@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "68fc5c6c-93fa-4846-8cc7-c95bae8dce8b",
+  "task_name": "terminal-bench/git-leak-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-leak-recovery",
+    "ref": "sha256:22a9ec10dbd4cd8b99477b70e1944103775ca41de9b9e0025ec4898cd17bd334"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "45308cc1d3e5c665486621c50d95a4789861f41066e85e572eb7ccddb7932720",
+  "started_at": "2026-12-19T11:56:52.456007Z",
+  "finished_at": "2026-12-19T11:57:31.508344Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 4742,
+    "cached_tokens": 3590,
+    "output_tokens": 668,
+    "turn1_input_tokens": 1077,
+    "cost_usd": 0.0198,
+    "elapsed_s": 8.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

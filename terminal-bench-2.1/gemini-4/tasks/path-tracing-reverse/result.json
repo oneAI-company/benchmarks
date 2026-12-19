@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "53263103-3cfe-43b3-ad94-3b60f722ba49",
+  "task_name": "terminal-bench/path-tracing-reverse",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing-reverse",
+    "ref": "sha256:035880d7ef5554b217e53a75ce5e87e43193b7a44c30ad17226a6ab10fc11a6c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0cd6d81623fa783c2f3de9aae84c270b85968dc920dc95d0ecd4ec3a890dc679",
+  "started_at": "2026-12-18T13:59:30.743170Z",
+  "finished_at": "2026-12-18T14:02:02.022800Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 776747,
+    "cached_tokens": 692020,
+    "output_tokens": 11053,
+    "turn1_input_tokens": 1552,
+    "cost_usd": 0.2619,
+    "elapsed_s": 111.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

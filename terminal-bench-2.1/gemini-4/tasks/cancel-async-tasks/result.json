@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "004b2831-5cd2-4435-a8cb-354eae50f87e",
+  "task_name": "terminal-bench/cancel-async-tasks",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "cancel-async-tasks",
+    "ref": "sha256:a3d048d351136e48070696cda8bb79660dfd74db1fea3b6da88559f0332699c1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "44b08781bbffcbff0555fafbad034389009edeb85c2f83cd10620f91aa24974f",
+  "started_at": "2026-12-18T11:00:16.468492Z",
+  "finished_at": "2026-12-18T11:02:09.777278Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 5925,
+    "cached_tokens": 0,
+    "output_tokens": 2137,
+    "turn1_input_tokens": 554,
+    "cost_usd": 0.0249,
+    "elapsed_s": 75.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

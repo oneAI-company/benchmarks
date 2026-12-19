@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0c9fdf32-c4d8-484d-af5c-5cdcd6279fc9",
+  "task_name": "terminal-bench/dna-insert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-insert",
+    "ref": "sha256:37fc023970e3464c1acc31f43e04a0b4b94758130d340788f261f00764d9e530"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ee918b8953bf437bf764153a84080475e1c2dfa18d0209cc4b19fee12ccce3c",
+  "started_at": "2026-12-18T12:12:58.440805Z",
+  "finished_at": "2026-12-18T12:14:16.496003Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 31591,
+    "cached_tokens": 14253,
+    "output_tokens": 4528,
+    "turn1_input_tokens": 678,
+    "cost_usd": 0.0611,
+    "elapsed_s": 43.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

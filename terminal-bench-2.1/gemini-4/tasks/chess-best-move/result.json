@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a717d7c5-efca-4c3c-aa95-aa5188037c39",
+  "task_name": "terminal-bench/chess-best-move",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "chess-best-move",
+    "ref": "sha256:9ab8e4b3674282e751edafbd9b5bd551fef995fd6601585a2cdb04fd70c520da"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "aeda768947080f7e68599cb77d4311f1c550fd394994b6582fd223c1a863578e",
+  "started_at": "2026-12-18T11:03:30.780682Z",
+  "finished_at": "2026-12-18T11:04:19.828667Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 6188,
+    "cached_tokens": 0,
+    "output_tokens": 1944,
+    "turn1_input_tokens": 499,
+    "cost_usd": 0.0239,
+    "elapsed_s": 15.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0744c592-89f5-42a1-8e00-1dd0ede5674b",
+  "task_name": "terminal-bench/sparql-university",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sparql-university",
+    "ref": "sha256:02aeca67b6c5b0d2d72c91ab471beb51ded6f42f0dc3dec580e20d489f09a867"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "9c12586c19816f24b248cb8843f317cfef98804c8a6f4fe3717133db79ffca25",
+  "started_at": "2026-12-18T14:36:00.913010Z",
+  "finished_at": "2026-12-18T14:37:17.542717Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 18864,
+    "cached_tokens": 7031,
+    "output_tokens": 3289,
+    "turn1_input_tokens": 727,
+    "cost_usd": 0.043,
+    "elapsed_s": 43.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

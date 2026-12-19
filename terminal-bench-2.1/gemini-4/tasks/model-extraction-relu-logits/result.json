@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "010bd39f-87f6-49ea-9059-1ca12c3cdc5e",
+  "task_name": "terminal-bench/model-extraction-relu-logits",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "model-extraction-relu-logits",
+    "ref": "sha256:1ae5045ad68b5d34c3398b612066a07c4a08b6dc330d28868ec4021e17c94b17"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8b3048320aa04676089f9240563c2d7d381be03d8810bcf5f5d336cab538f523",
+  "started_at": "2026-12-18T13:25:25.882923Z",
+  "finished_at": "2026-12-18T13:25:57.800148Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 578,
+    "cached_tokens": 0,
+    "output_tokens": 133,
+    "turn1_input_tokens": 578,
+    "cost_usd": 0.0038,
+    "elapsed_s": 5.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4bf87401-7bb4-4d0d-91ce-44cd6a248102",
+  "task_name": "terminal-bench/openssl-selfsigned-cert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "openssl-selfsigned-cert",
+    "ref": "sha256:d4afa2bd2a9ba1420db8d6cfde42ffdb4873ae2d955c35014e8da94444c83302"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "2b70d5535b5873f644fad37b76dbef86a1e42162e018c7bc06316e5e2521929a",
+  "started_at": "2026-12-18T13:51:59.367630Z",
+  "finished_at": "2026-12-18T13:53:08.189095Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 4855,
+    "cached_tokens": 0,
+    "output_tokens": 1888,
+    "turn1_input_tokens": 775,
+    "cost_usd": 0.0215,
+    "elapsed_s": 34.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "6524a550-0bd2-483f-905a-47fc55d22a2e",
+  "task_name": "terminal-bench/build-pov-ray",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "build-pov-ray",
+    "ref": "sha256:4f08dab602fe2e9e2f42051cc6aef684a88cf2822e8b499b3ca19e670759fddb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "3426fb4714b5bb0463cc30bd872712a2400b23934b135c40ef7f88b27da4cd7a",
+  "started_at": "2026-12-18T10:58:34.141185Z",
+  "finished_at": "2026-12-18T11:00:16.455127Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 75392,
+    "cached_tokens": 50166,
+    "output_tokens": 2012,
+    "turn1_input_tokens": 582,
+    "cost_usd": 0.0567,
+    "elapsed_s": 50.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

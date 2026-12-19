@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c52c21a8-2511-42d3-a3bc-1ef54c4bec49",
+  "task_name": "terminal-bench/qemu-startup",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "qemu-startup",
+    "ref": "sha256:8e58263747da7dc688ad470688fb72825c4ba2c1c40443fa0f52963645bbd999"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "bd03967ee678917f663b6e6b6957432d5cc136a01693275ba26519e38b7821dc",
+  "started_at": "2026-12-19T13:07:42.674976Z",
+  "finished_at": "2026-12-19T13:09:47.967225Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 3909,
+    "cached_tokens": 3071,
+    "output_tokens": 782,
+    "turn1_input_tokens": 1012,
+    "cost_usd": 0.0204,
+    "elapsed_s": 107.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

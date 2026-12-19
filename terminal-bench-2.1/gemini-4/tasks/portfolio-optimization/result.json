@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0083b8ce-043b-4ffd-a3ee-a3f060284689",
+  "task_name": "terminal-bench/portfolio-optimization",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "portfolio-optimization",
+    "ref": "sha256:d112f8945600f18ec47bbbe76935dc05953173cc3d0a375a7aa2712b091584e4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "43497eefff71e8fe8730c3e3e97d29cd9720123be046b9722a7c538bf8a67255",
+  "started_at": "2026-12-18T14:01:33.018823Z",
+  "finished_at": "2026-12-18T14:07:48.873742Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 26302,
+    "cached_tokens": 13274,
+    "output_tokens": 3385,
+    "turn1_input_tokens": 642,
+    "cost_usd": 0.046,
+    "elapsed_s": 179.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

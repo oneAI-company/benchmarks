@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2f5e66b4-f97e-4deb-9219-34ab41ca2c18",
+  "task_name": "terminal-bench/polyglot-rust-c",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "polyglot-rust-c",
+    "ref": "sha256:a33dc72e2278d225513c0724abe2e4539653d5ee7e4c2a90ba2d676586ba9f3d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "aabe829791a3d41a79deb775717a64fab08f286349cb07640e50dcfff6f497be",
+  "started_at": "2026-12-18T14:00:34.481929Z",
+  "finished_at": "2026-12-18T14:01:32.992622Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 4750,
+    "cached_tokens": 0,
+    "output_tokens": 2665,
+    "turn1_input_tokens": 579,
+    "cost_usd": 0.0271,
+    "elapsed_s": 15.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

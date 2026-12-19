@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3a821a5f-89e3-471c-be17-0dadcd059688",
+  "task_name": "terminal-bench/custom-memory-heap-crash",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "custom-memory-heap-crash",
+    "ref": "sha256:61e021e0304c9818a9be2c9173c8a0938ce5d136e95c5422e099f1fdb2dc080e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a0db695f342c1b72f1b3d0b6c234eb802e970c4758931355e4ceeea4c9e73c37",
+  "started_at": "2026-12-18T12:14:40.147937Z",
+  "finished_at": "2026-12-18T12:16:55.723687Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 27974,
+    "cached_tokens": 10867,
+    "output_tokens": 2469,
+    "turn1_input_tokens": 724,
+    "cost_usd": 0.045,
+    "elapsed_s": 40.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

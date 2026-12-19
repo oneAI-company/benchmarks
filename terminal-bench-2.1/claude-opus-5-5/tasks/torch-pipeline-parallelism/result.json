@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "550ccd89-87a3-4da8-8bea-1e9b23891a74",
+  "task_name": "terminal-bench/torch-pipeline-parallelism",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "torch-pipeline-parallelism",
+    "ref": "sha256:db605337c749a872cea7b5b413429b3915bb4c3efe0f7875f0c46ce81bd8c4fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "31e565558cd22598a3c2069f771d9d0eee26fb843b77f7b03e00ad4c336fbce9",
+  "started_at": "2026-12-19T14:24:22.002067Z",
+  "finished_at": "2026-12-19T14:27:36.897829Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 8767,
+    "cached_tokens": 5268,
+    "output_tokens": 2404,
+    "turn1_input_tokens": 1541,
+    "cost_usd": 0.0667,
+    "elapsed_s": 21.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

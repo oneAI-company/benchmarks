@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a2e9c121-03b5-4783-b964-794253ef9e52",
+  "task_name": "terminal-bench/git-leak-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-leak-recovery",
+    "ref": "sha256:22a9ec10dbd4cd8b99477b70e1944103775ca41de9b9e0025ec4898cd17bd334"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "45308cc1d3e5c665486621c50d95a4789861f41066e85e572eb7ccddb7932720",
+  "started_at": "2026-12-18T12:54:48.014703Z",
+  "finished_at": "2026-12-18T12:56:15.313366Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 6741,
+    "cached_tokens": 0,
+    "output_tokens": 932,
+    "turn1_input_tokens": 1551,
+    "cost_usd": 0.0171,
+    "elapsed_s": 53.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

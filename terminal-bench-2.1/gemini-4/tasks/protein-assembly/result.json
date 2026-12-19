@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b079e223-6582-45ec-85f9-35e59b46593e",
+  "task_name": "terminal-bench/protein-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "protein-assembly",
+    "ref": "sha256:c491d45acce234e1aa1d44dcc6778c55fcf875e9eb254b8dd3ae5ef58119621b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c160f31b399d5663784ac3e054e79995ca7cd28d52d60935083e9b8dafb04304",
+  "started_at": "2026-12-18T14:01:21.694630Z",
+  "finished_at": "2026-12-18T14:02:43.255385Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 52325,
+    "cached_tokens": 29590,
+    "output_tokens": 5606,
+    "turn1_input_tokens": 1063,
+    "cost_usd": 0.0784,
+    "elapsed_s": 55.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "5ccf69f2-07f1-4dff-9815-de0814d21eba",
+  "task_name": "terminal-bench/dna-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-assembly",
+    "ref": "sha256:e41a8e94d86019949b08d3b5f88a85f6d943ba0fd85d5e1d5ebb95cb8f66223f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e2acbc34aa5f20bbe3b10d2d297cdec9e6f2086c94a70068f2325e7bb7ab1212",
+  "started_at": "2026-12-18T12:12:58.395500Z",
+  "finished_at": "2026-12-18T12:15:03.984275Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 41980,
+    "cached_tokens": 21592,
+    "output_tokens": 6778,
+    "turn1_input_tokens": 887,
+    "cost_usd": 0.0831,
+    "elapsed_s": 82.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

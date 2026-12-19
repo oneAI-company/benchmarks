@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "fd56b5ad-98e6-4220-83c9-63b826bd1320",
+  "task_name": "terminal-bench/caffe-cifar-10",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "caffe-cifar-10",
+    "ref": "sha256:7b0045106d7d5af724efe96b610ba64f7893f5c88528401c573c4d47e384e2bf"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "38da84d32a37ce45b201f202f0deb320dd80b5482afbcf66ba8456c8ea814c69",
+  "started_at": "2026-12-18T10:58:34.095289Z",
+  "finished_at": "2026-12-18T11:50:47.072432Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 427217,
+    "cached_tokens": 343025,
+    "output_tokens": 6828,
+    "turn1_input_tokens": 597,
+    "cost_usd": 0.2033,
+    "elapsed_s": 3066.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "09b810da-701a-4c9f-ba0e-2a1c2c032702",
+  "task_name": "terminal-bench/configure-git-webserver",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "configure-git-webserver",
+    "ref": "sha256:e3dc712acfecdb1338a889f86c97b37422c3778351253f9aca4236e895fdb36e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "84d7c2fd653dad4307c7d2e9dd4f937ecbcd7ad4d1acf5d2b74c35166634178e",
+  "started_at": "2026-12-18T11:51:07.403741Z",
+  "finished_at": "2026-12-18T11:53:30.390637Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 16048,
+    "cached_tokens": 3944,
+    "output_tokens": 1743,
+    "turn1_input_tokens": 555,
+    "cost_usd": 0.0315,
+    "elapsed_s": 112.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

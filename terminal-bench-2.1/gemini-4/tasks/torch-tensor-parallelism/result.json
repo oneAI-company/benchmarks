@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "835d4e20-5cfc-433d-a426-ef47200f557f",
+  "task_name": "terminal-bench/torch-tensor-parallelism",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "torch-tensor-parallelism",
+    "ref": "sha256:f32ce74a5aeb6638480247ab799fe46127bbee631acdd0921b0f394ec49b3684"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d0160c1fe523063419b445f7b2974b64ff72a842ad5dc2b970d256e7629f0426",
+  "started_at": "2026-12-18T14:50:58.611975Z",
+  "finished_at": "2026-12-18T15:06:52.324177Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 8955,
+    "cached_tokens": 0,
+    "output_tokens": 3599,
+    "turn1_input_tokens": 770,
+    "cost_usd": 0.0405,
+    "elapsed_s": 32.7
+  },
+  "verifier_result": null,
+  "exception_info": {
+    "exception_type": "VerifierTimeoutError"
+  }
+}

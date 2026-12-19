@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "a537ca62-c4b2-44bb-a549-f6d91b56b840",
+  "task_name": "terminal-bench/extract-moves-from-video",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "extract-moves-from-video",
+    "ref": "sha256:168e2b9168511b8f8d32b1697f4703b08626203e7949ad396658f4bef7dee66e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5d0d37ba5e80cba32a14cf34d1252fff3ca9483d967b4ca6c96a7f4230f63c7b",
+  "started_at": "2026-12-18T12:14:16.519749Z",
+  "finished_at": "2026-12-18T12:51:44.596813Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 240523,
+    "cached_tokens": 186721,
+    "output_tokens": 5818,
+    "turn1_input_tokens": 488,
+    "cost_usd": 0.1384,
+    "elapsed_s": 1800.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError"
+  }
+}

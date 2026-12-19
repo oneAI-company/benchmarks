@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7aee2fde-7633-4421-8d13-992be4d867f7",
+  "task_name": "terminal-bench/pypi-server",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "pypi-server",
+    "ref": "sha256:1a1e0542f58e2d3362fec17a9bbb98667717d9a4a3e9a4c8413d3150a4fa0ff1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "9eb21236249d5b42ee64c7229bb1e5a3b3c0be7ed5ee9801bdd0d16ca575941a",
+  "started_at": "2026-12-19T12:57:54.952240Z",
+  "finished_at": "2026-12-19T12:58:47.776529Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 3115,
+    "cached_tokens": 1997,
+    "output_tokens": 781,
+    "turn1_input_tokens": 1165,
+    "cost_usd": 0.0216,
+    "elapsed_s": 19.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

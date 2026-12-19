@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "6636381f-37ed-4be5-a4a7-4bf051963643",
+  "task_name": "terminal-bench/pypi-server",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "pypi-server",
+    "ref": "sha256:1a1e0542f58e2d3362fec17a9bbb98667717d9a4a3e9a4c8413d3150a4fa0ff1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "9eb21236249d5b42ee64c7229bb1e5a3b3c0be7ed5ee9801bdd0d16ca575941a",
+  "started_at": "2026-12-18T13:59:30.690001Z",
+  "finished_at": "2026-12-18T14:00:29.956960Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 7891,
+    "cached_tokens": 0,
+    "output_tokens": 1295,
+    "turn1_input_tokens": 633,
+    "cost_usd": 0.0216,
+    "elapsed_s": 24.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

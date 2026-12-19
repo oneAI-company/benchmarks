@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "25bbc144-34f5-4e31-baff-8ad7249ac3d0",
+  "task_name": "terminal-bench/mteb-retrieve",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mteb-retrieve",
+    "ref": "sha256:fa7c777df6ed8987a2bb144b4b73a1200935bbea69da03a2aaa1dc8aa9bd9dc9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "1781978a0bfb529eaa640df59a8300a6badd8fe39d29a7e9121eca7bd3a75cf8",
+  "started_at": "2026-12-18T13:51:59.430042Z",
+  "finished_at": "2026-12-18T13:55:37.028621Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 8234,
+    "cached_tokens": 0,
+    "output_tokens": 1836,
+    "turn1_input_tokens": 560,
+    "cost_usd": 0.0261,
+    "elapsed_s": 91.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

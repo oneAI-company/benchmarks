@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4a236afd-4b5b-4778-9b2f-cbb1a1160e64",
+  "task_name": "terminal-bench/financial-document-processor",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "financial-document-processor",
+    "ref": "sha256:63dc43a15d9ec401613016e9114d1a93ec860eea63b2db02abfe8060deea30fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "312889565426c3a4ed49c11531586aa8b7ba947b1507a846347280f44185cdba",
+  "started_at": "2026-12-19T11:49:29.149228Z",
+  "finished_at": "2026-12-19T11:51:44.984208Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 94702,
+    "cached_tokens": 66547,
+    "output_tokens": 2967,
+    "turn1_input_tokens": 1278,
+    "cost_usd": 0.2134,
+    "elapsed_s": 96.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

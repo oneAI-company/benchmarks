@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b548e0df-fad9-482a-a387-7d18e9171664",
+  "task_name": "terminal-bench/gpt2-codegolf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "gpt2-codegolf",
+    "ref": "sha256:fe42af8e9c5aa927c3b680acd08e43032c84088fa9d770b03ce63dbc66fea4e7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d3ac734dba0344c290f521377e65f68e5005a96d6c76c2ca49a9f06ffa8ed0d5",
+  "started_at": "2026-12-19T11:54:50.347517Z",
+  "finished_at": "2026-12-19T11:56:52.447472Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 9815,
+    "cached_tokens": 3662,
+    "output_tokens": 5963,
+    "turn1_input_tokens": 1091,
+    "cost_usd": 0.1508,
+    "elapsed_s": 62.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

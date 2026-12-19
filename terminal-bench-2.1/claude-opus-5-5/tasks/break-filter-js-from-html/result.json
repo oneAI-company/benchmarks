@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "116bf102-e0e5-42e5-be8d-608e8811edb8",
+  "task_name": "terminal-bench/break-filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "break-filter-js-from-html",
+    "ref": "sha256:678008d1a4fd1e6e1b9b3cc9a327219fe4b410a31eafc52e9099bbf947eea600"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "3b08ac8e870b13a6161363e4152bceaa9c945eb7c3c35cc33c8c5bc19f2a1873",
+  "started_at": "2026-12-19T10:10:40.219175Z",
+  "finished_at": "2026-12-19T10:11:22.015509Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 1101,
+    "cached_tokens": 836,
+    "output_tokens": 0,
+    "turn1_input_tokens": 1101,
+    "cost_usd": 0.0015,
+    "elapsed_s": 1.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

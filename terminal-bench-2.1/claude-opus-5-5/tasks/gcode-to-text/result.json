@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "066a7ef8-800a-4114-aa0f-6fae52e252de",
+  "task_name": "terminal-bench/gcode-to-text",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "gcode-to-text",
+    "ref": "sha256:7dd2af04820e71ecaba96bc493cbffa16317e96816c6c8003385c034adf6c23b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0ce9e2f5430d6cad157437ae0fc23f581c3f6ce3ee3eb9233484a554011557ed",
+  "started_at": "2026-12-19T11:54:50.355044Z",
+  "finished_at": "2026-12-19T11:56:30.637798Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 18649,
+    "cached_tokens": 13480,
+    "output_tokens": 1083,
+    "turn1_input_tokens": 983,
+    "cost_usd": 0.0502,
+    "elapsed_s": 54.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

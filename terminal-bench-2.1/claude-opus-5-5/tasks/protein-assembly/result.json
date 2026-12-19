@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3f6a491a-8112-4503-9480-e67748467648",
+  "task_name": "terminal-bench/protein-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "protein-assembly",
+    "ref": "sha256:c491d45acce234e1aa1d44dcc6778c55fcf875e9eb254b8dd3ae5ef58119621b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c160f31b399d5663784ac3e054e79995ca7cd28d52d60935083e9b8dafb04304",
+  "started_at": "2026-12-19T12:59:02.991551Z",
+  "finished_at": "2026-12-19T12:59:33.766399Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 1852,
+    "cached_tokens": 836,
+    "output_tokens": 0,
+    "turn1_input_tokens": 1852,
+    "cost_usd": 0.0053,
+    "elapsed_s": 1.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "625b3e3d-d37a-428d-bbd7-683fd80a9188",
+  "task_name": "terminal-bench/fix-ocaml-gc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "fix-ocaml-gc",
+    "ref": "sha256:2031f3d5224b891fe443a31526b569eb756be2f88b663cb025448af9c4f97e2c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "811cace6625023ba2bed90b8a07aa23affc6bebf77e8e5870f6c8c61e5107ae2",
+  "started_at": "2026-12-19T11:54:50.325238Z",
+  "finished_at": "2026-12-19T12:23:19.267125Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 66823,
+    "cached_tokens": 58861,
+    "output_tokens": 2173,
+    "turn1_input_tokens": 1064,
+    "cost_usd": 0.095,
+    "elapsed_s": 1012.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c80e32cc-7f72-49b0-a3f0-c8463259bd76",
+  "task_name": "terminal-bench/gpt2-codegolf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "gpt2-codegolf",
+    "ref": "sha256:fe42af8e9c5aa927c3b680acd08e43032c84088fa9d770b03ce63dbc66fea4e7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d3ac734dba0344c290f521377e65f68e5005a96d6c76c2ca49a9f06ffa8ed0d5",
+  "started_at": "2026-12-18T13:19:10.797825Z",
+  "finished_at": "2026-12-18T13:22:20.396388Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 54297,
+    "cached_tokens": 14599,
+    "output_tokens": 12038,
+    "turn1_input_tokens": 556,
+    "cost_usd": 0.151,
+    "elapsed_s": 141.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

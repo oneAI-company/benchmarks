@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "515f8234-e137-4cd6-a582-cac5153eb5d0",
+  "task_name": "terminal-bench/adaptive-rejection-sampler",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "adaptive-rejection-sampler",
+    "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a4726253ad23c3fc46b5cb9c3d21025874e367b18643a3920f636a1fa89e1207",
+  "started_at": "2026-12-18T10:58:34.158050Z",
+  "finished_at": "2026-12-18T11:03:50.725211Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 53229,
+    "cached_tokens": 6498,
+    "output_tokens": 20489,
+    "turn1_input_tokens": 1037,
+    "cost_usd": 0.4489,
+    "elapsed_s": 278.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

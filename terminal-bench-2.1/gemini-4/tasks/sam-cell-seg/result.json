@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "97fd46ca-6095-4418-a854-ba92984554f5",
+  "task_name": "terminal-bench/sam-cell-seg",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sam-cell-seg",
+    "ref": "sha256:37c182b91df18b9c2ea2dceda47430bbd585e7880c56fca2f1975907ce0df8ce"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "7ec5aad46e3ecdb169a65cf38392d4a87eb37ce0bf4acef3398dbd60af59b2f4",
+  "started_at": "2026-12-18T14:31:10.376642Z",
+  "finished_at": "2026-12-18T14:36:00.889303Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 64390,
+    "cached_tokens": 35135,
+    "output_tokens": 5008,
+    "turn1_input_tokens": 1062,
+    "cost_usd": 0.0842,
+    "elapsed_s": 168.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

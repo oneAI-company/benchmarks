@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "059a0e07-f207-49f6-aee4-018a0c003e05",
+  "task_name": "terminal-bench/filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "filter-js-from-html",
+    "ref": "sha256:2d1496b6fc62adeccdba7a56f4bc24e5ef265840434d2011234ed20b6c240759"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "53d156752f8706d9e88c598e0e562ddacf52ab478c7655352e939b8f44a5d13b",
+  "started_at": "2026-12-18T12:52:28.612357Z",
+  "finished_at": "2026-12-18T13:02:33.145705Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 36269,
+    "cached_tokens": 12931,
+    "output_tokens": 10812,
+    "turn1_input_tokens": 570,
+    "cost_usd": 0.1989,
+    "elapsed_s": 276.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

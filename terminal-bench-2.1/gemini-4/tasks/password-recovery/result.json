@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "06fb30b7-4ff0-4fc8-8729-499587dadc8d",
+  "task_name": "terminal-bench/password-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "password-recovery",
+    "ref": "sha256:9b5c6bdce0cf03f075b21f6a7af5030b825ce07d7b16b37610f3964217ab84a4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a8b12d116b3a8e03e946f0db92b77e789cfa26ecb49a56be5723ff47a03a532d",
+  "started_at": "2026-12-18T13:53:08.209297Z",
+  "finished_at": "2026-12-18T13:54:31.789756Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 28203,
+    "cached_tokens": 6550,
+    "output_tokens": 1893,
+    "turn1_input_tokens": 1572,
+    "cost_usd": 0.0472,
+    "elapsed_s": 47.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "f5178354-a9e7-4032-a803-86f12b8a2c16",
+  "task_name": "terminal-bench/distribution-search",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "distribution-search",
+    "ref": "sha256:8787d3004ac4dd9d78f0c14f5b5ef94a4ad3e69d8828d7d35b9fbd7828a69ed1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b92a6ca622e24a97dce2720f090562d729f8423aa03b8e77875c1a217c71ea4c",
+  "started_at": "2026-12-18T12:15:03.997534Z",
+  "finished_at": "2026-12-18T12:16:26.540320Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 7020,
+    "cached_tokens": 729,
+    "output_tokens": 3319,
+    "turn1_input_tokens": 736,
+    "cost_usd": 0.0689,
+    "elapsed_s": 50.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

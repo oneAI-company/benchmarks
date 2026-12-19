@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3caa2d8a-7fee-4452-847a-97e431d20365",
+  "task_name": "terminal-bench/write-compressor",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "write-compressor",
+    "ref": "sha256:d9ddd9a8e925e2c566b37b2492cbf995afecefe58874e4043ef78d7f3c892c7e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "17ff45a3beaa04e5f08eb4f3c6136f4b56602bdcca52ade0896cfd341f374e99",
+  "started_at": "2026-12-18T14:50:58.582619Z",
+  "finished_at": "2026-12-18T14:53:40.035562Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 58542,
+    "cached_tokens": 33872,
+    "output_tokens": 11129,
+    "turn1_input_tokens": 526,
+    "cost_usd": 0.123,
+    "elapsed_s": 118.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

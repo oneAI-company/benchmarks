@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "e28c3e54-be57-4e73-8595-ee2cb1583e04",
+  "task_name": "terminal-bench/overfull-hbox",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "overfull-hbox",
+    "ref": "sha256:3c3b16e4b2de5fea90ca98db242b155a6843f9cc4dfd00be3479985a34bab4f7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e615e59bebd52c82c6143c646aec4df7e57d2349665320295c2802532e2d283e",
+  "started_at": "2026-12-19T12:53:50.619711Z",
+  "finished_at": "2026-12-19T12:56:41.884398Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 23873,
+    "cached_tokens": 17900,
+    "output_tokens": 2079,
+    "turn1_input_tokens": 1040,
+    "cost_usd": 0.075,
+    "elapsed_s": 85.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

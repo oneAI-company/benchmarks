@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a3a6e993-ae78-4195-9769-2b60919eee21",
+  "task_name": "terminal-bench/torch-tensor-parallelism",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "torch-tensor-parallelism",
+    "ref": "sha256:f32ce74a5aeb6638480247ab799fe46127bbee631acdd0921b0f394ec49b3684"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d0160c1fe523063419b445f7b2974b64ff72a842ad5dc2b970d256e7629f0426",
+  "started_at": "2026-12-19T14:24:21.980037Z",
+  "finished_at": "2026-12-19T14:27:59.296156Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 11846,
+    "cached_tokens": 8210,
+    "output_tokens": 2666,
+    "turn1_input_tokens": 1396,
+    "cost_usd": 0.0732,
+    "elapsed_s": 22.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

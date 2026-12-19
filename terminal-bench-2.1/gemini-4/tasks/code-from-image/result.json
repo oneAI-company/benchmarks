@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "5617a5d2-2ca9-461d-8670-05579030c9b7",
+  "task_name": "terminal-bench/code-from-image",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "code-from-image",
+    "ref": "sha256:ef2907bb300d9b3352410c2a75dbf831278c187c073298371870ea9c83526f78"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "fc8d3d89bfdedcbd8bac8a5e2387ed975532bb48a285d106fc37984b9890202f",
+  "started_at": "2026-12-18T11:53:48.653866Z",
+  "finished_at": "2026-12-18T11:54:19.411869Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 4547,
+    "cached_tokens": 0,
+    "output_tokens": 617,
+    "turn1_input_tokens": 504,
+    "cost_usd": 0.0115,
+    "elapsed_s": 7.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

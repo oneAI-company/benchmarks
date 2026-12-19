@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4e4c025b-19c4-453d-a6b5-cdaa05e95d81",
+  "task_name": "terminal-bench/configure-git-webserver",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "configure-git-webserver",
+    "ref": "sha256:e3dc712acfecdb1338a889f86c97b37422c3778351253f9aca4236e895fdb36e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "84d7c2fd653dad4307c7d2e9dd4f937ecbcd7ad4d1acf5d2b74c35166634178e",
+  "started_at": "2026-12-19T10:51:05.627058Z",
+  "finished_at": "2026-12-19T10:52:26.014181Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 4277,
+    "cached_tokens": 3156,
+    "output_tokens": 1116,
+    "turn1_input_tokens": 1058,
+    "cost_usd": 0.0286,
+    "elapsed_s": 49.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

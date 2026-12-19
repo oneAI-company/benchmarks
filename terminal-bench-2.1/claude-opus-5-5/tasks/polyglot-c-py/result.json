@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "750698e0-7958-4fd3-b98d-8592672ba63a",
+  "task_name": "terminal-bench/polyglot-c-py",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "polyglot-c-py",
+    "ref": "sha256:25570ccacf63f573a252eaa2a9c62ee8b55f5aa228cc803b5beb39dd6d8afeb7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d1e52e6139c57528762bbb163dc3f89edb967511d897ac5e7859398d3f44eb3c",
+  "started_at": "2026-12-19T12:55:18.303272Z",
+  "finished_at": "2026-12-19T12:56:03.788033Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 2764,
+    "cached_tokens": 1911,
+    "output_tokens": 903,
+    "turn1_input_tokens": 1079,
+    "cost_usd": 0.0227,
+    "elapsed_s": 9.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

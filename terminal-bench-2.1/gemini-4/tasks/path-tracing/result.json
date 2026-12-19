@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "92a537df-f7c8-46b3-8f61-8d09f6284e7c",
+  "task_name": "terminal-bench/path-tracing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing",
+    "ref": "sha256:cf56094c881a488b27e9f204a638a7e78ed7d55e12dc3064108c93357190314c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "549aa348dde50ec3824205f402d9686da5d1dedf65ae2bd2ae8806513839fe93",
+  "started_at": "2026-12-18T13:59:30.718488Z",
+  "finished_at": "2026-12-18T14:04:08.089140Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 360521,
+    "cached_tokens": 297830,
+    "output_tokens": 22912,
+    "turn1_input_tokens": 626,
+    "cost_usd": 0.2882,
+    "elapsed_s": 225.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

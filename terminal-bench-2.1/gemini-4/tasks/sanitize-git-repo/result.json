@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "36e127be-82da-41d8-905a-ea82a1e8691b",
+  "task_name": "terminal-bench/sanitize-git-repo",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sanitize-git-repo",
+    "ref": "sha256:6e86297715fae62cd499fbdd27013e11a38d05d7e05b7f661cb50b4ecead128f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b2e4391be7422fb3cf8686964979a57704aae85a36bccd2df40e22c049f58e13",
+  "started_at": "2026-12-18T14:31:10.392340Z",
+  "finished_at": "2026-12-18T14:32:06.223546Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 28797,
+    "cached_tokens": 14076,
+    "output_tokens": 1254,
+    "turn1_input_tokens": 619,
+    "cost_usd": 0.0326,
+    "elapsed_s": 19.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

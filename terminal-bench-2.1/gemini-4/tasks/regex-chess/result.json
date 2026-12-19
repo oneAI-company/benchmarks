@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "35052686-76d0-46aa-a3c1-25e6c6f1b586",
+  "task_name": "terminal-bench/regex-chess",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "regex-chess",
+    "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "64993ab339d437cea9397a033e825663a77d5527a42ef3c2fb2ad25133dcbd4e",
+  "started_at": "2026-12-18T14:08:06.720139Z",
+  "finished_at": "2026-12-18T14:13:48.154755Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 218974,
+    "cached_tokens": 150589,
+    "output_tokens": 22017,
+    "turn1_input_tokens": 980,
+    "cost_usd": 0.5588,
+    "elapsed_s": 297.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

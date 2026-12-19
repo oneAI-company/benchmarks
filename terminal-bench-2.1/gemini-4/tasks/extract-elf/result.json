@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1c09a653-d0bd-41bc-87ed-5b7534cdd21c",
+  "task_name": "terminal-bench/extract-elf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "extract-elf",
+    "ref": "sha256:1ef31d566be4fe3459d5368621ae7ef7a31b23ef675737e473bbc43c8c7b3fce"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "642b0321f77002c7c9a70acb825b31295d0a6baf07a5c3880ca5b30461fbbdcb",
+  "started_at": "2026-12-18T12:12:58.426778Z",
+  "finished_at": "2026-12-18T12:14:00.892761Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 9637,
+    "cached_tokens": 0,
+    "output_tokens": 2500,
+    "turn1_input_tokens": 614,
+    "cost_usd": 0.0332,
+    "elapsed_s": 19.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

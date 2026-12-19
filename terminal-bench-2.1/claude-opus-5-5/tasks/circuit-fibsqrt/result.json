@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2c91b445-1392-40bd-967e-80d92be8e430",
+  "task_name": "terminal-bench/circuit-fibsqrt",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "circuit-fibsqrt",
+    "ref": "sha256:9bcffe1054bb33249aa578a9a2a74f3c8cca66b0cb7aa1328233f1d31822aae3"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "dc4c18df98c940d9ec11336861e07f7f5ca2a13b9e8e0f95e886c20f3d61bc0d",
+  "started_at": "2026-12-19T10:14:28.256447Z",
+  "finished_at": "2026-12-19T10:17:20.876000Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 37238,
+    "cached_tokens": 27532,
+    "output_tokens": 5441,
+    "turn1_input_tokens": 1266,
+    "cost_usd": 0.1629,
+    "elapsed_s": 132.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

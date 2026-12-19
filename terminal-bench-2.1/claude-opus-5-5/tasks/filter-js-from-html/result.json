@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "20e4d3e9-1667-4485-b299-d705e9a57ccb",
+  "task_name": "terminal-bench/filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "filter-js-from-html",
+    "ref": "sha256:2d1496b6fc62adeccdba7a56f4bc24e5ef265840434d2011234ed20b6c240759"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "53d156752f8706d9e88c598e0e562ddacf52ab478c7655352e939b8f44a5d13b",
+  "started_at": "2026-12-19T11:49:29.117429Z",
+  "finished_at": "2026-12-19T11:54:34.771860Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 6975,
+    "cached_tokens": 4841,
+    "output_tokens": 2303,
+    "turn1_input_tokens": 1131,
+    "cost_usd": 0.0577,
+    "elapsed_s": 23.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "f645b644-10b2-4379-a655-d45e10ed511b",
+  "task_name": "terminal-bench/make-doom-for-mips",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "make-doom-for-mips",
+    "ref": "sha256:2d83dd3dee8e0f055e09973934cf0d7e3169a9cd90704cba5c8940b170be9498"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ecf7ffa820c3c76e07d06ad5042fb5661f3371c24f6c0ee710c36596b802549",
+  "started_at": "2026-12-18T13:25:59.952709Z",
+  "finished_at": "2026-12-18T13:30:21.843970Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 502180,
+    "cached_tokens": 418413,
+    "output_tokens": 24373,
+    "turn1_input_tokens": 551,
+    "cost_usd": 0.3399,
+    "elapsed_s": 219.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

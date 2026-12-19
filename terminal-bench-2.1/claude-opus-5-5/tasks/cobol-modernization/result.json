@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "182422cd-5a0e-4415-ba73-9b8632e833c4",
+  "task_name": "terminal-bench/cobol-modernization",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "cobol-modernization",
+    "ref": "sha256:e03aa03965eee48c9f772d566ff9bcd741fceeac9693123f82a13fdd46be0d88"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5e3806427eaaaa9f0f756a2a87d4f7f50ec1c8a0d329b26bab7dc09657b937cf",
+  "started_at": "2026-12-19T10:14:28.264221Z",
+  "finished_at": "2026-12-19T10:15:32.407669Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 24941,
+    "cached_tokens": 18745,
+    "output_tokens": 2256,
+    "turn1_input_tokens": 1383,
+    "cost_usd": 0.0799,
+    "elapsed_s": 23.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

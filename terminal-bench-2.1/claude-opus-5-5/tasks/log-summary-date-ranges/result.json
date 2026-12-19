@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b05814f4-7e43-4eb0-89b0-de8c93182189",
+  "task_name": "terminal-bench/log-summary-date-ranges",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "log-summary-date-ranges",
+    "ref": "sha256:27b074a2f10fff7606e096f3abd8dced418ad8fda0f53d88acbe477f2d9ceaf6"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c833c594814ec7b8cb32eba3b9cb5ed648171efe5a074767aa64c25ea060f08f",
+  "started_at": "2026-12-19T12:28:54.414909Z",
+  "finished_at": "2026-12-19T12:29:34.908397Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 5772,
+    "cached_tokens": 4101,
+    "output_tokens": 962,
+    "turn1_input_tokens": 1437,
+    "cost_usd": 0.0285,
+    "elapsed_s": 9.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

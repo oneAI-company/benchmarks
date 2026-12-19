@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4e3acc74-e48c-4de2-a213-a31ca49fdea0",
+  "task_name": "terminal-bench/sqlite-db-truncate",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sqlite-db-truncate",
+    "ref": "sha256:956f038b479cc3b9b493553b57a60a8ff4154526386c3914c0b99e93e1ab6e87"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "673cdff46735ca0b8d83c6c82c0a4e252149d31629e80da9d8439a05d771351c",
+  "started_at": "2026-12-18T14:35:00.632752Z",
+  "finished_at": "2026-12-18T14:35:46.884095Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 9477,
+    "cached_tokens": 0,
+    "output_tokens": 2289,
+    "turn1_input_tokens": 499,
+    "cost_usd": 0.0314,
+    "elapsed_s": 18.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

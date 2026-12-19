@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a13f2915-a538-488b-b9d7-3648d5e98d0c",
+  "task_name": "terminal-bench/password-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "password-recovery",
+    "ref": "sha256:9b5c6bdce0cf03f075b21f6a7af5030b825ce07d7b16b37610f3964217ab84a4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a8b12d116b3a8e03e946f0db92b77e789cfa26ecb49a56be5723ff47a03a532d",
+  "started_at": "2026-12-19T12:54:39.033853Z",
+  "finished_at": "2026-12-19T12:55:18.293409Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 6893,
+    "cached_tokens": 5316,
+    "output_tokens": 785,
+    "turn1_input_tokens": 1123,
+    "cost_usd": 0.0247,
+    "elapsed_s": 11.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

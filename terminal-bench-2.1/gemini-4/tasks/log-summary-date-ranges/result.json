@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0ef5bf57-846d-4d86-b73b-ad2d00230beb",
+  "task_name": "terminal-bench/log-summary-date-ranges",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "log-summary-date-ranges",
+    "ref": "sha256:27b074a2f10fff7606e096f3abd8dced418ad8fda0f53d88acbe477f2d9ceaf6"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c833c594814ec7b8cb32eba3b9cb5ed648171efe5a074767aa64c25ea060f08f",
+  "started_at": "2026-12-18T13:25:25.854663Z",
+  "finished_at": "2026-12-18T13:25:59.933985Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 6671,
+    "cached_tokens": 0,
+    "output_tokens": 1140,
+    "turn1_input_tokens": 828,
+    "cost_usd": 0.0186,
+    "elapsed_s": 9.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "68445fde-45ae-46b0-9963-6cc110deb02e",
+  "task_name": "terminal-bench/video-processing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "video-processing",
+    "ref": "sha256:d3f02e177b49e5768b6ce6709fc4ae3ef2ce0cdecb63b09fc9b07f9d3ddb7203"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "1b34c811ec16da1fb7a40d07b8a8256ea79a83e33fbbe07ce361cd53383850cf",
+  "started_at": "2026-12-18T14:54:08.832123Z",
+  "finished_at": "2026-12-18T14:55:39.579178Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 66060,
+    "cached_tokens": 26677,
+    "output_tokens": 5336,
+    "turn1_input_tokens": 760,
+    "cost_usd": 0.1011,
+    "elapsed_s": 52.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

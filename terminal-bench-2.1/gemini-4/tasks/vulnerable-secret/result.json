@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "9a0e3639-08dc-4c3d-bd34-2e2819ec7448",
+  "task_name": "terminal-bench/vulnerable-secret",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "vulnerable-secret",
+    "ref": "sha256:d76dfa9e256487c5542905b892156f694137aeef784e1abf3f41e15a8c946eac"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "08ff9cb3cd416576bed330e9b92191ce0acbf5322f64714b6955ea6638361256",
+  "started_at": "2026-12-18T14:50:58.635076Z",
+  "finished_at": "2026-12-18T14:54:10.315345Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 156.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

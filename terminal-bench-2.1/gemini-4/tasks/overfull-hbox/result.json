@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a7ee0579-a915-4a43-b2f6-f818d1d233e1",
+  "task_name": "terminal-bench/overfull-hbox",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "overfull-hbox",
+    "ref": "sha256:3c3b16e4b2de5fea90ca98db242b155a6843f9cc4dfd00be3479985a34bab4f7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e615e59bebd52c82c6143c646aec4df7e57d2349665320295c2802532e2d283e",
+  "started_at": "2026-12-18T13:53:08.103824Z",
+  "finished_at": "2026-12-18T13:55:58.460735Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 17143,
+    "cached_tokens": 2086,
+    "output_tokens": 2728,
+    "turn1_input_tokens": 506,
+    "cost_usd": 0.0432,
+    "elapsed_s": 60.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

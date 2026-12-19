@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b23b42a9-e7da-43cc-9bc5-ffc3143f51ee",
+  "task_name": "terminal-bench/financial-document-processor",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "financial-document-processor",
+    "ref": "sha256:63dc43a15d9ec401613016e9114d1a93ec860eea63b2db02abfe8060deea30fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "312889565426c3a4ed49c11531586aa8b7ba947b1507a846347280f44185cdba",
+  "started_at": "2026-12-18T12:52:28.681964Z",
+  "finished_at": "2026-12-18T12:54:16.259385Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 157461,
+    "cached_tokens": 79185,
+    "output_tokens": 5937,
+    "turn1_input_tokens": 688,
+    "cost_usd": 0.1679,
+    "elapsed_s": 60.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

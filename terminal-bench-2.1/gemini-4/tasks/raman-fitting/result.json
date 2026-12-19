@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "76b7bd50-f2fb-4f76-bf9b-8a50d144701a",
+  "task_name": "terminal-bench/raman-fitting",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "raman-fitting",
+    "ref": "sha256:97ca4025332b20739da553cab0658f2ead925d1b5b3b9b7664dc9eb5e7fbeab7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "73157911d2f6196d30097f9b7e3388771a0a843500ad23ea31b66ca9ae5b5118",
+  "started_at": "2026-12-18T14:09:12.904552Z",
+  "finished_at": "2026-12-18T14:10:04.217869Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 25195,
+    "cached_tokens": 6304,
+    "output_tokens": 4568,
+    "turn1_input_tokens": 602,
+    "cost_usd": 0.0631,
+    "elapsed_s": 25.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

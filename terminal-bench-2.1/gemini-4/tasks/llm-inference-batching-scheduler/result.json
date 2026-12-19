@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b773b3fd-6894-4bbd-9c8a-4127da8d870f",
+  "task_name": "terminal-bench/llm-inference-batching-scheduler",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "llm-inference-batching-scheduler",
+    "ref": "sha256:a3bf47589118daec5124fe3689b4439802c805b2f4ed9d402a48ae73ca2fea67"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c19d5af0dc6e54b45f66e3d8f25bfa783c51df3e1844253aa60c20ca0a827046",
+  "started_at": "2026-12-18T13:25:25.896366Z",
+  "finished_at": "2026-12-18T13:28:21.731941Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.4",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 59928,
+    "cached_tokens": 23315,
+    "output_tokens": 9906,
+    "turn1_input_tokens": 1752,
+    "cost_usd": 0.2625,
+    "elapsed_s": 149.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
