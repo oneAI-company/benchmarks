@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "85f0d7a9-f019-4771-9438-05caf1bdff50",
+  "task_name": "terminal-bench/break-filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "break-filter-js-from-html",
+    "ref": "sha256:678008d1a4fd1e6e1b9b3cc9a327219fe4b410a31eafc52e9099bbf947eea600"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "3b08ac8e870b13a6161363e4152bceaa9c945eb7c3c35cc33c8c5bc19f2a1873",
+  "started_at": "2026-12-19T15:18:29.890116Z",
+  "finished_at": "2026-12-19T15:20:24.649346Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 17528,
+    "cached_tokens": 13519,
+    "output_tokens": 0,
+    "turn1_input_tokens": 17528,
+    "cost_usd": 0.0227,
+    "elapsed_s": 4.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentSafetyRefusalError"
+  }
+}

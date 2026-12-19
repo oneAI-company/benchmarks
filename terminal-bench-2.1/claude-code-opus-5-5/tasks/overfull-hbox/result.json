@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "07e9df72-5ce5-4947-9d46-1098749c833b",
+  "task_name": "terminal-bench/overfull-hbox",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "overfull-hbox",
+    "ref": "sha256:3c3b16e4b2de5fea90ca98db242b155a6843f9cc4dfd00be3479985a34bab4f7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e615e59bebd52c82c6143c646aec4df7e57d2349665320295c2802532e2d283e",
+  "started_at": "2026-12-19T18:52:20.921862Z",
+  "finished_at": "2026-12-19T18:56:08.427772Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 248030,
+    "cached_tokens": 236656,
+    "output_tokens": 3156,
+    "turn1_input_tokens": 17467,
+    "cost_usd": 0.1673,
+    "elapsed_s": 45.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

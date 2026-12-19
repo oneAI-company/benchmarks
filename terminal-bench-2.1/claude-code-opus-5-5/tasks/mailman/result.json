@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a218fb19-adeb-469e-847a-84e82b628088",
+  "task_name": "terminal-bench/mailman",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mailman",
+    "ref": "sha256:831b3ed00807153963c05f91599443e4839099521d1d56db811c5547ab280dbe"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "ab0557da8fe78e716eecfa52622c0c3f5ae8ab68aa22dc3b532b54520b279413",
+  "started_at": "2026-12-19T18:25:31.707452Z",
+  "finished_at": "2026-12-19T18:30:04.993070Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 259095,
+    "cached_tokens": 242870,
+    "output_tokens": 4147,
+    "turn1_input_tokens": 17701,
+    "cost_usd": 0.2126,
+    "elapsed_s": 126.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

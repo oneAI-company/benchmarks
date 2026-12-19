@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "8bdf6cde-55c4-4306-9cfa-eb8a8ad35e75",
+  "task_name": "terminal-bench/modernize-scientific-stack",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "modernize-scientific-stack",
+    "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8b7ed959204af91e65a1c364773fce48530405fa42083e2e77037ecf028cddf7",
+  "started_at": "2026-12-19T18:40:44.794958Z",
+  "finished_at": "2026-12-19T18:43:14.732607Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 78615,
+    "cached_tokens": 71028,
+    "output_tokens": 1839,
+    "turn1_input_tokens": 17821,
+    "cost_usd": 0.0889,
+    "elapsed_s": 22.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

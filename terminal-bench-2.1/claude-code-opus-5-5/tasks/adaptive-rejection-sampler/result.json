@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "579a307c-323f-4bde-9af1-6376b7ea968a",
+  "task_name": "terminal-bench/adaptive-rejection-sampler",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "adaptive-rejection-sampler",
+    "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a4726253ad23c3fc46b5cb9c3d21025874e367b18643a3920f636a1fa89e1207",
+  "started_at": "2026-12-19T15:14:55.794832Z",
+  "finished_at": "2026-12-19T15:21:33.265946Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 188368,
+    "cached_tokens": 156348,
+    "output_tokens": 25575,
+    "turn1_input_tokens": 18205,
+    "cost_usd": 0.7029,
+    "elapsed_s": 241.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

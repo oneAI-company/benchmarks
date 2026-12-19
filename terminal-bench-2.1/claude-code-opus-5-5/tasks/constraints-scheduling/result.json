@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "e1b81486-cd58-4752-a507-e039c891135f",
+  "task_name": "terminal-bench/constraints-scheduling",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "constraints-scheduling",
+    "ref": "sha256:91dd6f87e1ee508328d5aafbd99a6bd1ccc47bc22671b4aaa4060bda492deb53"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5b311f974587adf67804532222c59395f41a6c984b54a5e96a56dd071ee801dc",
+  "started_at": "2026-12-19T16:05:21.864853Z",
+  "finished_at": "2026-12-19T16:07:50.213074Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 60872,
+    "cached_tokens": 52688,
+    "output_tokens": 1508,
+    "turn1_input_tokens": 18332,
+    "cost_usd": 0.0816,
+    "elapsed_s": 14.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

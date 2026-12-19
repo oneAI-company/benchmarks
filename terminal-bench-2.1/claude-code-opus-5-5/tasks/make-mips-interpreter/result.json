@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "9711c030-46c8-4e6d-a00d-c415e73471ca",
+  "task_name": "terminal-bench/make-mips-interpreter",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "make-mips-interpreter",
+    "ref": "sha256:41a55da0abec5d7b32a0c2321f8b18e84000ca8074ae62c6874d6ed4a3a1cd3c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "929f50bc438e551fb6c09fdc9f91ab528e266bc57a79e52c90d398738a553a72",
+  "started_at": "2026-12-19T18:15:30.508808Z",
+  "finished_at": "2026-12-19T18:25:31.677611Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 930912,
+    "cached_tokens": 881819,
+    "output_tokens": 23763,
+    "turn1_input_tokens": 17495,
+    "cost_usd": 0.897,
+    "elapsed_s": 443.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

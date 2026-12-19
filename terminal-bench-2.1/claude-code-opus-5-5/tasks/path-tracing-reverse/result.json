@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "94bf29dc-19b1-47ae-bc34-9a1628f7a456",
+  "task_name": "terminal-bench/path-tracing-reverse",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing-reverse",
+    "ref": "sha256:035880d7ef5554b217e53a75ce5e87e43193b7a44c30ad17226a6ab10fc11a6c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0cd6d81623fa783c2f3de9aae84c270b85968dc920dc95d0ecd4ec3a890dc679",
+  "started_at": "2026-12-19T18:56:42.084431Z",
+  "finished_at": "2026-12-19T19:00:33.137208Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 423840,
+    "cached_tokens": 365395,
+    "output_tokens": 9274,
+    "turn1_input_tokens": 17514,
+    "cost_usd": 0.5508,
+    "elapsed_s": 102.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

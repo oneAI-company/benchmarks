@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "681d211e-0346-484e-b2ef-f5af5dfeb41f",
+  "task_name": "terminal-bench/pytorch-model-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "pytorch-model-recovery",
+    "ref": "sha256:2e628841cff93290919172398e573e794f34c95d9382b7425adde4364022decc"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e321c0e7501b3f021cfca26520574b343dff3dee6919f2e9dd5ff9e28ffc3725",
+  "started_at": "2026-12-19T19:13:27.778576Z",
+  "finished_at": "2026-12-19T19:18:21.856036Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 80431,
+    "cached_tokens": 71710,
+    "output_tokens": 3032,
+    "turn1_input_tokens": 17821,
+    "cost_usd": 0.1186,
+    "elapsed_s": 46.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3c826b07-e2a1-46e6-a841-712e7dc8ec07",
+  "task_name": "terminal-bench/caffe-cifar-10",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "caffe-cifar-10",
+    "ref": "sha256:7b0045106d7d5af724efe96b610ba64f7893f5c88528401c573c4d47e384e2bf"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "38da84d32a37ce45b201f202f0deb320dd80b5482afbcf66ba8456c8ea814c69",
+  "started_at": "2026-12-19T15:23:36.537545Z",
+  "finished_at": "2026-12-19T15:56:36.912179Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 275619,
+    "cached_tokens": 234427,
+    "output_tokens": 3658,
+    "turn1_input_tokens": 17570,
+    "cost_usd": 0.326,
+    "elapsed_s": 1802.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

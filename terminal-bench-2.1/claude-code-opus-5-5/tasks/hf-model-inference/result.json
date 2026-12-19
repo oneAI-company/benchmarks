@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "b8fd21c1-23d6-4ddf-8af9-5af9055ca9d9",
+  "task_name": "terminal-bench/hf-model-inference",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "hf-model-inference",
+    "ref": "sha256:01370f37e61286f920dfca1e471496640ebcc8d06e1cc48d874c790715dbd4ad"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "66ef04e259d5846b2106181c2a22bc1bbc391421a9fd9bf070e7320b022ae256",
+  "started_at": "2026-12-19T17:52:36.556363Z",
+  "finished_at": "2026-12-19T17:56:16.359974Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 73854,
+    "cached_tokens": 67796,
+    "output_tokens": 1716,
+    "turn1_input_tokens": 17793,
+    "cost_usd": 0.0782,
+    "elapsed_s": 40.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

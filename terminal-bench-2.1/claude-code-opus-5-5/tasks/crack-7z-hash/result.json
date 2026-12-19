@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7ecb25c7-44e7-4e87-b0ae-12902fc04e57",
+  "task_name": "terminal-bench/crack-7z-hash",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "crack-7z-hash",
+    "ref": "sha256:99cbb2269f6bd112d3387fd01cb6900118fe4aded3f75a8d656580a8296a1ae5"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "22789e2dc5cc9b54c430b61556ac8ad3cddb9052d1c7ef349f25acd6f0d1db28",
+  "started_at": "2026-12-19T16:00:17.493840Z",
+  "finished_at": "2026-12-19T16:08:18.160501Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 877033,
+    "cached_tokens": 842382,
+    "output_tokens": 8398,
+    "turn1_input_tokens": 17383,
+    "cost_usd": 0.9803,
+    "elapsed_s": 297.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

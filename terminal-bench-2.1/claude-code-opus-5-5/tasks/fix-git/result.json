@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "66c04220-9839-441f-9dee-63c1e1765eab",
+  "task_name": "terminal-bench/fix-git",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "fix-git",
+    "ref": "sha256:16948b980df9d96de616a205f5acca1c5d395de83ff4f8ffabcafacb93226f2e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d3220d70bc668ec6f4034fab51e62873dff724a61f824d764fd201d6f5e7a88a",
+  "started_at": "2026-12-19T17:03:52.795329Z",
+  "finished_at": "2026-12-19T17:06:27.581409Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 115148,
+    "cached_tokens": 105883,
+    "output_tokens": 1265,
+    "turn1_input_tokens": 17641,
+    "cost_usd": 0.0928,
+    "elapsed_s": 16.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

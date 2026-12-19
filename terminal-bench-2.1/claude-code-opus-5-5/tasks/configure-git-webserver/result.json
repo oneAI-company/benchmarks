@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1c70626e-d585-4ae4-870a-58a472fee838",
+  "task_name": "terminal-bench/configure-git-webserver",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "configure-git-webserver",
+    "ref": "sha256:e3dc712acfecdb1338a889f86c97b37422c3778351253f9aca4236e895fdb36e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "84d7c2fd653dad4307c7d2e9dd4f937ecbcd7ad4d1acf5d2b74c35166634178e",
+  "started_at": "2026-12-19T15:56:52.556355Z",
+  "finished_at": "2026-12-19T16:00:17.476178Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 130360,
+    "cached_tokens": 124166,
+    "output_tokens": 2168,
+    "turn1_input_tokens": 17485,
+    "cost_usd": 0.0991,
+    "elapsed_s": 47.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

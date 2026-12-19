@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "64f73e3c-958f-4340-990d-8b44182ed5d4",
+  "task_name": "terminal-bench/nginx-request-logging",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "nginx-request-logging",
+    "ref": "sha256:9d1b8bebd989ea0bc8080c3b159480068caf183c5fd61385868b2574b206e097"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "913305d8f286ff121b30e4893217142190b27f12952343f22c0999dd2a4d725e",
+  "started_at": "2026-12-19T18:36:57.407934Z",
+  "finished_at": "2026-12-19T18:40:44.769352Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 74259,
+    "cached_tokens": 68245,
+    "output_tokens": 1543,
+    "turn1_input_tokens": 18012,
+    "cost_usd": 0.0746,
+    "elapsed_s": 22.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0606be56-daee-44db-ac0f-0fd66172b720",
+  "task_name": "terminal-bench/tune-mjcf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "tune-mjcf",
+    "ref": "sha256:7da0fd3b906624df9eff8829ccd4f19cbb1ba967411b6d64d92b85b2f3fbdfb0"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f3acebfbcd525ce06e2f0103acd078d66d9afa9ed4e72c380ff9b7302e50f63a",
+  "started_at": "2026-12-19T21:24:33.180440Z",
+  "finished_at": "2026-12-19T21:29:58.256060Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 168399,
+    "cached_tokens": 158757,
+    "output_tokens": 3193,
+    "turn1_input_tokens": 17555,
+    "cost_usd": 0.1438,
+    "elapsed_s": 164.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3c1a978f-55b5-4ed5-b99f-65004ddf3e0d",
+  "task_name": "terminal-bench/log-summary-date-ranges",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "log-summary-date-ranges",
+    "ref": "sha256:27b074a2f10fff7606e096f3abd8dced418ad8fda0f53d88acbe477f2d9ceaf6"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c833c594814ec7b8cb32eba3b9cb5ed648171efe5a074767aa64c25ea060f08f",
+  "started_at": "2026-12-19T18:12:35.513434Z",
+  "finished_at": "2026-12-19T18:15:24.659590Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 76759,
+    "cached_tokens": 70020,
+    "output_tokens": 1298,
+    "turn1_input_tokens": 17864,
+    "cost_usd": 0.0737,
+    "elapsed_s": 14.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

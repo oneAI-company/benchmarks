@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c0bd8b41-a73b-4401-aaaf-d78e04da4b0b",
+  "task_name": "terminal-bench/multi-source-data-merger",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "multi-source-data-merger",
+    "ref": "sha256:70367c38732e1beda7b229968a48d60242277c2fa4db91339c3f064c4c230d49"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "33fa3b988ff60ec62b6ce40ee455208cb083ac1ac46ddc5247e954c88b9d5e8e",
+  "started_at": "2026-12-19T18:38:17.220579Z",
+  "finished_at": "2026-12-19T18:41:56.635624Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 56866,
+    "cached_tokens": 49996,
+    "output_tokens": 2086,
+    "turn1_input_tokens": 18005,
+    "cost_usd": 0.0861,
+    "elapsed_s": 21.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

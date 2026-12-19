@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "692f3684-4a85-4534-8f05-33afa43973e3",
+  "task_name": "terminal-bench/qemu-alpine-ssh",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "qemu-alpine-ssh",
+    "ref": "sha256:60b7050b0e0aa51641208cf65766743d340e59575db2c4d2f8628240846c2a28"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "48bb495efc325f96892d45c341d8997c4a13b71bbe7051119f28dcaa7970df4f",
+  "started_at": "2026-12-19T19:13:27.751308Z",
+  "finished_at": "2026-12-19T19:14:26.697640Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 58.9
+  },
+  "verifier_result": null,
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

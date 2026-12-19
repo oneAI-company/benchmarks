@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4009bfeb-6017-4102-98fb-0e45f3d9ab35",
+  "task_name": "terminal-bench/dna-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-assembly",
+    "ref": "sha256:e41a8e94d86019949b08d3b5f88a85f6d943ba0fd85d5e1d5ebb95cb8f66223f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e2acbc34aa5f20bbe3b10d2d297cdec9e6f2086c94a70068f2325e7bb7ab1212",
+  "started_at": "2026-12-19T16:21:52.084907Z",
+  "finished_at": "2026-12-19T16:28:22.938689Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 440124,
+    "cached_tokens": 400983,
+    "output_tokens": 15231,
+    "turn1_input_tokens": 18037,
+    "cost_usd": 0.9484,
+    "elapsed_s": 231.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

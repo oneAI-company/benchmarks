@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2a29d42f-4e90-43bf-acce-d48fd2e516ec",
+  "task_name": "terminal-bench/mteb-leaderboard",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mteb-leaderboard",
+    "ref": "sha256:484f6d7008a05b5b8640fc6618a384b8c9447cd76f85416c8a595028d29bff9c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f4c2fa1f189121ba4a0f654a270b92bfa2dad319c3315d89184f71c5c346a497",
+  "started_at": "2026-12-19T18:33:32.966427Z",
+  "finished_at": "2026-12-19T18:51:57.964682Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 185648,
+    "cached_tokens": 175537,
+    "output_tokens": 2557,
+    "turn1_input_tokens": 17480,
+    "cost_usd": 0.1368,
+    "elapsed_s": 926.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
