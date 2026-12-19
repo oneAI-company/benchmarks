@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "572681ad-447d-4596-95cb-8ef805ddc4ff",
+  "task_name": "terminal-bench/qemu-startup",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "qemu-startup",
+    "ref": "sha256:8e58263747da7dc688ad470688fb72825c4ba2c1c40443fa0f52963645bbd999"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "bd03967ee678917f663b6e6b6957432d5cc136a01693275ba26519e38b7821dc",
+  "started_at": "2026-12-19T19:18:08.685214Z",
+  "finished_at": "2026-12-19T19:18:30.711148Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 22.0
+  },
+  "verifier_result": null,
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

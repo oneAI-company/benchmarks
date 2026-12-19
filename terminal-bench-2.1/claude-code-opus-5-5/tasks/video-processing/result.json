@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "14352fd3-8ac0-4770-97ff-40c9558d9594",
+  "task_name": "terminal-bench/video-processing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "video-processing",
+    "ref": "sha256:d3f02e177b49e5768b6ce6709fc4ae3ef2ce0cdecb63b09fc9b07f9d3ddb7203"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "1b34c811ec16da1fb7a40d07b8a8256ea79a83e33fbbe07ce361cd53383850cf",
+  "started_at": "2026-12-19T21:20:36.931115Z",
+  "finished_at": "2026-12-19T21:26:19.274047Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 447295,
+    "cached_tokens": 423039,
+    "output_tokens": 9732,
+    "turn1_input_tokens": 17817,
+    "cost_usd": 0.4005,
+    "elapsed_s": 145.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

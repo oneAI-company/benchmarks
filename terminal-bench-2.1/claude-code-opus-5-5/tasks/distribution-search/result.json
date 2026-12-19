@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "ca1e9dec-a98c-4dc9-9601-7c74c7236690",
+  "task_name": "terminal-bench/distribution-search",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "distribution-search",
+    "ref": "sha256:8787d3004ac4dd9d78f0c14f5b5ef94a4ad3e69d8828d7d35b9fbd7828a69ed1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b92a6ca622e24a97dce2720f090562d729f8423aa03b8e77875c1a217c71ea4c",
+  "started_at": "2026-12-19T16:25:58.352967Z",
+  "finished_at": "2026-12-19T16:29:23.740839Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 57243,
+    "cached_tokens": 50783,
+    "output_tokens": 2058,
+    "turn1_input_tokens": 17764,
+    "cost_usd": 0.0836,
+    "elapsed_s": 56.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

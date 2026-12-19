@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "08dd9b93-6891-4de8-9dc6-b758546c058d",
+  "task_name": "terminal-bench/path-tracing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing",
+    "ref": "sha256:cf56094c881a488b27e9f204a638a7e78ed7d55e12dc3064108c93357190314c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "549aa348dde50ec3824205f402d9686da5d1dedf65ae2bd2ae8806513839fe93",
+  "started_at": "2026-12-19T18:52:20.884708Z",
+  "finished_at": "2026-12-19T18:56:42.059517Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 301928,
+    "cached_tokens": 273975,
+    "output_tokens": 4615,
+    "turn1_input_tokens": 17605,
+    "cost_usd": 0.2868,
+    "elapsed_s": 84.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

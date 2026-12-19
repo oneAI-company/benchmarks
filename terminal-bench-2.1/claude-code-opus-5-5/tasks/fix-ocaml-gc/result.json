@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "fec248d1-06e4-4e3d-ad8a-3d5342cbeb31",
+  "task_name": "terminal-bench/fix-ocaml-gc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "fix-ocaml-gc",
+    "ref": "sha256:2031f3d5224b891fe443a31526b569eb756be2f88b663cb025448af9c4f97e2c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "811cace6625023ba2bed90b8a07aa23affc6bebf77e8e5870f6c8c61e5107ae2",
+  "started_at": "2026-12-19T17:22:37.682572Z",
+  "finished_at": "2026-12-19T17:52:18.168506Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 263810,
+    "cached_tokens": 226872,
+    "output_tokens": 2935,
+    "turn1_input_tokens": 17491,
+    "cost_usd": 0.2887,
+    "elapsed_s": 912.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

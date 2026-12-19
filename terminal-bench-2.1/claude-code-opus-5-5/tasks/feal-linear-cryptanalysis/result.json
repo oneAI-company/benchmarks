@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "280d1c1c-4360-4c02-bfab-bd3eaec31eb7",
+  "task_name": "terminal-bench/feal-linear-cryptanalysis",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "feal-linear-cryptanalysis",
+    "ref": "sha256:0f3234c5fde85f9dc610d94cfefd4c892afb75c9e571f21f18fee66972b67332"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d0b41813a535b13144fc12f12242e1aa9b2ae6088d13afbd5276c8240eec403d",
+  "started_at": "2026-12-19T17:03:50.194706Z",
+  "finished_at": "2026-12-19T17:06:46.703182Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 90949,
+    "cached_tokens": 78351,
+    "output_tokens": 5158,
+    "turn1_input_tokens": 17570,
+    "cost_usd": 0.1818,
+    "elapsed_s": 47.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

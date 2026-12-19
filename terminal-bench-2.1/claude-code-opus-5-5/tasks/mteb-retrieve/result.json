@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "53fe5fc8-5665-4426-b687-7433caaeb3b5",
+  "task_name": "terminal-bench/mteb-retrieve",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mteb-retrieve",
+    "ref": "sha256:fa7c777df6ed8987a2bb144b4b73a1200935bbea69da03a2aaa1dc8aa9bd9dc9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "1781978a0bfb529eaa640df59a8300a6badd8fe39d29a7e9121eca7bd3a75cf8",
+  "started_at": "2026-12-19T18:33:33.000831Z",
+  "finished_at": "2026-12-19T18:38:17.153404Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 73257,
+    "cached_tokens": 67408,
+    "output_tokens": 1825,
+    "turn1_input_tokens": 17480,
+    "cost_usd": 0.0792,
+    "elapsed_s": 46.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

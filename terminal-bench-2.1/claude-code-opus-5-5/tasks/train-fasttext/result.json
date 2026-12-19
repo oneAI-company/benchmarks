@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "train-fasttext-timeout-2026-12-19",
+  "task_name": "terminal-bench/train-fasttext",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "train-fasttext",
+    "ref": "sha256:460fc0818971ec83545a76805267b65459128fad52e68c26a199a0d74022badb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "started_at": "2026-12-19T20:23:00Z",
+  "finished_at": "2026-12-19T21:23:00Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 467872,
+    "cached_tokens": 384207,
+    "output_tokens": 253,
+    "turn1_input_tokens": 17424,
+    "cost_usd": 0.5002,
+    "elapsed_s": 3600.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError",
+    "note": "Exceeded official 3600s Harbor agent timeout while running fastText sweeps (20 Anthropic API calls recorded in stream-json log)."
+  }
+}

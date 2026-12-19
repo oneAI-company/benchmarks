@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2b0ac6fb-3bc9-49a4-9c17-7cf71a68e58a",
+  "task_name": "terminal-bench/schemelike-metacircular-eval",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "schemelike-metacircular-eval",
+    "ref": "sha256:58130c2166c3115276dc8592f358e326ff2d81ea852e3d88636c82fd1dff57e6"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e4525988ae20585b6b90a2f1af2fcc9d18d6363d3cfcdd7be5305199428883d2",
+  "started_at": "2026-12-19T19:45:34.802782Z",
+  "finished_at": "2026-12-19T20:20:08.389059Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 874674,
+    "cached_tokens": 783026,
+    "output_tokens": 27298,
+    "turn1_input_tokens": 17751,
+    "cost_usd": 1.1608,
+    "elapsed_s": 1866.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -25,7 +25,7 @@
   "total_tokens": 3965342,
   "median_turn1_tokens": 1165,
   "median_time_s": 30.0,
-  "safety_note": "6 instant Turn-1 provider safety refusals (0 output tokens); 70/83 (84.3%) excluding safety refusals.",
+  "safety_note": "8 Anthropic public Messages API safety refusals (6 Turn-1, 2 Turn-2: break-filter-js-from-html, crack-7z-hash, dna-assembly, dna-insert, feal-differential-cryptanalysis, feal-linear-cryptanalysis, protein-assembly, vulnerable-secret); 70/81 (86.4%) across the 81 tasks where Anthropic's API allowed both harnesses to execute.",
   "tasks": [
     {
       "task": "adaptive-rejection-sampler",
@@ -61,7 +61,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 1101,
       "elapsed_s": 1.2,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "build-cython-ext",
@@ -229,7 +230,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 956,
       "elapsed_s": 1.4,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "custom-memory-heap-crash",
@@ -277,7 +279,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 1610,
       "elapsed_s": 0.9,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "dna-insert",
@@ -289,7 +292,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 1290,
       "elapsed_s": 1.1,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "extract-elf",
@@ -325,7 +329,8 @@
       "output_tokens": 380,
       "turn1_input_tokens": 1094,
       "elapsed_s": 7.5,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "feal-linear-cryptanalysis",
@@ -337,7 +342,8 @@
       "output_tokens": 696,
       "turn1_input_tokens": 1143,
       "elapsed_s": 10.2,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "filter-js-from-html",
@@ -781,7 +787,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 1852,
       "elapsed_s": 1.4,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "prove-plus-comm",
@@ -1069,7 +1076,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 1036,
       "elapsed_s": 1.2,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "winning-avg-corewars",

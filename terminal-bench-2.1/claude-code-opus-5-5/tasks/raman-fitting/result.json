@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "75709754-89f4-4055-9353-0aad90324c9e",
+  "task_name": "terminal-bench/raman-fitting",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "raman-fitting",
+    "ref": "sha256:97ca4025332b20739da553cab0658f2ead925d1b5b3b9b7664dc9eb5e7fbeab7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "73157911d2f6196d30097f9b7e3388771a0a843500ad23ea31b66ca9ae5b5118",
+  "started_at": "2026-12-19T19:14:26.715624Z",
+  "finished_at": "2026-12-19T19:18:08.668135Z",
+  "agent": "Claude Code",
+  "harness_version": "latest (2026-12-19, effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 139527,
+    "cached_tokens": 130433,
+    "output_tokens": 2776,
+    "turn1_input_tokens": 17569,
+    "cost_usd": 0.1271,
+    "elapsed_s": 48.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
