@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a8ba5789-60a6-4f57-93ec-3f5d2bce6480",
+  "task_name": "terminal-bench/rstan-to-pystan",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "rstan-to-pystan",
+    "ref": "sha256:592f15f75751f3c4999c3d05087f2f8b2a4dbaaedbfad5a30ae54058b80b925f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "2083c5878b9e8232e5a52244781bc31c677e0f39bed2503cf9a246b0b12578c6",
+  "started_at": "2026-12-20T10:17:00.138146Z",
+  "finished_at": "2026-12-20T10:25:49.365050Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 384607,
+    "cached_tokens": 315260,
+    "output_tokens": 9846,
+    "turn1_input_tokens": 11069,
+    "cost_usd": 0.403,
+    "elapsed_s": 480.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

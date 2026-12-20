@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1a6ee831-53ff-4dd4-b850-290867a95842",
+  "task_name": "terminal-bench/bn-fit-modify",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "bn-fit-modify",
+    "ref": "sha256:b5f9644970c17ad9ddb46b7266f7bcd87c761d77d7e6f55d7cfe7284d5ff66e9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "de87a0c253c75b7dfbc68a2fcf120d5bd77b1df632c7469e3d0a3b74321d26c2",
+  "started_at": "2026-12-20T07:16:58.149300Z",
+  "finished_at": "2026-12-20T07:19:20.535154Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 183821,
+    "cached_tokens": 156620,
+    "output_tokens": 10231,
+    "turn1_input_tokens": 10928,
+    "cost_usd": 0.2586,
+    "elapsed_s": 88.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

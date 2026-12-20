@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0d1dcb8b-7287-4015-9007-a584bac36c01",
+  "task_name": "terminal-bench/largest-eigenval",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "largest-eigenval",
+    "ref": "sha256:1b6f17c344d23e97435ba3fa93400d141f6bb7763ed2014fab418830983791b3"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "40a3fe4b82d167abbf65fe4a3d86be67c1f06ed141b5cf7662b6b2391dc06313",
+  "started_at": "2026-12-20T08:41:40.496992Z",
+  "finished_at": "2026-12-20T08:48:04.163457Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 546271,
+    "cached_tokens": 465538,
+    "output_tokens": 45129,
+    "turn1_input_tokens": 10762,
+    "cost_usd": 0.989,
+    "elapsed_s": 347.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

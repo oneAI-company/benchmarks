@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "e40e58f3-3bf1-42e3-832d-1c2d6f96abdb",
+  "task_name": "terminal-bench/constraints-scheduling",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "constraints-scheduling",
+    "ref": "sha256:91dd6f87e1ee508328d5aafbd99a6bd1ccc47bc22671b4aaa4060bda492deb53"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5b311f974587adf67804532222c59395f41a6c984b54a5e96a56dd071ee801dc",
+  "started_at": "2026-12-20T07:40:36.694709Z",
+  "finished_at": "2026-12-20T07:42:34.723367Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 112005,
+    "cached_tokens": 83804,
+    "output_tokens": 5982,
+    "turn1_input_tokens": 11195,
+    "cost_usd": 0.1869,
+    "elapsed_s": 75.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

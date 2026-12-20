@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c6501ec3-0e0d-487f-bfe4-2551f2eaed16",
+  "task_name": "terminal-bench/crack-7z-hash",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "crack-7z-hash",
+    "ref": "sha256:99cbb2269f6bd112d3387fd01cb6900118fe4aded3f75a8d656580a8296a1ae5"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "22789e2dc5cc9b54c430b61556ac8ad3cddb9052d1c7ef349f25acd6f0d1db28",
+  "started_at": "2026-12-20T07:36:25.703269Z",
+  "finished_at": "2026-12-20T07:41:50.241788Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 401458,
+    "cached_tokens": 331062,
+    "output_tokens": 2050,
+    "turn1_input_tokens": 10617,
+    "cost_usd": 0.2916,
+    "elapsed_s": 273.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

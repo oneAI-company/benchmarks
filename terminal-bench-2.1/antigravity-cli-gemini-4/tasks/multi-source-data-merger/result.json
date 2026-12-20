@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "2aa1e03c-7709-4c69-9274-2cb3b696de35",
+  "task_name": "terminal-bench/multi-source-data-merger",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "multi-source-data-merger",
+    "ref": "sha256:70367c38732e1beda7b229968a48d60242277c2fa4db91339c3f064c4c230d49"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "33fa3b988ff60ec62b6ce40ee455208cb083ac1ac46ddc5247e954c88b9d5e8e",
+  "started_at": "2026-12-20T09:19:24.892846Z",
+  "finished_at": "2026-12-20T09:21:20.122605Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 70436,
+    "cached_tokens": 46241,
+    "output_tokens": 5695,
+    "turn1_input_tokens": 11104,
+    "cost_usd": 0.1649,
+    "elapsed_s": 61.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a2ba94a8-aff2-4f61-b255-6a051cad79f0",
+  "task_name": "terminal-bench/query-optimize",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "query-optimize",
+    "ref": "sha256:169496ea6843cb403b0860132675baf7aa0df0ac8b86221068e27d86395260f4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "593405b6a2f6970f0f4c2ca2aff455a3b32bce3eecf8b506cfeeb0fe93b14838",
+  "started_at": "2026-12-20T09:43:37.181128Z",
+  "finished_at": "2026-12-20T10:07:02.546786Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1478146,
+    "cached_tokens": 1308693,
+    "output_tokens": 30214,
+    "turn1_input_tokens": 10724,
+    "cost_usd": 1.1579,
+    "elapsed_s": 526.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

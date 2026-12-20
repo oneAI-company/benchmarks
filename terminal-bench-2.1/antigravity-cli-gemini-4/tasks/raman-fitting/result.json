@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7060e765-fa97-48e7-a684-d3aecd052b32",
+  "task_name": "terminal-bench/raman-fitting",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "raman-fitting",
+    "ref": "sha256:97ca4025332b20739da553cab0658f2ead925d1b5b3b9b7664dc9eb5e7fbeab7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "73157911d2f6196d30097f9b7e3388771a0a843500ad23ea31b66ca9ae5b5118",
+  "started_at": "2026-12-20T09:39:55.737685Z",
+  "finished_at": "2026-12-20T09:43:20.216455Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 403149,
+    "cached_tokens": 355515,
+    "output_tokens": 13718,
+    "turn1_input_tokens": 10754,
+    "cost_usd": 0.402,
+    "elapsed_s": 169.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "de7ba3e6-88ba-4c7f-997b-96ced0224da3",
+  "task_name": "terminal-bench/mcmc-sampling-stan",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mcmc-sampling-stan",
+    "ref": "sha256:443cd2b94ed797944793e97a56527a5dc0f8ad40f78ed418fe1b2e367cf22546"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "6fdb210250c823349d76470d9e3239817fae480378dafe759fd1867346d347cf",
+  "started_at": "2026-12-20T08:59:39.914111Z",
+  "finished_at": "2026-12-20T09:12:42.157222Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 412010,
+    "cached_tokens": 352512,
+    "output_tokens": 10398,
+    "turn1_input_tokens": 10959,
+    "cost_usd": 0.3873,
+    "elapsed_s": 544.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

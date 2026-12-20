@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "07f3e650-d588-41fc-b18a-8a3aefa00b7c",
+  "task_name": "terminal-bench/custom-memory-heap-crash",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "custom-memory-heap-crash",
+    "ref": "sha256:61e021e0304c9818a9be2c9173c8a0938ce5d136e95c5422e099f1fdb2dc080e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a0db695f342c1b72f1b3d0b6c234eb802e970c4758931355e4ceeea4c9e73c37",
+  "started_at": "2026-12-20T07:36:38.374927Z",
+  "finished_at": "2026-12-20T07:40:36.681443Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 364194,
+    "cached_tokens": 309911,
+    "output_tokens": 5252,
+    "turn1_input_tokens": 10882,
+    "cost_usd": 0.2881,
+    "elapsed_s": 108.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

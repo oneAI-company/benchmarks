@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c0290976-434b-4822-874f-c9d9c776cb65",
+  "task_name": "terminal-bench/git-leak-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-leak-recovery",
+    "ref": "sha256:22a9ec10dbd4cd8b99477b70e1944103775ca41de9b9e0025ec4898cd17bd334"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "45308cc1d3e5c665486621c50d95a4789861f41066e85e572eb7ccddb7932720",
+  "started_at": "2026-12-20T08:17:50.879469Z",
+  "finished_at": "2026-12-20T08:19:28.172524Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 111688,
+    "cached_tokens": 91355,
+    "output_tokens": 2836,
+    "turn1_input_tokens": 11710,
+    "cost_usd": 0.1172,
+    "elapsed_s": 54.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

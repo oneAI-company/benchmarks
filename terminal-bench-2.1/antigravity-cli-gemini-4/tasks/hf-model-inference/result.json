@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "91c921bb-e248-41eb-a8be-bd188cc25dfb",
+  "task_name": "terminal-bench/hf-model-inference",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "hf-model-inference",
+    "ref": "sha256:01370f37e61286f920dfca1e471496640ebcc8d06e1cc48d874c790715dbd4ad"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "66ef04e259d5846b2106181c2a22bc1bbc391421a9fd9bf070e7320b022ae256",
+  "started_at": "2026-12-20T08:38:48.125920Z",
+  "finished_at": "2026-12-20T08:41:40.488100Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 145423,
+    "cached_tokens": 114274,
+    "output_tokens": 5132,
+    "turn1_input_tokens": 10912,
+    "cost_usd": 0.1876,
+    "elapsed_s": 92.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

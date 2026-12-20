@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4cc668da-b350-4edc-94e0-6295d273de29",
+  "task_name": "terminal-bench/make-doom-for-mips",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "make-doom-for-mips",
+    "ref": "sha256:2d83dd3dee8e0f055e09973934cf0d7e3169a9cd90704cba5c8940b170be9498"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ecf7ffa820c3c76e07d06ad5042fb5661f3371c24f6c0ee710c36596b802549",
+  "started_at": "2026-12-20T09:01:38.423657Z",
+  "finished_at": "2026-12-20T09:11:01.326937Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 3130738,
+    "cached_tokens": 2973383,
+    "output_tokens": 41287,
+    "turn1_input_tokens": 10710,
+    "cost_usd": 1.5374,
+    "elapsed_s": 514.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

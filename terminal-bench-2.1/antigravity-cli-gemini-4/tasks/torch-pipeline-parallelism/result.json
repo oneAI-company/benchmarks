@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "9f314795-575a-4bc8-b79b-def03de4ccae",
+  "task_name": "terminal-bench/torch-pipeline-parallelism",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "torch-pipeline-parallelism",
+    "ref": "sha256:db605337c749a872cea7b5b413429b3915bb4c3efe0f7875f0c46ce81bd8c4fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "31e565558cd22598a3c2069f771d9d0eee26fb843b77f7b03e00ad4c336fbce9",
+  "started_at": "2026-12-20T10:26:06.311450Z",
+  "finished_at": "2026-12-20T10:32:14.334101Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 159103,
+    "cached_tokens": 110150,
+    "output_tokens": 20836,
+    "turn1_input_tokens": 11008,
+    "cost_usd": 0.4759,
+    "elapsed_s": 222.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

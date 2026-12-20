@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "886fe1e6-a1f5-43b7-b246-5521a9676b8e",
+  "task_name": "terminal-bench/large-scale-text-editing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "large-scale-text-editing",
+    "ref": "sha256:1f1cddc3df15e452fe2d3c6928f6b1e5b5330a7ae67cab373a0d089ea7d334a2"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e2851ab29f9dc799ae4ba2ad8f7495ccd1625476a3954dde8cec09771e41208a",
+  "started_at": "2026-12-20T08:44:51.969930Z",
+  "finished_at": "2026-12-20T08:52:33.005573Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 473847,
+    "cached_tokens": 406813,
+    "output_tokens": 14488,
+    "turn1_input_tokens": 10915,
+    "cost_usd": 0.4794,
+    "elapsed_s": 385.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "36b013b0-a8f5-43e3-9a0e-b7a0596cadef",
+  "task_name": "terminal-bench/video-processing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "video-processing",
+    "ref": "sha256:d3f02e177b49e5768b6ce6709fc4ae3ef2ce0cdecb63b09fc9b07f9d3ddb7203"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "1b34c811ec16da1fb7a40d07b8a8256ea79a83e33fbbe07ce361cd53383850cf",
+  "started_at": "2026-12-20T11:29:09.604814Z",
+  "finished_at": "2026-12-20T11:39:03.318499Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1144092,
+    "cached_tokens": 1042864,
+    "output_tokens": 41689,
+    "turn1_input_tokens": 10914,
+    "cost_usd": 1.0854,
+    "elapsed_s": 523.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

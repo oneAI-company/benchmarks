@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "efd9eb14-aefa-488c-965b-36a752b70359",
+  "task_name": "terminal-bench/modernize-scientific-stack",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "modernize-scientific-stack",
+    "ref": "sha256:67a9952aca67df9c70510acf62faea336644a0e9d379f3aaf9df79f14c8fcb12"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8b7ed959204af91e65a1c364773fce48530405fa42083e2e77037ecf028cddf7",
+  "started_at": "2026-12-20T09:19:44.161877Z",
+  "finished_at": "2026-12-20T09:21:32.327141Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 82471,
+    "cached_tokens": 60292,
+    "output_tokens": 3540,
+    "turn1_input_tokens": 10888,
+    "cost_usd": 0.1287,
+    "elapsed_s": 49.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

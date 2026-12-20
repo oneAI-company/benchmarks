@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "de7861d5-105d-477d-8933-400f74cfa5df",
+  "task_name": "terminal-bench/financial-document-processor",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "financial-document-processor",
+    "ref": "sha256:63dc43a15d9ec401613016e9114d1a93ec860eea63b2db02abfe8060deea30fb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "312889565426c3a4ed49c11531586aa8b7ba947b1507a846347280f44185cdba",
+  "started_at": "2026-12-20T08:01:47.628347Z",
+  "finished_at": "2026-12-20T08:04:27.748550Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 244308,
+    "cached_tokens": 200591,
+    "output_tokens": 7903,
+    "turn1_input_tokens": 10848,
+    "cost_usd": 0.2798,
+    "elapsed_s": 100.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

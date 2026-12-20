@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "913c2820-b630-4a7b-813c-f7e17f9c3b9d",
+  "task_name": "terminal-bench/break-filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "break-filter-js-from-html",
+    "ref": "sha256:678008d1a4fd1e6e1b9b3cc9a327219fe4b410a31eafc52e9099bbf947eea600"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "3b08ac8e870b13a6161363e4152bceaa9c945eb7c3c35cc33c8c5bc19f2a1873",
+  "started_at": "2026-12-20T07:14:30.513438Z",
+  "finished_at": "2026-12-20T07:15:57.501365Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 34.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

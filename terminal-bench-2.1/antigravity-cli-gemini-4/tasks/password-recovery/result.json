@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1100eb7d-baf8-4cec-bad9-1caf6551e6c3",
+  "task_name": "terminal-bench/password-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "password-recovery",
+    "ref": "sha256:9b5c6bdce0cf03f075b21f6a7af5030b825ce07d7b16b37610f3964217ab84a4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a8b12d116b3a8e03e946f0db92b77e789cfa26ecb49a56be5723ff47a03a532d",
+  "started_at": "2026-12-20T09:23:16.619751Z",
+  "finished_at": "2026-12-20T09:25:26.939689Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 243837,
+    "cached_tokens": 196168,
+    "output_tokens": 4609,
+    "turn1_input_tokens": 11733,
+    "cost_usd": 0.2416,
+    "elapsed_s": 88.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

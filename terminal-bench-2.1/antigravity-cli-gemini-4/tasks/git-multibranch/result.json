@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "7f21e90a-4c99-43d2-ab26-969d391cd45f",
+  "task_name": "terminal-bench/git-multibranch",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-multibranch",
+    "ref": "sha256:7759a92a373c967dd31535975bad8659410644025673fe62385444fd2605c5fa"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "abe8a7f8f9dcb0e2170740e4735559b368cecd925ddee09c9ed81a7c67dce90a",
+  "started_at": "2026-12-20T08:14:42.847931Z",
+  "finished_at": "2026-12-20T08:18:31.793352Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 319003,
+    "cached_tokens": 263199,
+    "output_tokens": 9913,
+    "turn1_input_tokens": 10856,
+    "cost_usd": 0.3556,
+    "elapsed_s": 168.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

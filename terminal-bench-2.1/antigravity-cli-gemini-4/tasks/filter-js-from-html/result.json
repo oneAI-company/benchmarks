@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "6fd25ccb-4990-4c84-bbaa-30d7ddf02264",
+  "task_name": "terminal-bench/filter-js-from-html",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "filter-js-from-html",
+    "ref": "sha256:2d1496b6fc62adeccdba7a56f4bc24e5ef265840434d2011234ed20b6c240759"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "53d156752f8706d9e88c598e0e562ddacf52ab478c7655352e939b8f44a5d13b",
+  "started_at": "2026-12-20T08:01:47.602030Z",
+  "finished_at": "2026-12-20T08:11:43.948550Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 572729,
+    "cached_tokens": 489817,
+    "output_tokens": 28588,
+    "turn1_input_tokens": 10723,
+    "cost_usd": 0.751,
+    "elapsed_s": 294.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
