@@ -31,15 +31,6 @@ Across all **81 tasks where Anthropic's API allowed both harnesses to execute** 
 
 On the strict all-89 denominator (including all 8 public-API refusals as failures): One AI Company v0.4 cuts total cost by **63% (`2.7x` cheaper, `$8.70` vs `$23.52`)** and total tokens by **82% (`5.6x` leaner, `3.97M` vs `22.25M`)**.
 
-### Savings vs Official Published `tbench.ai` 2.1 Entries (5-Rep Scale)
-
-- **`Opus 5.5 (One AI Company v0.4)` (`78.7%`, `~$44`, `3.97M` tokens/rep):**
-  - **68% lower cost (`3.1x` cheaper)** and **89% fewer tokens (`9.0x` leaner)** than `Grok 4.5 (Cursor CLI)` (`79.3%`, `$134`, `35.8M` tokens).
-  - **92% lower cost (`12.7x` cheaper)** and **90% fewer tokens (`10.3x` leaner)** than `Fable 5 (Claude Code)` (`83.8%`, `$553`, `40.9M` tokens).
-- **`Gemini 4 (One AI Company v0.4)` (`75.3%`, `~$41`, `6.66M` tokens/rep):**
-  - **69% lower cost (`3.3x` cheaper)** and **81% fewer tokens (`5.4x` leaner)** than `Grok 4.5 (Cursor CLI)`.
-  - **93% lower cost (`13.4x` cheaper)** and **84% fewer tokens (`6.1x` leaner)** than `Fable 5 (Claude Code)`.
-
 ## What Is Included (and What Is Omitted)
 
 To keep benchmark verification 100% transparent without open-sourcing proprietary harness code or prompts:
