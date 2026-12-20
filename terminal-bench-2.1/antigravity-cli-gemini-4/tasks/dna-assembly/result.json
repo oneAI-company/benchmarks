@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "780e91a4-3414-4617-aded-b764dda9066d",
+  "task_name": "terminal-bench/dna-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-assembly",
+    "ref": "sha256:e41a8e94d86019949b08d3b5f88a85f6d943ba0fd85d5e1d5ebb95cb8f66223f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e2acbc34aa5f20bbe3b10d2d297cdec9e6f2086c94a70068f2325e7bb7ab1212",
+  "started_at": "2026-12-20T07:51:07.265643Z",
+  "finished_at": "2026-12-20T07:53:28.489413Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 86.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

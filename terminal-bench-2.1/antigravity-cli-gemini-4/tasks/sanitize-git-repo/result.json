@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3f783ded-251b-4afb-bd47-d33bd9ef9cca",
+  "task_name": "terminal-bench/sanitize-git-repo",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sanitize-git-repo",
+    "ref": "sha256:6e86297715fae62cd499fbdd27013e11a38d05d7e05b7f661cb50b4ecead128f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b2e4391be7422fb3cf8686964979a57704aae85a36bccd2df40e22c049f58e13",
+  "started_at": "2026-12-20T10:11:09.010137Z",
+  "finished_at": "2026-12-20T10:16:11.145649Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1411067,
+    "cached_tokens": 1301474,
+    "output_tokens": 13570,
+    "turn1_input_tokens": 10788,
+    "cost_usd": 0.7276,
+    "elapsed_s": 263.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

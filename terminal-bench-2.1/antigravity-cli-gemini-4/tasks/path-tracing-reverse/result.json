@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "cb799f65-1a35-4655-92f4-8c7d1df7168a",
+  "task_name": "terminal-bench/path-tracing-reverse",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing-reverse",
+    "ref": "sha256:035880d7ef5554b217e53a75ce5e87e43193b7a44c30ad17226a6ab10fc11a6c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0cd6d81623fa783c2f3de9aae84c270b85968dc920dc95d0ecd4ec3a890dc679",
+  "started_at": "2026-12-20T09:25:26.949779Z",
+  "finished_at": "2026-12-20T09:28:42.343880Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 729491,
+    "cached_tokens": 617516,
+    "output_tokens": 13625,
+    "turn1_input_tokens": 11707,
+    "cost_usd": 0.6329,
+    "elapsed_s": 149.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

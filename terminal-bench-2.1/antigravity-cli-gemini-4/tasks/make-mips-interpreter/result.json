@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "39bdadbe-aa09-4925-b71d-d2cfebc1b63c",
+  "task_name": "terminal-bench/make-mips-interpreter",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "make-mips-interpreter",
+    "ref": "sha256:41a55da0abec5d7b32a0c2321f8b18e84000ca8074ae62c6874d6ed4a3a1cd3c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "929f50bc438e551fb6c09fdc9f91ab528e266bc57a79e52c90d398738a553a72",
+  "started_at": "2026-12-20T09:03:24.875996Z",
+  "finished_at": "2026-12-20T09:08:47.761100Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1109949,
+    "cached_tokens": 1002152,
+    "output_tokens": 30222,
+    "turn1_input_tokens": 10690,
+    "cost_usd": 0.927,
+    "elapsed_s": 256.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

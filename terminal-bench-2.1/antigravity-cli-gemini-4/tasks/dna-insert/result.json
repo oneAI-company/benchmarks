@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "cd824326-fc41-438a-bc6b-5f2f43185b82",
+  "task_name": "terminal-bench/dna-insert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-insert",
+    "ref": "sha256:37fc023970e3464c1acc31f43e04a0b4b94758130d340788f261f00764d9e530"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ee918b8953bf437bf764153a84080475e1c2dfa18d0209cc4b19fee12ccce3c",
+  "started_at": "2026-12-20T07:51:07.273004Z",
+  "finished_at": "2026-12-20T07:56:51.945795Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 427884,
+    "cached_tokens": 370792,
+    "output_tokens": 13952,
+    "turn1_input_tokens": 10839,
+    "cost_usd": 0.4362,
+    "elapsed_s": 292.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

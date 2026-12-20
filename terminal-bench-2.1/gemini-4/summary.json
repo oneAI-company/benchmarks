@@ -25,7 +25,7 @@
   "total_tokens": 6662098,
   "median_turn1_tokens": 645,
   "median_time_s": 60.2,
-  "safety_note": "5 Turn-1/2 provider safety filter blocks; 67/84 (79.8%) excluding safety blocks.",
+  "safety_note": "5 Vertex AI default SAFETY blocks (break-filter-js-from-html, feal-differential-cryptanalysis, feal-linear-cryptanalysis, model-extraction-relu-logits, vulnerable-secret); 67/82 (81.7%) across the 82 tasks where Vertex AI allowed both Gemini 4 harnesses to execute.",
   "tasks": [
     {
       "task": "adaptive-rejection-sampler",
@@ -61,7 +61,8 @@
       "output_tokens": 879,
       "turn1_input_tokens": 0,
       "elapsed_s": 41.9,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "build-cython-ext",
@@ -325,7 +326,8 @@
       "output_tokens": 3616,
       "turn1_input_tokens": 1566,
       "elapsed_s": 57.3,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "feal-linear-cryptanalysis",
@@ -337,7 +339,8 @@
       "output_tokens": 470,
       "turn1_input_tokens": 1589,
       "elapsed_s": 48.5,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "filter-js-from-html",
@@ -613,7 +616,8 @@
       "output_tokens": 133,
       "turn1_input_tokens": 578,
       "elapsed_s": 5.1,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "modernize-scientific-stack",
@@ -1069,7 +1073,8 @@
       "output_tokens": 0,
       "turn1_input_tokens": 0,
       "elapsed_s": 156.1,
-      "exception": null
+      "exception": null,
+      "provider_refusal": true
     },
     {
       "task": "winning-avg-corewars",

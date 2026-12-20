@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "e52eec03-f49c-4348-842b-6aee88ba37a7",
+  "task_name": "terminal-bench/kv-store-grpc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "kv-store-grpc",
+    "ref": "sha256:973c5d4c111fb61a344457936f1c36400acd2d9e44389e7b319586fe23a7a307"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "901a4dd5c3078d5155043875a0d07f3583f462c73f919b52855c025e680b1edd",
+  "started_at": "2026-12-20T08:38:48.087454Z",
+  "finished_at": "2026-12-20T08:41:06.506052Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 203320,
+    "cached_tokens": 155408,
+    "output_tokens": 5407,
+    "turn1_input_tokens": 10880,
+    "cost_usd": 0.2482,
+    "elapsed_s": 96.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

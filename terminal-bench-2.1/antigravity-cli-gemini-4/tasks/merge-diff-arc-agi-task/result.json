@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "14e59672-7ed2-4b4d-9a81-93666f3d4a14",
+  "task_name": "terminal-bench/merge-diff-arc-agi-task",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "merge-diff-arc-agi-task",
+    "ref": "sha256:6aab6511a5344ce87698293bb1ce4cc51d9a45f1ad9f0c075d2a83197b36727d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f6ac6f6b96613c5a110b0b0d51172b7cad781c0adc99b556425408d8d3278147",
+  "started_at": "2026-12-20T08:59:39.903658Z",
+  "finished_at": "2026-12-20T09:03:24.862033Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 357734,
+    "cached_tokens": 299692,
+    "output_tokens": 6528,
+    "turn1_input_tokens": 10946,
+    "cost_usd": 0.317,
+    "elapsed_s": 176.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "86f8ffd7-4f3b-4f15-8ae3-c80dabe7ea19",
+  "task_name": "terminal-bench/openssl-selfsigned-cert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "openssl-selfsigned-cert",
+    "ref": "sha256:d4afa2bd2a9ba1420db8d6cfde42ffdb4873ae2d955c35014e8da94444c83302"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "2b70d5535b5873f644fad37b76dbef86a1e42162e018c7bc06316e5e2521929a",
+  "started_at": "2026-12-20T09:21:50.607485Z",
+  "finished_at": "2026-12-20T09:23:16.610653Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 66136,
+    "cached_tokens": 53740,
+    "output_tokens": 4095,
+    "turn1_input_tokens": 10929,
+    "cost_usd": 0.1067,
+    "elapsed_s": 40.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

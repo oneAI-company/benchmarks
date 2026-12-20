@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1720de47-dd01-44ec-9f0e-10d2a31897ed",
+  "task_name": "terminal-bench/build-cython-ext",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "build-cython-ext",
+    "ref": "sha256:35dc561790e73f13e59837828ac0863c0893edc6b71d42cf7d58656c843adf12"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b7e605f001726583c03bcf62835408e03cd413ae917a3a982d6beb4a0f3a01d2",
+  "started_at": "2026-12-20T07:11:09.418148Z",
+  "finished_at": "2026-12-20T07:18:31.500903Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1540893,
+    "cached_tokens": 1410366,
+    "output_tokens": 13840,
+    "turn1_input_tokens": 10992,
+    "cost_usd": 0.8107,
+    "elapsed_s": 383.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

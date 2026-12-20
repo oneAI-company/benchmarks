@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3ac32453-4b75-4860-ac07-69b8a4708f09",
+  "task_name": "terminal-bench/regex-chess",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "regex-chess",
+    "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "64993ab339d437cea9397a033e825663a77d5527a42ef3c2fb2ad25133dcbd4e",
+  "started_at": "2026-12-20T09:39:03.094269Z",
+  "finished_at": "2026-12-20T09:45:26.125890Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 440267,
+    "cached_tokens": 385114,
+    "output_tokens": 33156,
+    "turn1_input_tokens": 11135,
+    "cost_usd": 0.7206,
+    "elapsed_s": 313.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

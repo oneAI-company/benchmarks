@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "86339297-a046-4657-9682-92f7ede6ba2f",
+  "task_name": "terminal-bench/gpt2-codegolf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "gpt2-codegolf",
+    "ref": "sha256:fe42af8e9c5aa927c3b680acd08e43032c84088fa9d770b03ce63dbc66fea4e7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d3ac734dba0344c290f521377e65f68e5005a96d6c76c2ca49a9f06ffa8ed0d5",
+  "started_at": "2026-12-20T08:11:59.074124Z",
+  "finished_at": "2026-12-20T08:17:50.869062Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 528209,
+    "cached_tokens": 470086,
+    "output_tokens": 31129,
+    "turn1_input_tokens": 10713,
+    "cost_usd": 0.7118,
+    "elapsed_s": 292.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

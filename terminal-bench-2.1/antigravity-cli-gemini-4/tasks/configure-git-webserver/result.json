@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "4a6ab1bc-bc91-467e-ae58-e5322dc1a0d1",
+  "task_name": "terminal-bench/configure-git-webserver",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "configure-git-webserver",
+    "ref": "sha256:e3dc712acfecdb1338a889f86c97b37422c3778351253f9aca4236e895fdb36e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "84d7c2fd653dad4307c7d2e9dd4f937ecbcd7ad4d1acf5d2b74c35166634178e",
+  "started_at": "2026-12-20T07:33:32.798676Z",
+  "finished_at": "2026-12-20T07:36:38.362608Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 270174,
+    "cached_tokens": 223993,
+    "output_tokens": 6637,
+    "turn1_input_tokens": 10714,
+    "cost_usd": 0.2717,
+    "elapsed_s": 140.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

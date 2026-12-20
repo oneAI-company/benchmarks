@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "cbfcc764-5ecc-4f6f-9eb1-6d7930e17e1d",
+  "task_name": "terminal-bench/train-fasttext",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "train-fasttext",
+    "ref": "sha256:460fc0818971ec83545a76805267b65459128fad52e68c26a199a0d74022badb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f521c0d2f312c54d2ba22574c94cfe2e646969cc744974ab9faf68aead2bc1b2",
+  "started_at": "2026-12-20T10:26:06.318966Z",
+  "finished_at": "2026-12-20T11:28:54.009871Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 2046994,
+    "cached_tokens": 1895292,
+    "output_tokens": 17829,
+    "turn1_input_tokens": 10655,
+    "cost_usd": 1.0068,
+    "elapsed_s": 3602.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError"
+  }
+}

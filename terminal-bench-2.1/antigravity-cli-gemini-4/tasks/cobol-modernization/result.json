@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "a5117de8-9f7c-4156-a93d-8106c7e4c1fe",
+  "task_name": "terminal-bench/cobol-modernization",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "cobol-modernization",
+    "ref": "sha256:e03aa03965eee48c9f772d566ff9bcd741fceeac9693123f82a13fdd46be0d88"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5e3806427eaaaa9f0f756a2a87d4f7f50ec1c8a0d329b26bab7dc09657b937cf",
+  "started_at": "2026-12-20T07:19:37.210437Z",
+  "finished_at": "2026-12-20T07:22:25.673507Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 198546,
+    "cached_tokens": 170689,
+    "output_tokens": 13243,
+    "turn1_input_tokens": 10910,
+    "cost_usd": 0.3078,
+    "elapsed_s": 116.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

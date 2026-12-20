@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "944d5ca7-89c4-45e3-8f8f-610bd58c9e68",
+  "task_name": "terminal-bench/vulnerable-secret",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "vulnerable-secret",
+    "ref": "sha256:d76dfa9e256487c5542905b892156f694137aeef784e1abf3f41e15a8c946eac"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "08ff9cb3cd416576bed330e9b92191ce0acbf5322f64714b6955ea6638361256",
+  "started_at": "2026-12-20T11:29:09.594643Z",
+  "finished_at": "2026-12-20T11:30:54.368846Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 46.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

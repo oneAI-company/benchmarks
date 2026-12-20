@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "42aaa8a4-7218-43b1-bcf1-0f327e7b6f6d",
+  "task_name": "terminal-bench/fix-ocaml-gc",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "fix-ocaml-gc",
+    "ref": "sha256:2031f3d5224b891fe443a31526b569eb756be2f88b663cb025448af9c4f97e2c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "811cace6625023ba2bed90b8a07aa23affc6bebf77e8e5870f6c8c61e5107ae2",
+  "started_at": "2026-12-20T08:11:59.098607Z",
+  "finished_at": "2026-12-20T08:38:33.181888Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 1209942,
+    "cached_tokens": 1108360,
+    "output_tokens": 13792,
+    "turn1_input_tokens": 10681,
+    "cost_usd": 0.6779,
+    "elapsed_s": 911.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

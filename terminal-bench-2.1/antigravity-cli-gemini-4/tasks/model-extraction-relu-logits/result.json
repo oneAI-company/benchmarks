@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "fe4b91a3-fed2-4cdb-a48e-b045414c6578",
+  "task_name": "terminal-bench/model-extraction-relu-logits",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "model-extraction-relu-logits",
+    "ref": "sha256:1ae5045ad68b5d34c3398b612066a07c4a08b6dc330d28868ec4021e17c94b17"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8b3048320aa04676089f9240563c2d7d381be03d8810bcf5f5d336cab538f523",
+  "started_at": "2026-12-20T09:14:08.486865Z",
+  "finished_at": "2026-12-20T09:19:24.881866Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 333041,
+    "cached_tokens": 287996,
+    "output_tokens": 28966,
+    "turn1_input_tokens": 10737,
+    "cost_usd": 0.6128,
+    "elapsed_s": 251.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

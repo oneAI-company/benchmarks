@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "3b9c3a63-9518-4d57-b28f-3745d93edd11",
+  "task_name": "terminal-bench/install-windows-3.11",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "install-windows-3.11",
+    "ref": "sha256:1f1361b0012e1ad24054e7cfc039829459e8ab0631b3573d9b93499bf6b3563e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "202b47d242c769a8c68fe4e8fba8bf918a22226b61929ccd36120ee5a4241a85",
+  "started_at": "2026-12-20T08:41:06.517371Z",
+  "finished_at": "2026-12-20T08:59:24.429118Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 3851701,
+    "cached_tokens": 3589146,
+    "output_tokens": 22553,
+    "turn1_input_tokens": 10807,
+    "cost_usd": 1.6643,
+    "elapsed_s": 1000.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

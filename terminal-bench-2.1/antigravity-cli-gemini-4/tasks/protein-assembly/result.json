@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "dd9b9c9f-6e35-4207-b381-501d0cf0ed8c",
+  "task_name": "terminal-bench/protein-assembly",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "protein-assembly",
+    "ref": "sha256:c491d45acce234e1aa1d44dcc6778c55fcf875e9eb254b8dd3ae5ef58119621b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c160f31b399d5663784ac3e054e79995ca7cd28d52d60935083e9b8dafb04304",
+  "started_at": "2026-12-20T09:31:24.296939Z",
+  "finished_at": "2026-12-20T09:32:28.217621Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0,
+    "turn1_input_tokens": 0,
+    "cost_usd": 0.0,
+    "elapsed_s": 18.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "NonZeroAgentExitCodeError"
+  }
+}

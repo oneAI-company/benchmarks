@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "6eb25da3-291e-4bf7-bb3e-0bdc1f3b4e1f",
+  "task_name": "terminal-bench/regex-log",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "regex-log",
+    "ref": "sha256:802c16cfd132e6c457529cb864be5a757c1b23b6cadc57f2d01983cb0110292a"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "31dc6115c061b96539a5287090ce41a7a89d3201c291b9b843bd70e416f35c39",
+  "started_at": "2026-12-20T10:07:18.262066Z",
+  "finished_at": "2026-12-20T10:11:08.998526Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 142491,
+    "cached_tokens": 107807,
+    "output_tokens": 15691,
+    "turn1_input_tokens": 10847,
+    "cost_usd": 0.3556,
+    "elapsed_s": 177.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

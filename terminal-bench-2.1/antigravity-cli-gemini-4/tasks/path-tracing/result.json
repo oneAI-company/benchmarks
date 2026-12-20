@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "dacfb577-f212-4872-985c-6914f299b1ee",
+  "task_name": "terminal-bench/path-tracing",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "path-tracing",
+    "ref": "sha256:cf56094c881a488b27e9f204a638a7e78ed7d55e12dc3064108c93357190314c"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "549aa348dde50ec3824205f402d9686da5d1dedf65ae2bd2ae8806513839fe93",
+  "started_at": "2026-12-20T09:21:50.627097Z",
+  "finished_at": "2026-12-20T09:27:36.875233Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 558401,
+    "cached_tokens": 471608,
+    "output_tokens": 26930,
+    "turn1_input_tokens": 10783,
+    "cost_usd": 0.7351,
+    "elapsed_s": 270.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

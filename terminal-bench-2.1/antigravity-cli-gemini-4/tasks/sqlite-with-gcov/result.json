@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "0f5bf8af-d3e2-4edf-8b4d-f81b5b14f035",
+  "task_name": "terminal-bench/sqlite-with-gcov",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sqlite-with-gcov",
+    "ref": "sha256:9f9bd57fbf9f4831e9031755e83aea6b9d60d2b2d54e8a12d48cff4dca3c231d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "243352f9b742b39a4a21fe51a1d88c04cc45ede977e83cc968c9becfaf3f1de2",
+  "started_at": "2026-12-20T10:32:14.355464Z",
+  "finished_at": "2026-12-20T10:36:38.673993Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 371199,
+    "cached_tokens": 307694,
+    "output_tokens": 4798,
+    "turn1_input_tokens": 10640,
+    "cost_usd": 0.3086,
+    "elapsed_s": 220.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

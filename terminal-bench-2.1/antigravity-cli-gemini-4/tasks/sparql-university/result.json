@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "fed2fdd6-ce03-40d8-8ca6-ee54f26608f8",
+  "task_name": "terminal-bench/sparql-university",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sparql-university",
+    "ref": "sha256:02aeca67b6c5b0d2d72c91ab471beb51ded6f42f0dc3dec580e20d489f09a867"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "9c12586c19816f24b248cb8843f317cfef98804c8a6f4fe3717133db79ffca25",
+  "started_at": "2026-12-20T10:33:01.859243Z",
+  "finished_at": "2026-12-20T10:35:44.980253Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 107844,
+    "cached_tokens": 83744,
+    "output_tokens": 11477,
+    "turn1_input_tokens": 10879,
+    "cost_usd": 0.257,
+    "elapsed_s": 119.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

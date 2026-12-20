@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "1114e24a-5a37-417c-9fee-888c4486111e",
+  "task_name": "terminal-bench/portfolio-optimization",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "portfolio-optimization",
+    "ref": "sha256:d112f8945600f18ec47bbbe76935dc05953173cc3d0a375a7aa2712b091584e4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "43497eefff71e8fe8730c3e3e97d29cd9720123be046b9722a7c538bf8a67255",
+  "started_at": "2026-12-20T09:32:28.231198Z",
+  "finished_at": "2026-12-20T09:38:44.949816Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 226766,
+    "cached_tokens": 183638,
+    "output_tokens": 11982,
+    "turn1_input_tokens": 10794,
+    "cost_usd": 0.3367,
+    "elapsed_s": 212.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

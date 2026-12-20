@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "9a3ec51c-781e-423c-af6e-cd50b114f243",
+  "task_name": "terminal-bench/polyglot-c-py",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "polyglot-c-py",
+    "ref": "sha256:25570ccacf63f573a252eaa2a9c62ee8b55f5aa228cc803b5beb39dd6d8afeb7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "d1e52e6139c57528762bbb163dc3f89edb967511d897ac5e7859398d3f44eb3c",
+  "started_at": "2026-12-20T09:25:18.042557Z",
+  "finished_at": "2026-12-20T09:27:54.788995Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 128622,
+    "cached_tokens": 94950,
+    "output_tokens": 9090,
+    "turn1_input_tokens": 10723,
+    "cost_usd": 0.2516,
+    "elapsed_s": 102.9
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

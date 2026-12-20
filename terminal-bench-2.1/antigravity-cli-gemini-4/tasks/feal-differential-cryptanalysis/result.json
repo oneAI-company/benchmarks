@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "ba07e65a-3e09-4bb5-b50c-09a0874fdc0c",
+  "task_name": "terminal-bench/feal-differential-cryptanalysis",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "feal-differential-cryptanalysis",
+    "ref": "sha256:8ea56995fcc43fb94f0e4e15adb12dd28836bf3e9c766b2cc7ae78a7ce90341f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "edacb57935c0b4181a115ac309d3b0e7c26c7cf49ccadf69762822068445df78",
+  "started_at": "2026-12-20T08:01:47.643771Z",
+  "finished_at": "2026-12-20T08:04:20.275953Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 103101,
+    "cached_tokens": 82974,
+    "output_tokens": 9625,
+    "turn1_input_tokens": 11723,
+    "cost_usd": 0.2172,
+    "elapsed_s": 92.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

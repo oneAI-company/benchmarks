@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "5e645aa6-9d0a-4724-b439-a068d9e173fd",
+  "task_name": "terminal-bench/polyglot-rust-c",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "polyglot-rust-c",
+    "ref": "sha256:a33dc72e2278d225513c0724abe2e4539653d5ee7e4c2a90ba2d676586ba9f3d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "aabe829791a3d41a79deb775717a64fab08f286349cb07640e50dcfff6f497be",
+  "started_at": "2026-12-20T09:30:52.755623Z",
+  "finished_at": "2026-12-20T09:32:58.120489Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 88891,
+    "cached_tokens": 63446,
+    "output_tokens": 6549,
+    "turn1_input_tokens": 10736,
+    "cost_usd": 0.1841,
+    "elapsed_s": 58.8
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

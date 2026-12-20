@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "d9072e06-d7d7-446d-8b8c-3c9e0565104e",
+  "task_name": "terminal-bench/overfull-hbox",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "overfull-hbox",
+    "ref": "sha256:3c3b16e4b2de5fea90ca98db242b155a6843f9cc4dfd00be3479985a34bab4f7"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e615e59bebd52c82c6143c646aec4df7e57d2349665320295c2802532e2d283e",
+  "started_at": "2026-12-20T09:21:50.635305Z",
+  "finished_at": "2026-12-20T09:25:18.031554Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 305495,
+    "cached_tokens": 256094,
+    "output_tokens": 8393,
+    "turn1_input_tokens": 10662,
+    "cost_usd": 0.3125,
+    "elapsed_s": 124.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "16f817a2-18fe-475f-982a-9fe66e9e1808",
+  "task_name": "terminal-bench/adaptive-rejection-sampler",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "adaptive-rejection-sampler",
+    "ref": "sha256:bcaa2399985cd57666018025846289ab25e193ae0dd8fb7f0ffab2410c24d4de"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a4726253ad23c3fc46b5cb9c3d21025874e367b18643a3920f636a1fa89e1207",
+  "started_at": "2026-12-20T07:11:09.410042Z",
+  "finished_at": "2026-12-20T07:16:58.140334Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 373664,
+    "cached_tokens": 311354,
+    "output_tokens": 29172,
+    "turn1_input_tokens": 11197,
+    "cost_usd": 0.6712,
+    "elapsed_s": 287.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

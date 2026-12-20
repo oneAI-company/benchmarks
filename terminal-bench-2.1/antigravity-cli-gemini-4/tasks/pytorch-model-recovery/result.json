@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "95b6a3e2-e8a5-42e7-a53d-57abde09ef88",
+  "task_name": "terminal-bench/pytorch-model-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "pytorch-model-recovery",
+    "ref": "sha256:2e628841cff93290919172398e573e794f34c95d9382b7425adde4364022decc"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "e321c0e7501b3f021cfca26520574b343dff3dee6919f2e9dd5ff9e28ffc3725",
+  "started_at": "2026-12-20T09:39:03.112630Z",
+  "finished_at": "2026-12-20T09:44:57.074951Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 396227,
+    "cached_tokens": 343517,
+    "output_tokens": 17289,
+    "turn1_input_tokens": 10923,
+    "cost_usd": 0.469,
+    "elapsed_s": 235.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "c63051d3-7d54-4737-be75-93a7732bf633",
+  "task_name": "terminal-bench/extract-elf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "extract-elf",
+    "ref": "sha256:1ef31d566be4fe3459d5368621ae7ef7a31b23ef675737e473bbc43c8c7b3fce"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "642b0321f77002c7c9a70acb825b31295d0a6baf07a5c3880ca5b30461fbbdcb",
+  "started_at": "2026-12-20T07:51:07.244826Z",
+  "finished_at": "2026-12-20T07:57:10.749633Z",
+  "agent": "Antigravity CLI",
+  "harness_version": "latest (2026-12-20, Vertex ADC)",
+  "model": "Gemini 4",
+  "usage": {
+    "input_tokens": 451741,
+    "cached_tokens": 394070,
+    "output_tokens": 24713,
+    "turn1_input_tokens": 11769,
+    "cost_usd": 0.6028,
+    "elapsed_s": 297.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
