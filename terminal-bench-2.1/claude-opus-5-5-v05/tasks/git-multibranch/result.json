@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "e0814582-6664-480f-8374-0b6ed5f5068b",
+  "task_name": "terminal-bench/git-multibranch",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "git-multibranch",
+    "ref": "sha256:7759a92a373c967dd31535975bad8659410644025673fe62385444fd2605c5fa"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "abe8a7f8f9dcb0e2170740e4735559b368cecd925ddee09c9ed81a7c67dce90a",
+  "started_at": "2026-12-22T02:22:32.841024Z",
+  "finished_at": "2026-12-22T02:23:36.314393Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 12402,
+    "cached_tokens": 9743,
+    "output_tokens": 1905,
+    "turn1_input_tokens": 1273,
+    "cost_usd": 0.05336,
+    "elapsed_s": 22.1,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

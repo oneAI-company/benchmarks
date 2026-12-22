@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "4084e1ed-11f3-499b-8e4d-c229604f6f73",
+  "task_name": "terminal-bench/compile-compcert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "compile-compcert",
+    "ref": "sha256:22bde2a73d62fa46f5ab96f710561a72e8d1aa4266f008605a17f174622ad785"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "48aa77171fd532f9c3ccf3d19c90f9585c84e800340f3b4e2b9536ea9e73d989",
+  "started_at": "2026-12-22T00:37:37.892367Z",
+  "finished_at": "2026-12-22T01:18:29.606304Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 105090,
+    "cached_tokens": 90215,
+    "output_tokens": 3736,
+    "turn1_input_tokens": 1023,
+    "cost_usd": 0.167063,
+    "elapsed_s": 2399.3,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError"
+  }
+}

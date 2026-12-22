@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "620055ca-3855-4e8e-938c-d067c943d658",
+  "task_name": "terminal-bench/sanitize-git-repo",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sanitize-git-repo",
+    "ref": "sha256:6e86297715fae62cd499fbdd27013e11a38d05d7e05b7f661cb50b4ecead128f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b2e4391be7422fb3cf8686964979a57704aae85a36bccd2df40e22c049f58e13",
+  "started_at": "2026-12-22T03:25:15.887868Z",
+  "finished_at": "2026-12-22T03:25:57.837704Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 12136,
+    "cached_tokens": 7422,
+    "output_tokens": 1402,
+    "turn1_input_tokens": 1183,
+    "cost_usd": 0.053107,
+    "elapsed_s": 14.6,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

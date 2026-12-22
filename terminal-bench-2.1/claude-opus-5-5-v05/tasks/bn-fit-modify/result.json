@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "225bb860-42e3-4e2a-8f14-e8b15c4956b4",
+  "task_name": "terminal-bench/bn-fit-modify",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "bn-fit-modify",
+    "ref": "sha256:b5f9644970c17ad9ddb46b7266f7bcd87c761d77d7e6f55d7cfe7284d5ff66e9"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "de87a0c253c75b7dfbc68a2fcf120d5bd77b1df632c7469e3d0a3b74321d26c2",
+  "started_at": "2026-12-22T00:09:00.462948Z",
+  "finished_at": "2026-12-22T00:10:07.869675Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 11252,
+    "cached_tokens": 8479,
+    "output_tokens": 1938,
+    "turn1_input_tokens": 1350,
+    "cost_usd": 0.054345,
+    "elapsed_s": 30.7,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

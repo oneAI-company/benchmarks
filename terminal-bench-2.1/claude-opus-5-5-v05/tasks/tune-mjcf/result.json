@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "d28f0187-8323-402a-a6c6-432fe722ed12",
+  "task_name": "terminal-bench/tune-mjcf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "tune-mjcf",
+    "ref": "sha256:7da0fd3b906624df9eff8829ccd4f19cbb1ba967411b6d64d92b85b2f3fbdfb0"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "f3acebfbcd525ce06e2f0103acd078d66d9afa9ed4e72c380ff9b7302e50f63a",
+  "started_at": "2026-12-22T03:46:43.132651Z",
+  "finished_at": "2026-12-22T03:48:20.005798Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 17677,
+    "cached_tokens": 14291,
+    "output_tokens": 1253,
+    "turn1_input_tokens": 1128,
+    "cost_usd": 0.04485,
+    "elapsed_s": 55.9,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

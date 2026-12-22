@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "4bf97231-ea6d-43a0-b8ee-3bb12edbcb39",
+  "task_name": "terminal-bench/build-pov-ray",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "build-pov-ray",
+    "ref": "sha256:4f08dab602fe2e9e2f42051cc6aef684a88cf2822e8b499b3ca19e670759fddb"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "3426fb4714b5bb0463cc30bd872712a2400b23934b135c40ef7f88b27da4cd7a",
+  "started_at": "2026-12-22T00:06:16.335423Z",
+  "finished_at": "2026-12-22T00:07:37.965208Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 13620,
+    "cached_tokens": 9921,
+    "output_tokens": 1260,
+    "turn1_input_tokens": 1117,
+    "cost_usd": 0.04568,
+    "elapsed_s": 33.2,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "3cf616bb-96ce-4b9b-8f13-68caa04bca0e",
+  "task_name": "terminal-bench/rstan-to-pystan",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "rstan-to-pystan",
+    "ref": "sha256:592f15f75751f3c4999c3d05087f2f8b2a4dbaaedbfad5a30ae54058b80b925f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "2083c5878b9e8232e5a52244781bc31c677e0f39bed2503cf9a246b0b12578c6",
+  "started_at": "2026-12-22T03:26:00.930241Z",
+  "finished_at": "2026-12-22T03:31:36.586946Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 35794,
+    "cached_tokens": 28352,
+    "output_tokens": 2820,
+    "turn1_input_tokens": 1583,
+    "cost_usd": 0.09931,
+    "elapsed_s": 302.5,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

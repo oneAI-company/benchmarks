@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "40bbb27c-78a2-44a2-b5a2-a0d23fbe2ea5",
+  "task_name": "terminal-bench/winning-avg-corewars",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "winning-avg-corewars",
+    "ref": "sha256:a9f2c630fb7d656e96f3a42ade600a8abcb500631d153d62d5ceb2df073bc256"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "ef26211fb0bfc03ae2fddb937acce4df425861a40090d627a267edb3fb15e356",
+  "started_at": "2026-12-22T03:46:27.524671Z",
+  "finished_at": "2026-12-22T03:55:34.994501Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 582506,
+    "cached_tokens": 520838,
+    "output_tokens": 38828,
+    "turn1_input_tokens": 1338,
+    "cost_usd": 1.190321,
+    "elapsed_s": 514.9,
+    "compactions": 2,
+    "offloads": 2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

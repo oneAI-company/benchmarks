@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "d7c9efd7-11ae-48ea-a919-f5f13ab8c186",
+  "task_name": "terminal-bench/sam-cell-seg",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sam-cell-seg",
+    "ref": "sha256:37c182b91df18b9c2ea2dceda47430bbd585e7880c56fca2f1975907ce0df8ce"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "7ec5aad46e3ecdb169a65cf38392d4a87eb37ce0bf4acef3398dbd60af59b2f4",
+  "started_at": "2026-12-22T03:25:15.875526Z",
+  "finished_at": "2026-12-22T03:29:02.439512Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 14643,
+    "cached_tokens": 9066,
+    "output_tokens": 3852,
+    "turn1_input_tokens": 1768,
+    "cost_usd": 0.106795,
+    "elapsed_s": 129.8,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "4700f283-23bb-4376-9bd9-b39737ce3e41",
+  "task_name": "terminal-bench/count-dataset-tokens",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "count-dataset-tokens",
+    "ref": "sha256:cd0574ec8281f53854256acc93702ed1441407c0428849e1dd4f27e863c6b08a"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "0ab655881a4827d9ec8f9930d4c4c8827729b20c978c20ff9cc6317f90660b5c",
+  "started_at": "2026-12-22T00:38:43.805666Z",
+  "finished_at": "2026-12-22T00:40:04.912899Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 12657,
+    "cached_tokens": 9549,
+    "output_tokens": 1295,
+    "turn1_input_tokens": 1067,
+    "cost_usd": 0.043351,
+    "elapsed_s": 60.1,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
