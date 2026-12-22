@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "460f2109-6f05-4f08-b4db-bdbc5cc51a74",
+  "task_name": "terminal-bench/regex-chess",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "regex-chess",
+    "ref": "sha256:e763e0ac1c9759081af0a4a82ba51b8cf9ae5485a93de3bbe42d7d344597bd78"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "64993ab339d437cea9397a033e825663a77d5527a42ef3c2fb2ad25133dcbd4e",
+  "started_at": "2026-12-22T02:58:15.433662Z",
+  "finished_at": "2026-12-22T03:10:19.006141Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 66106,
+    "cached_tokens": 51201,
+    "output_tokens": 11551,
+    "turn1_input_tokens": 1601,
+    "cost_usd": 0.315822,
+    "elapsed_s": 606.0,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "2ce967a8-227d-4762-980a-3a543578fc93",
+  "task_name": "terminal-bench/portfolio-optimization",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "portfolio-optimization",
+    "ref": "sha256:d112f8945600f18ec47bbbe76935dc05953173cc3d0a375a7aa2712b091584e4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "43497eefff71e8fe8730c3e3e97d29cd9720123be046b9722a7c538bf8a67255",
+  "started_at": "2026-12-22T02:53:56.152076Z",
+  "finished_at": "2026-12-22T02:57:20.422429Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 13324,
+    "cached_tokens": 8223,
+    "output_tokens": 2297,
+    "turn1_input_tokens": 1224,
+    "cost_usd": 0.073105,
+    "elapsed_s": 85.8,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

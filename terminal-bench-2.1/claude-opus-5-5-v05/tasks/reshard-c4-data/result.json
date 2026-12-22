@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "5c77dbcc-5ae3-4d3d-a793-1cd68448d2ca",
+  "task_name": "terminal-bench/reshard-c4-data",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "reshard-c4-data",
+    "ref": "sha256:a402bbfede73dd04168d697de9b9146026f69e14c8cd333b6a91fc87e44ecd4b"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "89d8d86b48c2619328d2eb1a86c33a93d1f641fbfb59c4e0626535e246715b65",
+  "started_at": "2026-12-22T03:25:57.848225Z",
+  "finished_at": "2026-12-22T03:39:32.537781Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 56568,
+    "cached_tokens": 45630,
+    "output_tokens": 4199,
+    "turn1_input_tokens": 1318,
+    "cost_usd": 0.1478,
+    "elapsed_s": 652.7,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

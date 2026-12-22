@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "e411bfc7-2a29-49c1-83d0-2eb7bd10ebf3",
+  "task_name": "terminal-bench/dna-insert",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "dna-insert",
+    "ref": "sha256:37fc023970e3464c1acc31f43e04a0b4b94758130d340788f261f00764d9e530"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ee918b8953bf437bf764153a84080475e1c2dfa18d0209cc4b19fee12ccce3c",
+  "started_at": "2026-12-22T01:18:42.794846Z",
+  "finished_at": "2026-12-22T01:19:18.550032Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 1290,
+    "cached_tokens": 836,
+    "output_tokens": 0,
+    "turn1_input_tokens": 1290,
+    "cost_usd": 0.002468,
+    "elapsed_s": 1.0,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

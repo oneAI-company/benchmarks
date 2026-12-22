@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "444f6806-5796-40ad-89fe-c1bc96b63d15",
+  "task_name": "terminal-bench/chess-best-move",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "chess-best-move",
+    "ref": "sha256:9ab8e4b3674282e751edafbd9b5bd551fef995fd6601585a2cdb04fd70c520da"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "aeda768947080f7e68599cb77d4311f1c550fd394994b6582fd223c1a863578e",
+  "started_at": "2026-12-22T00:38:48.059837Z",
+  "finished_at": "2026-12-22T00:39:31.810174Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 7370,
+    "cached_tokens": 5556,
+    "output_tokens": 1127,
+    "turn1_input_tokens": 996,
+    "cost_usd": 0.032722,
+    "elapsed_s": 14.2,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "cd07bf86-310b-4f16-8c3f-d2aa5e4c82ed",
+  "task_name": "terminal-bench/constraints-scheduling",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "constraints-scheduling",
+    "ref": "sha256:91dd6f87e1ee508328d5aafbd99a6bd1ccc47bc22671b4aaa4060bda492deb53"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "5b311f974587adf67804532222c59395f41a6c984b54a5e96a56dd071ee801dc",
+  "started_at": "2026-12-22T00:39:39.203200Z",
+  "finished_at": "2026-12-22T00:40:15.621658Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 8625,
+    "cached_tokens": 5683,
+    "output_tokens": 1098,
+    "turn1_input_tokens": 1905,
+    "cost_usd": 0.037867,
+    "elapsed_s": 10.4,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

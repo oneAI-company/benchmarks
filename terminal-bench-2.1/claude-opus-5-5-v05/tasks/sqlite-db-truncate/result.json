@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "afedffb6-e6aa-4eed-8c29-a96051c988c8",
+  "task_name": "terminal-bench/sqlite-db-truncate",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sqlite-db-truncate",
+    "ref": "sha256:956f038b479cc3b9b493553b57a60a8ff4154526386c3914c0b99e93e1ab6e87"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "673cdff46735ca0b8d83c6c82c0a4e252149d31629e80da9d8439a05d771351c",
+  "started_at": "2026-12-22T03:29:02.451007Z",
+  "finished_at": "2026-12-22T03:29:46.145881Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 19545,
+    "cached_tokens": 14798,
+    "output_tokens": 2397,
+    "turn1_input_tokens": 1015,
+    "cost_usd": 0.074628,
+    "elapsed_s": 22.7,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

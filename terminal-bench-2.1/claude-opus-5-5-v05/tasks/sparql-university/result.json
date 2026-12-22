@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "de64d473-cb69-4c76-a529-fd60dc854920",
+  "task_name": "terminal-bench/sparql-university",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "sparql-university",
+    "ref": "sha256:02aeca67b6c5b0d2d72c91ab471beb51ded6f42f0dc3dec580e20d489f09a867"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "9c12586c19816f24b248cb8843f317cfef98804c8a6f4fe3717133db79ffca25",
+  "started_at": "2026-12-22T03:29:46.157847Z",
+  "finished_at": "2026-12-22T03:30:36.246291Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 31880,
+    "cached_tokens": 23580,
+    "output_tokens": 2164,
+    "turn1_input_tokens": 1319,
+    "cost_usd": 0.089512,
+    "elapsed_s": 22.4,
+    "compactions": 0,
+    "offloads": 1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

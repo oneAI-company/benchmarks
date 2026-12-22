@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "50ae6295-c4a6-43df-b825-228433c0de0b",
+  "task_name": "terminal-bench/custom-memory-heap-crash",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "custom-memory-heap-crash",
+    "ref": "sha256:61e021e0304c9818a9be2c9173c8a0938ce5d136e95c5422e099f1fdb2dc080e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "a0db695f342c1b72f1b3d0b6c234eb802e970c4758931355e4ceeea4c9e73c37",
+  "started_at": "2026-12-22T01:19:24.163324Z",
+  "finished_at": "2026-12-22T01:21:14.602190Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 24368,
+    "cached_tokens": 18703,
+    "output_tokens": 1674,
+    "turn1_input_tokens": 1347,
+    "cost_usd": 0.065561,
+    "elapsed_s": 23.5,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

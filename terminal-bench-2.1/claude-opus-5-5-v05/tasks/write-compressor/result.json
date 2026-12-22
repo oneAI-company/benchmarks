@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "5cfda709-771a-48ab-9a90-7b2f9b043e8d",
+  "task_name": "terminal-bench/write-compressor",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "write-compressor",
+    "ref": "sha256:d9ddd9a8e925e2c566b37b2492cbf995afecefe58874e4043ef78d7f3c892c7e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "17ff45a3beaa04e5f08eb4f3c6136f4b56602bdcca52ade0896cfd341f374e99",
+  "started_at": "2026-12-22T03:55:48.578478Z",
+  "finished_at": "2026-12-22T03:56:50.826355Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 14970,
+    "cached_tokens": 10970,
+    "output_tokens": 2982,
+    "turn1_input_tokens": 1044,
+    "cost_usd": 0.081834,
+    "elapsed_s": 29.4,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "cf3c3235-8dcc-46da-b3aa-ec605f7aa6de",
+  "task_name": "terminal-bench/extract-elf",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "extract-elf",
+    "ref": "sha256:1ef31d566be4fe3459d5368621ae7ef7a31b23ef675737e473bbc43c8c7b3fce"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "642b0321f77002c7c9a70acb825b31295d0a6baf07a5c3880ca5b30461fbbdcb",
+  "started_at": "2026-12-22T01:18:42.786028Z",
+  "finished_at": "2026-12-22T01:19:39.510399Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 7349,
+    "cached_tokens": 4729,
+    "output_tokens": 995,
+    "turn1_input_tokens": 1118,
+    "cost_usd": 0.033962,
+    "elapsed_s": 10.8,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

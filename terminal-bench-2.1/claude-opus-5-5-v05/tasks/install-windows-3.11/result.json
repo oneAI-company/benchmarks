@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "2f6f59a4-ae1a-43de-a7f0-44d1338792e8",
+  "task_name": "terminal-bench/install-windows-3.11",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "install-windows-3.11",
+    "ref": "sha256:1f1361b0012e1ad24054e7cfc039829459e8ab0631b3573d9b93499bf6b3563e"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "202b47d242c769a8c68fe4e8fba8bf918a22226b61929ccd36120ee5a4241a85",
+  "started_at": "2026-12-22T02:21:09.298269Z",
+  "finished_at": "2026-12-22T02:30:17.235864Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 81946,
+    "cached_tokens": 69703,
+    "output_tokens": 5184,
+    "turn1_input_tokens": 1268,
+    "cost_usd": 0.178811,
+    "elapsed_s": 486.2,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

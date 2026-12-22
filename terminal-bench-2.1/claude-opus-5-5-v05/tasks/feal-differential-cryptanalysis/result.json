@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "5d2e93ee-a91f-49fa-9073-e119570489fb",
+  "task_name": "terminal-bench/feal-differential-cryptanalysis",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "feal-differential-cryptanalysis",
+    "ref": "sha256:8ea56995fcc43fb94f0e4e15adb12dd28836bf3e9c766b2cc7ae78a7ce90341f"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "edacb57935c0b4181a115ac309d3b0e7c26c7cf49ccadf69762822068445df78",
+  "started_at": "2026-12-22T01:54:24.321722Z",
+  "finished_at": "2026-12-22T01:55:17.811223Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 3208,
+    "cached_tokens": 1090,
+    "output_tokens": 260,
+    "turn1_input_tokens": 1094,
+    "cost_usd": 0.016023,
+    "elapsed_s": 4.9,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

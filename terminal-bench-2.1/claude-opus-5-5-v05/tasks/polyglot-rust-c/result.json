@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "675b83e3-6e6b-4461-affe-9d84d4aea72b",
+  "task_name": "terminal-bench/polyglot-rust-c",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "polyglot-rust-c",
+    "ref": "sha256:a33dc72e2278d225513c0724abe2e4539653d5ee7e4c2a90ba2d676586ba9f3d"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "aabe829791a3d41a79deb775717a64fab08f286349cb07640e50dcfff6f497be",
+  "started_at": "2026-12-22T02:52:52.097436Z",
+  "finished_at": "2026-12-22T02:53:56.142250Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 4018,
+    "cached_tokens": 1933,
+    "output_tokens": 2149,
+    "turn1_input_tokens": 1101,
+    "cost_usd": 0.053809,
+    "elapsed_s": 24.0,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

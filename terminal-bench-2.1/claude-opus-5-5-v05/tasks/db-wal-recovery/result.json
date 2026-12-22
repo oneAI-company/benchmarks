@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "17a9d98c-0cea-4230-913e-1c72fbcc9761",
+  "task_name": "terminal-bench/db-wal-recovery",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "db-wal-recovery",
+    "ref": "sha256:07e9193513bfce038b9f9d84962ecc85683eee0a642d14ee6fb7104b086ddab4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "c18abdc4fdc3a01bf374c55a9700708fe6a9662077d29db81abb692f0a3c5f6f",
+  "started_at": "2026-12-22T01:18:42.803625Z",
+  "finished_at": "2026-12-22T01:19:24.153525Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 6488,
+    "cached_tokens": 4418,
+    "output_tokens": 842,
+    "turn1_input_tokens": 1160,
+    "cost_usd": 0.028091,
+    "elapsed_s": 9.2,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

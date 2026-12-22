@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "dedb98e7-f890-42f9-9493-12d5a96fbe4a",
+  "task_name": "terminal-bench/code-from-image",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "code-from-image",
+    "ref": "sha256:ef2907bb300d9b3352410c2a75dbf831278c187c073298371870ea9c83526f78"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "fc8d3d89bfdedcbd8bac8a5e2387ed975532bb48a285d106fc37984b9890202f",
+  "started_at": "2026-12-22T00:39:31.819561Z",
+  "finished_at": "2026-12-22T00:40:02.131355Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 8981,
+    "cached_tokens": 6935,
+    "output_tokens": 553,
+    "turn1_input_tokens": 1017,
+    "cost_usd": 0.022678,
+    "elapsed_s": 8.3,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

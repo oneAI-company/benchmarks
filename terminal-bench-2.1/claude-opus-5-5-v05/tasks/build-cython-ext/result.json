@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "a7ecffce-c55d-4687-b8fe-24756271734c",
+  "task_name": "terminal-bench/build-cython-ext",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "build-cython-ext",
+    "ref": "sha256:35dc561790e73f13e59837828ac0863c0893edc6b71d42cf7d58656c843adf12"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "b7e605f001726583c03bcf62835408e03cd413ae917a3a982d6beb4a0f3a01d2",
+  "started_at": "2026-12-22T00:06:16.354249Z",
+  "finished_at": "2026-12-22T00:11:51.809560Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 94028,
+    "cached_tokens": 82672,
+    "output_tokens": 4517,
+    "turn1_input_tokens": 1488,
+    "cost_usd": 0.163648,
+    "elapsed_s": 302.4,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

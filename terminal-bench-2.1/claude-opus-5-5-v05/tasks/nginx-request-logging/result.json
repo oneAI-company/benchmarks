@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "da7bfe3e-ea0f-41b9-9c13-7976b0dafd72",
+  "task_name": "terminal-bench/nginx-request-logging",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "nginx-request-logging",
+    "ref": "sha256:9d1b8bebd989ea0bc8080c3b159480068caf183c5fd61385868b2574b206e097"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "913305d8f286ff121b30e4893217142190b27f12952343f22c0999dd2a4d725e",
+  "started_at": "2026-12-22T02:46:00.471297Z",
+  "finished_at": "2026-12-22T02:46:39.081694Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 6163,
+    "cached_tokens": 4329,
+    "output_tokens": 1194,
+    "turn1_input_tokens": 1585,
+    "cost_usd": 0.033962,
+    "elapsed_s": 16.2,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

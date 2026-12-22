@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "524878b0-b83d-4ecd-909c-0d69b755f23a",
+  "task_name": "terminal-bench/make-doom-for-mips",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "make-doom-for-mips",
+    "ref": "sha256:2d83dd3dee8e0f055e09973934cf0d7e3169a9cd90704cba5c8940b170be9498"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "8ecf7ffa820c3c76e07d06ad5042fb5661f3371c24f6c0ee710c36596b802549",
+  "started_at": "2026-12-22T02:31:08.971631Z",
+  "finished_at": "2026-12-22T02:37:51.993316Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 267013,
+    "cached_tokens": 231990,
+    "output_tokens": 17055,
+    "turn1_input_tokens": 1086,
+    "cost_usd": 0.566945,
+    "elapsed_s": 373.4,
+    "compactions": 1,
+    "offloads": 5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}

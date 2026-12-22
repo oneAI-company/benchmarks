@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "ecabc6d3-cef5-40ba-8066-cee8a2dce1ce",
+  "task_name": "terminal-bench/mcmc-sampling-stan",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "mcmc-sampling-stan",
+    "ref": "sha256:443cd2b94ed797944793e97a56527a5dc0f8ad40f78ed418fe1b2e367cf22546"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "6fdb210250c823349d76470d9e3239817fae480378dafe759fd1867346d347cf",
+  "started_at": "2026-12-22T02:30:33.940529Z",
+  "finished_at": "2026-12-22T02:44:59.342829Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 44723,
+    "cached_tokens": 37912,
+    "output_tokens": 2112,
+    "turn1_input_tokens": 1467,
+    "cost_usd": 0.083888,
+    "elapsed_s": 523.7,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

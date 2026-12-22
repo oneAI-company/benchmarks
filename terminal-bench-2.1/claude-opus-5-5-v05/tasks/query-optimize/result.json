@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "d7ab1103-9248-4af2-8014-ce1fe13ac51b",
+  "task_name": "terminal-bench/query-optimize",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "query-optimize",
+    "ref": "sha256:169496ea6843cb403b0860132675baf7aa0df0ac8b86221068e27d86395260f4"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "593405b6a2f6970f0f4c2ca2aff455a3b32bce3eecf8b506cfeeb0fe93b14838",
+  "started_at": "2026-12-22T03:00:29.168151Z",
+  "finished_at": "2026-12-22T03:25:01.317708Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 22607,
+    "cached_tokens": 18567,
+    "output_tokens": 1858,
+    "turn1_input_tokens": 1106,
+    "cost_usd": 0.061072,
+    "elapsed_s": 653.1,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

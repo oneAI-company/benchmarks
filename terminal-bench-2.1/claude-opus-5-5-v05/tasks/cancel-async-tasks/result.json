@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "2744e73c-62cb-4d09-b664-dcf06ea40e99",
+  "task_name": "terminal-bench/cancel-async-tasks",
+  "task_id": {
+    "org": "terminal-bench",
+    "name": "cancel-async-tasks",
+    "ref": "sha256:a3d048d351136e48070696cda8bb79660dfd74db1fea3b6da88559f0332699c1"
+  },
+  "source": "terminal-bench/terminal-bench-2-1",
+  "task_checksum": "44b08781bbffcbff0555fafbad034389009edeb85c2f83cd10620f91aa24974f",
+  "started_at": "2026-12-22T00:07:37.974806Z",
+  "finished_at": "2026-12-22T00:08:23.947441Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 3189,
+    "cached_tokens": 1926,
+    "output_tokens": 1252,
+    "turn1_input_tokens": 1094,
+    "cost_usd": 0.031754,
+    "elapsed_s": 12.7,
+    "compactions": 0,
+    "offloads": 0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": null
+}
