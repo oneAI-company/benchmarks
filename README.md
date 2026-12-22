@@ -1,13 +1,23 @@
-# One AI Company · Terminal-Bench 2.1 Verified Receipts
+# One AI Company · Verified Benchmark Receipts
 
-Public, independently verifiable Harbor evaluation receipts across all **89 official tasks** of `terminal-bench/terminal-bench-2-1@latest` (356 task receipts across 4 complete full-suite runs):
+Public, independently verifiable Harbor evaluation receipts across:
 
-- **Claude Opus 5.5:** `One AI Company (v0.4)` vs official `Claude Code`
-- **Gemini 4:** `One AI Company (v0.4)` vs official `Antigravity CLI`
+1. **Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1@latest`)** — All **89 official tasks** (`445` task receipts across 5 full runs: `One AI v0.4`, `One AI v0.5`, `Claude Code`, `Antigravity CLI`).
+2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, first 25 deterministic tasks of `v2/hard51_ids.txt`)** — **75 task receipts** across 3 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Claude Code + One AI Drop-in Gateway`, and raw `Claude Code`.
 
 Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)**
 
-## Headline Results (All 89 Official Tasks)
+## SWE-bench Pro V2 · 3-Way Head-to-Head (`Claude Opus 5.5`, 25 `HARD-51` Tasks)
+
+Deterministic first 25 tasks of Scale AI's official `v2/hard51_ids.txt` across real-world multi-file production repositories (`NodeBB`, `Ansible`, `Element`, `Flipt`, `Vuls`, `Teleport`):
+
+| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Output Tokens | Cache Hit |
+|---|---:|---:|---:|---:|---:|---:|
+| **`One AI Harness v0.5`** | **25 / 25 (100.0%)** | **$5.08 (-62.4% / 2.66x)** | **$0.203** | **2.79M (-81.2% / 5.33x)** | **129.3k (-52.8%)** | 84.6% |
+| **`Claude Code` + One AI Drop-in Gateway** | **24 / 25 (96.0%)** | **$11.57 (-14.4%)** | **$0.482** | **11.50M (-22.6%)** | **233.9k (-14.6%)** | 91.4% |
+| **Raw `Claude Code` (`medium`, baseline)** | 24 / 25 (96.0%) | $13.51 | $0.563 | 14.86M | 273.9k | 92.7% |
+
+## Terminal-Bench 2.1 · Headline Results (All 89 Official Tasks)
 
 | Run | Model | Pass Rate (All 89) | 1-Rep Cost | 5-Rep Projected | Cost / Outcome | Tokens / Rep | Cache Hit | Median Time |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
