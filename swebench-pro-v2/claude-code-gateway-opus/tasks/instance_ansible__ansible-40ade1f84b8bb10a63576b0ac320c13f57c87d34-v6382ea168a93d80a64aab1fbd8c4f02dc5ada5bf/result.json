@@ -7,7 +7,7 @@
     "name": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
     "dataset": "SWE-bench_Pro/v2"
   },
-  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
   "task_checksum": "7ddacfb84d94bea2f861e4586896801ca59761edd3df686258fb5f30748cdee5",
   "started_at": "2026-12-22T11:37:45.552970Z",
   "finished_at": "2026-12-22T11:45:08.464697Z",

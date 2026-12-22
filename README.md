@@ -3,19 +3,19 @@
 Public, independently verifiable Harbor evaluation receipts across:
 
 1. **Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1@latest`)** — All **89 official tasks** (`445` task receipts across 5 full runs: `One AI v0.4`, `One AI v0.5`, `Claude Code`, `Antigravity CLI`).
-2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, first 25 deterministic tasks of `v2/hard51_ids.txt`)** — **75 task receipts** across 3 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Claude Code + One AI Drop-in Gateway`, and raw `Claude Code`.
+2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, complete `v2/hard51_ids.txt` — all 51 tasks)** — **153 task receipts** across 3 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Claude Code + One AI Drop-in Gateway`, and raw `Claude Code`.
 
 Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)**
 
-## SWE-bench Pro V2 · 3-Way Head-to-Head (`Claude Opus 5.5`, 25 `HARD-51` Tasks)
+## SWE-bench Pro V2 · Complete 3-Way `HARD-51` (`Claude Opus 5.5`, All 51 Tasks)
 
-Deterministic first 25 tasks of Scale AI's official `v2/hard51_ids.txt` across real-world multi-file production repositories (`NodeBB`, `Ansible`, `Element`, `Flipt`, `Vuls`, `Teleport`):
+All 51 official tasks of Scale AI's `v2/hard51_ids.txt` across real-world multi-file production repositories:
 
-| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Output Tokens | Cache Hit |
+| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Output Tokens | Median Time |
 |---|---:|---:|---:|---:|---:|---:|
-| **`One AI Harness v0.5`** | **25 / 25 (100.0%)** | **$5.08 (-62.4% / 2.66x)** | **$0.203** | **2.79M (-81.2% / 5.33x)** | **129.3k (-52.8%)** | 84.6% |
-| **`Claude Code` + One AI Drop-in Gateway** | **24 / 25 (96.0%)** | **$11.57 (-14.4%)** | **$0.482** | **11.50M (-22.6%)** | **233.9k (-14.6%)** | 91.4% |
-| **Raw `Claude Code` (`medium`, baseline)** | 24 / 25 (96.0%) | $13.51 | $0.563 | 14.86M | 273.9k | 92.7% |
+| **`One AI Harness v0.5`** | **44 / 51 (86.3%)** | **$9.31 (-64.4% / 2.81x)** | **$0.212 (-60.3%)** | **4.93M (-84.4% / 6.39x)** | **239.3k (-54.1%)** | **117.6s (2.3x faster)** |
+| **`Claude Code` + One AI Drop-in Gateway** | **46 / 51 (90.2%)** | **$22.55 (-13.9%)** | **$0.490 (-8.2%)** | **23.26M (-26.2%)** | **446.1k (-14.5%)** | 292.4s |
+| **Raw `Claude Code` (`medium`, baseline)** | 49 / 51 (96.1%) | $26.19 | $0.534 | 31.52M | 521.6k | 268.9s |
 
 ## Terminal-Bench 2.1 · Headline Results (All 89 Official Tasks)
 

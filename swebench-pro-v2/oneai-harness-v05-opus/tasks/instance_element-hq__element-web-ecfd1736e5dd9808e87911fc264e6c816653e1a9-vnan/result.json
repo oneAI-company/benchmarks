@@ -7,7 +7,7 @@
     "name": "instance_element-hq__element-web-ecfd1736e5dd9808e87911fc264e6c816653e1a9-vnan",
     "dataset": "SWE-bench_Pro/v2"
   },
-  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
   "task_checksum": "5653d7caa08ee81e22307773fc0ddac52039ce9cf25914c3b2a02b49da250e94",
   "started_at": "2026-12-22T08:29:48.291291Z",
   "finished_at": "2026-12-22T08:36:05.110576Z",

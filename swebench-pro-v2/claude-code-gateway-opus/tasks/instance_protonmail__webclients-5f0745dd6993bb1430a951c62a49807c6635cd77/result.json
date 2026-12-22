@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "d613e8a6-4ac2-400c-9ac2-d6ac2e7dd95c",
+  "task_name": "swebench-pro/instance_protonmail__webclients-5f0745dd6993bb1430a951c62a49807c6635cd77",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_protonmail__webclients-5f0745dd6993bb1430a951c62a49807c6635cd77",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "5e5555ae3e42bd7a7728327b3e0ee47c636a6c990ed4d2c3498dd1a4654ea451",
+  "started_at": "2026-12-22T17:14:52.770693Z",
+  "finished_at": "2026-12-22T17:29:28.833819Z",
+  "agent": "Claude Code + One AI Gateway",
+  "harness_version": "Gateway v0.5 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 524369,
+    "cached_tokens": 498158,
+    "output_tokens": 9119,
+    "cost_usd": 0.413035,
+    "elapsed_s": 490.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "79bde477-d2a9-4d04-b62c-feb57c8f405a",
+  "task_name": "swebench-pro/instance_navidrome__navidrome-874b17b8f614056df0ef021b5d4f977341084185",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_navidrome__navidrome-874b17b8f614056df0ef021b5d4f977341084185",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "7fc3296c7852d54441483371414a34c5aad6301dd5d58e3574c182992e238e19",
+  "started_at": "2026-12-22T17:39:30.195839Z",
+  "finished_at": "2026-12-22T17:44:40.917971Z",
+  "agent": "Claude Code",
+  "harness_version": "effort=medium",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 462903,
+    "cached_tokens": 442140,
+    "output_tokens": 6220,
+    "cost_usd": 0.316609,
+    "elapsed_s": 258.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
