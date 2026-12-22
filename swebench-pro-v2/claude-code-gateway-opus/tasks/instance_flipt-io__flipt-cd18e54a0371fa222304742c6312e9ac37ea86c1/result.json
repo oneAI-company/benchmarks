@@ -7,7 +7,7 @@
     "name": "instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
     "dataset": "SWE-bench_Pro/v2"
   },
-  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
   "task_checksum": "3e0fcf2fdaf16a9f4c0595408f1576d1da279d57ad91a42a0f705e004fed0486",
   "started_at": "2026-12-22T13:34:13.893559Z",
   "finished_at": "2026-12-22T13:50:44.203870Z",

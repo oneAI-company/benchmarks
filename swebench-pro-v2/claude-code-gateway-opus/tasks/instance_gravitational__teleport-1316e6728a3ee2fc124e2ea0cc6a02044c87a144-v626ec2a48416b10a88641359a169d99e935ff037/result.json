@@ -7,7 +7,7 @@
     "name": "instance_gravitational__teleport-1316e6728a3ee2fc124e2ea0cc6a02044c87a144-v626ec2a48416b10a88641359a169d99e935ff037",
     "dataset": "SWE-bench_Pro/v2"
   },
-  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
   "task_checksum": "d862fbcec6c333b6b6fbff1419e8831c90b459aeef2a282a0103901cfcc50b34",
   "started_at": "2026-12-22T14:26:06.756145Z",
   "finished_at": "2026-12-22T14:33:15.514348Z",

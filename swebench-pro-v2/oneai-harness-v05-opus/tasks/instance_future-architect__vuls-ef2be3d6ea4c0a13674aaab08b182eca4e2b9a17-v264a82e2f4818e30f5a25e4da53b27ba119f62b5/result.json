@@ -7,7 +7,7 @@
     "name": "instance_future-architect__vuls-ef2be3d6ea4c0a13674aaab08b182eca4e2b9a17-v264a82e2f4818e30f5a25e4da53b27ba119f62b5",
     "dataset": "SWE-bench_Pro/v2"
   },
-  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
   "task_checksum": "4cf35824fa6d55b499df9abec7a562294a2aa81ea84f15c9931afc9da514c8e9",
   "started_at": "2026-12-22T11:03:08.073129Z",
   "finished_at": "2026-12-22T11:08:51.638035Z",

@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent
 SUITES = [
     ("terminal-bench-2.1", 89),
-    ("swebench-pro-v2", 25),
+    ("swebench-pro-v2", 51),
 ]
 
 

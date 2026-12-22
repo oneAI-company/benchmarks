@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "96635506-ab22-4e92-b696-c732b6f2d451",
+  "task_name": "swebench-pro/instance_internetarchive__openlibrary-a48fd6ba9482c527602bc081491d9e8ae6e8226c-vfa6ff903cb27f336e17654595dd900fa943dcd91",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_internetarchive__openlibrary-a48fd6ba9482c527602bc081491d9e8ae6e8226c-vfa6ff903cb27f336e17654595dd900fa943dcd91",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "38f184e3b632013a13484576cfb32e9ee28835749b4e9e7ba0f4312f6f71128c",
+  "started_at": "2026-12-22T17:38:00.433050Z",
+  "finished_at": "2026-12-22T17:39:30.156605Z",
+  "agent": "Claude Code",
+  "harness_version": "effort=medium",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 232372,
+    "cached_tokens": 210626,
+    "output_tokens": 5490,
+    "cost_usd": 0.260639,
+    "elapsed_s": 56.3
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
