@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "f284d6e0-69c8-4208-bcf0-6d54520f9e51",
+  "task_name": "swebench-pro/instance_ansible__ansible-b748edea457a4576847a10275678127895d2f02f-v1055803c3a812189a1133297f7f5468579283f86",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_ansible__ansible-b748edea457a4576847a10275678127895d2f02f-v1055803c3a812189a1133297f7f5468579283f86",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "task_checksum": "2aed993b9bdda33ffdac4bc19b92ff29f640c05231cddc4f78a5a6296219a8f8",
+  "started_at": "2026-12-22T11:37:45.576913Z",
+  "finished_at": "2026-12-22T11:42:41.084743Z",
+  "agent": "Claude Code + One AI Gateway",
+  "harness_version": "Gateway v0.5 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 198198,
+    "cached_tokens": 184067,
+    "output_tokens": 6275,
+    "cost_usd": 0.232952,
+    "elapsed_s": 76.1
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

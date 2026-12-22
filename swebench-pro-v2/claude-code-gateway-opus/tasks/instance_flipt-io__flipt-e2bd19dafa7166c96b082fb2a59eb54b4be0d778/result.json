@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "94eedbb5-586d-4109-a45e-f82575697399",
+  "task_name": "swebench-pro/instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "task_checksum": "38bc3a9c2b9ced9c50df62eb1f902175597e65c960d3e6b048b1ba149753e5d0",
+  "started_at": "2026-12-22T13:45:13.608158Z",
+  "finished_at": "2026-12-22T13:57:34.042180Z",
+  "agent": "Claude Code + One AI Gateway",
+  "harness_version": "Gateway v0.5 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 192166,
+    "cached_tokens": 174387,
+    "output_tokens": 5060,
+    "cost_usd": 0.224958,
+    "elapsed_s": 471.5
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

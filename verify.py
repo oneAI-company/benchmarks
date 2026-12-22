@@ -11,15 +11,19 @@ import statistics
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent / "terminal-bench-2.1"
+ROOT_DIR = Path(__file__).resolve().parent
+SUITES = [
+    ("terminal-bench-2.1", 89),
+    ("swebench-pro-v2", 25),
+]
 
 
-def verify_run(run_dir: Path) -> None:
+def verify_run(run_dir: Path, expected_tasks: int) -> None:
     summary = json.loads((run_dir / "summary.json").read_text(encoding="utf-8"))
     tasks_dir = run_dir / "tasks"
     tasks = summary["tasks"]
-    assert len(tasks) == 89, f"{run_dir.name}: expected 89 tasks, got {len(tasks)}"
-    assert len({t["task"] for t in tasks}) == 89, f"{run_dir.name}: duplicate task names"
+    assert len(tasks) == expected_tasks, f"{run_dir.name}: expected {expected_tasks} tasks, got {len(tasks)}"
+    assert len({t["task"] for t in tasks}) == expected_tasks, f"{run_dir.name}: duplicate task names"
 
     passed = 0
     total_cost = 0.0
@@ -68,18 +72,29 @@ def verify_run(run_dir: Path) -> None:
     assert total_cache == summary["total_cached_tokens"]
     assert total_out == summary["total_output_tokens"]
 
+    five_rep = (
+        f" (5x ~${summary['projected_5rep_cost_usd']:.0f})"
+        if "projected_5rep_cost_usd" in summary
+        else ""
+    )
     print(
-        f"[OK] {summary['label']:34s} | {passed}/89 ({summary['pass_rate_pct']}%) | "
-        f"${summary['total_cost_usd']:.2f} (5x ~${summary['projected_5rep_cost_usd']:.0f}) | "
+        f"[OK] {run_dir.parent.name}/{summary['label']:38s} | {passed}/{expected_tasks} ({summary['pass_rate_pct']}%) | "
+        f"${summary['total_cost_usd']:.2f}{five_rep} | "
         f"{summary['total_tokens']/1e6:.2f}M tok | {summary['cache_hit_pct']}% cache | "
         f"{summary['median_time_s']}s med | ctrf verified: {ctrf_checked}"
     )
 
 
 def main() -> int:
-    for run_dir in sorted(p for p in ROOT.iterdir() if p.is_dir()):
-        verify_run(run_dir)
-    print("\nAll published receipts verified cleanly against raw Harbor verifier files.")
+    total_runs = 0
+    for suite_name, expected_tasks in SUITES:
+        suite_dir = ROOT_DIR / suite_name
+        if not suite_dir.is_dir():
+            continue
+        for run_dir in sorted(p for p in suite_dir.iterdir() if p.is_dir()):
+            verify_run(run_dir, expected_tasks)
+            total_runs += 1
+    print(f"\nAll {total_runs} published runs verified cleanly against raw Harbor verifier files.")
     return 0
 
 

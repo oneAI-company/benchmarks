@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "027f9bc6-af2d-49b6-8ad6-2b69501e02e7",
+  "task_name": "swebench-pro/instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "task_checksum": "38bc3a9c2b9ced9c50df62eb1f902175597e65c960d3e6b048b1ba149753e5d0",
+  "started_at": "2026-12-22T10:39:11.470048Z",
+  "finished_at": "2026-12-22T10:48:59.631090Z",
+  "agent": "Claude Code",
+  "harness_version": "effort=medium",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 277151,
+    "cached_tokens": 257094,
+    "output_tokens": 6527,
+    "cost_usd": 0.282224,
+    "elapsed_s": 479.7
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "58f474b4-7446-4126-8bdd-2e3754cbc30a",
+  "task_name": "swebench-pro/instance_element-hq__element-web-772df3021201d9c73835a626df8dcb6334ad9a3e-vnan",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_element-hq__element-web-772df3021201d9c73835a626df8dcb6334ad9a3e-vnan",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 first 25)",
+  "task_checksum": "0f6da6a37f8d1d7cc47c35a7f5ffa46d2f8424c5bffbd2997e1478a983968d82",
+  "started_at": "2026-12-22T08:29:48.269141Z",
+  "finished_at": "2026-12-22T08:45:16.346158Z",
+  "agent": "One AI Company",
+  "harness_version": "v0.5",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 99906,
+    "cached_tokens": 73223,
+    "output_tokens": 5041,
+    "cost_usd": 0.248897,
+    "elapsed_s": 792.4
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
