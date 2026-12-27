@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "395641b7-08bd-4333-8978-2f1c649df972",
+  "task_name": "swebench-pro/instance_ansible__ansible-e9e6001263f51103e96e58ad382660df0f3d0e39-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_ansible__ansible-e9e6001263f51103e96e58ad382660df0f3d0e39-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "11fc8efba32735cea706b95bf25f5810f5ad6f369e82554a7705209500694f37",
+  "started_at": "2026-12-27T14:03:51.046630Z",
+  "finished_at": "2026-12-27T14:07:30.360978Z",
+  "agent": "Pi",
+  "harness_version": "v1.12.0 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 99491,
+    "uncached_input_tokens": 18,
+    "cache_write_tokens": 16308,
+    "cached_tokens": 83165,
+    "output_tokens": 3640,
+    "reasoning_tokens": 381,
+    "turn1_input_tokens": 4277,
+    "steps": 8,
+    "cost_usd": 0.171045,
+    "elapsed_s": 43.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

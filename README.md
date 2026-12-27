@@ -3,19 +3,23 @@
 Public, independently verifiable Harbor evaluation receipts across:
 
 1. **Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1@latest`)** — All **89 official tasks** (`445` task receipts across 5 full runs: `One AI v0.4`, `One AI v0.5`, `Claude Code`, `Antigravity CLI`).
-2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, complete `v2/hard51_ids.txt` — all 51 tasks)** — **153 task receipts** across 3 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Claude Code + One AI Drop-in Gateway`, and raw `Claude Code`.
+2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, complete `v2/hard51_ids.txt` — all 51 tasks)** — **255 task receipts** across 5 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Pi v1.12.0`, `Claude Code + One AI Drop-in Gateway`, `OpenCode V2 v2.6.7`, and raw `Claude Code`.
 
 Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)**
 
-## SWE-bench Pro V2 · Complete 3-Way `HARD-51` (`Claude Opus 5.5`, All 51 Tasks)
+## SWE-bench Pro V2 · Complete 5-Way `HARD-51` (`Claude Opus 5.5`, All 51 Tasks)
 
-All 51 official tasks of Scale AI's `v2/hard51_ids.txt` across real-world multi-file production repositories:
+All 51 official tasks of Scale AI's `v2/hard51_ids.txt` across real-world multi-file production repositories, priced identically on the official Anthropic `Claude Opus 5.5` rate card (`$4/1M` input, `$5/1M` 5m cache write, `$0.20/1M` cache read, `$20/1M` output+thinking):
 
-| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Output Tokens | Median Time |
+| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Output+Think | Median Time |
 |---|---:|---:|---:|---:|---:|---:|
 | **`One AI Harness v0.5`** | **44 / 51 (86.3%)** | **$9.31 (-64.4% / 2.81x)** | **$0.212 (-60.3%)** | **4.93M (-84.4% / 6.39x)** | **239.3k (-54.1%)** | **117.6s (2.3x faster)** |
+| **`Pi` (`v1.12.0`, `effort=medium`)** | 47 / 51 (92.2%) | $22.30 (-14.8%) | $0.474 (-11.2%) | 20.05M (-36.4%) | 525.9k (+0.8%) | 283.0s |
 | **`Claude Code` + One AI Drop-in Gateway** | **46 / 51 (90.2%)** | **$22.55 (-13.9%)** | **$0.490 (-8.2%)** | **23.26M (-26.2%)** | **446.1k (-14.5%)** | 292.4s |
+| **`OpenCode V2` (`v2.6.7`, `effort=medium`)** | 47 / 51 (92.2%) | $25.99 (-0.8%) | $0.553 (+3.5%) | 26.54M (-15.8%) | 518.9k (-0.5%) | 318.8s |
 | **Raw `Claude Code` (`medium`, baseline)** | 49 / 51 (96.1%) | $26.19 | $0.534 | 31.52M | 521.6k | 268.9s |
+
+**Key takeaway vs. lean open-source harnesses (`Pi` and `OpenCode V2`):** A smaller Turn-1 system prompt alone (`4.4k` median Turn-1 on `Pi`, `11.0k` on `OpenCode V2` vs. `17.6k` on `Claude Code`) cuts only **0.8%–14.8%** of real USD cost across long multi-file repos because context still snowballs and output+thinking tokens remain unchanged (`519k–526k`). `One AI Harness v0.5` is **58.2% cheaper (`2.39x`) than `Pi`** and **64.2% cheaper (`2.79x`) than `OpenCode V2`**, using **75.4%–81.4% fewer tokens** and running **2.4x–2.7x faster**.
 
 ## Terminal-Bench 2.1 · Headline Results (All 89 Official Tasks)
 

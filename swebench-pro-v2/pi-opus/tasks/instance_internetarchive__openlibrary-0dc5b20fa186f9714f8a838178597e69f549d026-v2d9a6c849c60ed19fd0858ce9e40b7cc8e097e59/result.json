@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "d9412503-8c42-4dc6-85d6-e0c7a277bc4f",
+  "task_name": "swebench-pro/instance_internetarchive__openlibrary-0dc5b20fa186f9714f8a838178597e69f549d026-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_internetarchive__openlibrary-0dc5b20fa186f9714f8a838178597e69f549d026-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "affea468953fbc1c9c2ec9e6459bd6ddc446d26d7467a6a02e5d17d228ab4fd8",
+  "started_at": "2026-12-27T15:19:51.000119Z",
+  "finished_at": "2026-12-27T15:23:02.373409Z",
+  "agent": "Pi",
+  "harness_version": "v1.12.0 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 204434,
+    "uncached_input_tokens": 30,
+    "cache_write_tokens": 19170,
+    "cached_tokens": 185234,
+    "output_tokens": 5645,
+    "reasoning_tokens": 1111,
+    "turn1_input_tokens": 3668,
+    "steps": 14,
+    "cost_usd": 0.245917,
+    "elapsed_s": 82.2
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}
