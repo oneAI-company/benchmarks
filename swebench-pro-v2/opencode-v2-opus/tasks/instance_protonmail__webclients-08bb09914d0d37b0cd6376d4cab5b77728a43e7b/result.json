@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "eeb7e9cc-f4f0-44b3-aa73-867759461e05",
+  "task_name": "swebench-pro/instance_protonmail__webclients-08bb09914d0d37b0cd6376d4cab5b77728a43e7b",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_protonmail__webclients-08bb09914d0d37b0cd6376d4cab5b77728a43e7b",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "bb214ea8b860482bd5d0b5d7ea90870150ad7e6fbe1f5b6a190e565d187c8ad6",
+  "started_at": "2026-12-27T18:12:12.000159Z",
+  "finished_at": "2026-12-27T18:26:30.609091Z",
+  "agent": "OpenCode V2",
+  "harness_version": "v2.6.7 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 286525,
+    "uncached_input_tokens": 32,
+    "cache_write_tokens": 35863,
+    "cached_tokens": 250630,
+    "output_tokens": 8428,
+    "reasoning_tokens": 3021,
+    "turn1_input_tokens": 10350,
+    "steps": 14,
+    "cost_usd": 0.398129,
+    "elapsed_s": 749.0
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "exception_info": null
+}

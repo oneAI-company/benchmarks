@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "0fd8e859-dcea-4fef-9279-238bd3685cdd",
+  "task_name": "swebench-pro/instance_protonmail__webclients-e65cc5f33719e02e1c378146fb981d27bc24bdf4",
+  "task_id": {
+    "org": "ScaleAI",
+    "name": "instance_protonmail__webclients-e65cc5f33719e02e1c378146fb981d27bc24bdf4",
+    "dataset": "SWE-bench_Pro/v2"
+  },
+  "source": "ScaleAI/SWE-bench_Pro (v2/hard51 all 51 tasks)",
+  "task_checksum": "8c2ec337d7bfbdd8213702196c292a39e4c5e4163fb88e319e74c78ab98676d1",
+  "started_at": "2026-12-27T18:19:08.692692Z",
+  "finished_at": "2026-12-27T19:15:00.213976Z",
+  "agent": "OpenCode V2",
+  "harness_version": "v2.6.7 (effort=medium)",
+  "model": "Claude Opus 5.5",
+  "usage": {
+    "input_tokens": 1938700,
+    "uncached_input_tokens": 82,
+    "cache_write_tokens": 277714,
+    "cached_tokens": 1660904,
+    "output_tokens": 19193,
+    "reasoning_tokens": 7375,
+    "turn1_input_tokens": 10846,
+    "steps": 37,
+    "cost_usd": 2.104939,
+    "elapsed_s": 3002.6
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "exception_info": {
+    "exception_type": "AgentTimeoutError",
+    "exception_message": "Agent execution timed out after 3000.0 seconds"
+  }
+}
