@@ -1,0 +1,45 @@
+{
+  "task": "sql-05-customers-over-1000",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 158,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 509,
+    "latency_ms": 6804.5,
+    "score": 1.0,
+    "output_tokens": 100,
+    "cached_tokens": 0,
+    "thinking_tokens": 409,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00811
+  },
+  "gateway": {
+    "input_tokens": 158,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 500,
+    "latency_ms": 12119.9,
+    "score": 1.0,
+    "output_tokens": 100,
+    "cached_tokens": 0,
+    "thinking_tokens": 400,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00802
+  },
+  "blind_judge_winner": null
+}

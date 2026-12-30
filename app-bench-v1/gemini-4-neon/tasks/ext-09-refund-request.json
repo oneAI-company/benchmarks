@@ -1,0 +1,47 @@
+{
+  "task": "ext-09-refund-request",
+  "category": "extraction",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 253,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 523,
+    "latency_ms": 6422.2,
+    "score": 1.0,
+    "output_tokens": 68,
+    "cached_tokens": 0,
+    "thinking_tokens": 455,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0086
+  },
+  "gateway": {
+    "input_tokens": 253,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 319,
+    "latency_ms": 3957.9,
+    "score": 1.0,
+    "output_tokens": 67,
+    "cached_tokens": 0,
+    "thinking_tokens": 252,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00559
+  },
+  "blind_judge_winner": null
+}

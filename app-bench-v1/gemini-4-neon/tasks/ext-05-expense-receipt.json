@@ -1,0 +1,47 @@
+{
+  "task": "ext-05-expense-receipt",
+  "category": "extraction",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 276,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 712,
+    "latency_ms": 23894.1,
+    "score": 1.0,
+    "output_tokens": 62,
+    "cached_tokens": 0,
+    "thinking_tokens": 650,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01151
+  },
+  "gateway": {
+    "input_tokens": 276,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 443,
+    "latency_ms": 5303.6,
+    "score": 1.0,
+    "output_tokens": 76,
+    "cached_tokens": 0,
+    "thinking_tokens": 367,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00752
+  },
+  "blind_judge_winner": null
+}

@@ -1,0 +1,45 @@
+{
+  "task": "rag-05-multihop-q3-non-us",
+  "category": "rag",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 411,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 4,
+      "total": 4
+    },
+    "total_output_tokens": 583,
+    "latency_ms": 4141.3,
+    "score": 1.0,
+    "output_tokens": 192,
+    "cached_tokens": 0,
+    "thinking_tokens": 391,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00249
+  },
+  "gateway": {
+    "input_tokens": 411,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 4,
+      "total": 4
+    },
+    "total_output_tokens": 207,
+    "latency_ms": 2971.2,
+    "score": 1.0,
+    "output_tokens": 207,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00113
+  },
+  "blind_judge_winner": null
+}

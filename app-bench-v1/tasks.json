@@ -1,0 +1,315 @@
+{
+  "suite": "app-bench-v1",
+  "version": "1.0",
+  "tasks_total": 50,
+  "api_calls_per_arm": 82,
+  "categories": {
+    "rag": "10 multi-doc grounded Q&A, multi-hop synthesis, citation & abstention tasks",
+    "chat": "8 realistic 5-turn product & customer support conversations (40 API calls/arm)",
+    "extraction": "10 noisy business documents -> strict 6-8 field JSON schema extraction",
+    "doc_creation": "10 PRDs, postmortems, RFCs, memos & customer emails with deterministic checklists",
+    "tools_sql": "6 multi-tool function-calling routes + 6 SQLite-executable NL-to-SQL queries"
+  },
+  "tasks": [
+    {
+      "task": "chat-01-saas-billing-support",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-02-api-debugging",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-03-ecommerce-returns",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-04-product-analytics",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-05-security-review",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-06-travel-assistant",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-07-sql-tutor",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "chat-08-b2b-onboarding",
+      "category": "chat",
+      "api_calls_per_arm": 5,
+      "grading": "multi-turn deterministic checks + blind pairwise judge"
+    },
+    {
+      "task": "doc-01-feature-prd",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-02-incident-postmortem",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-03-customer-apology-email",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-04-board-update-memo",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-05-migration-guide",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-06-sales-proposal",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-07-security-questionnaire",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-08-release-notes",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-09-engineering-rfc",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "doc-10-case-study-brief",
+      "category": "doc_creation",
+      "api_calls_per_arm": 1,
+      "grading": "structural checklist + blind pairwise judge"
+    },
+    {
+      "task": "ext-01-saas-invoice",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-02-bug-triage",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-03-vendor-contract",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-04-shipping-manifest",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-05-expense-receipt",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-06-candidate-profile",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-07-security-alert",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-08-insurance-claim",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-09-refund-request",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "ext-10-rfp-requirements",
+      "category": "extraction",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-01-sla-credit",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-02-retention-enterprise",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-03-unanswerable-soc2",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-04-cli-vs-app-limits",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-05-multihop-q3-non-us",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-06-guidance-midpoint-delta",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-07-unanswerable-headcount",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-08-hr-year1-stipend",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-09-hr-flight-meal",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "rag-10-unanswerable-401k",
+      "category": "rag",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-01-count-de-customers",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-02-december-paid-revenue",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-03-revenue-by-country",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-04-top-customer-harness-seats",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-05-customers-over-1000",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "sql-06-category-share",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-01-search-orders",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-02-issue-refund",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-03-update-hard-cap",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-04-get-subscription",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-05-create-p0-ticket",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    },
+    {
+      "task": "tool-06-no-tool-needed",
+      "category": "tools_sql",
+      "api_calls_per_arm": 1,
+      "grading": "deterministic exact/schema/SQLite execution check"
+    }
+  ]
+}

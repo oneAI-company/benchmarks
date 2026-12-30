@@ -1,0 +1,41 @@
+{
+  "task": "rag-07-unanswerable-headcount",
+  "category": "rag",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 435,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 393,
+    "latency_ms": 5154.2,
+    "score": 1.0,
+    "output_tokens": 6,
+    "cached_tokens": 0,
+    "thinking_tokens": 387,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0072
+  },
+  "gateway": {
+    "input_tokens": 435,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 169,
+    "latency_ms": 3760.2,
+    "score": 1.0,
+    "output_tokens": 6,
+    "cached_tokens": 0,
+    "thinking_tokens": 163,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00389
+  },
+  "blind_judge_winner": null
+}

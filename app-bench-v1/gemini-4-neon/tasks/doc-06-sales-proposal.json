@@ -1,0 +1,51 @@
+{
+  "task": "doc-06-sales-proposal",
+  "category": "doc_creation",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 176,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 338,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 3971,
+    "latency_ms": 43979.4,
+    "score": 1.0,
+    "output_tokens": 593,
+    "cached_tokens": 0,
+    "thinking_tokens": 3378,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.06009
+  },
+  "gateway": {
+    "input_tokens": 176,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 326,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2045,
+    "latency_ms": 20536.6,
+    "score": 1.0,
+    "output_tokens": 584,
+    "cached_tokens": 0,
+    "thinking_tokens": 1461,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.03125
+  },
+  "blind_judge_winner": "tie"
+}

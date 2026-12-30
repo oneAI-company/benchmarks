@@ -1,0 +1,45 @@
+{
+  "task": "sql-06-category-share",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 132,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 2,
+      "exp_rows": 2
+    },
+    "total_output_tokens": 481,
+    "latency_ms": 5174.7,
+    "score": 1.0,
+    "output_tokens": 96,
+    "cached_tokens": 0,
+    "thinking_tokens": 385,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0019
+  },
+  "gateway": {
+    "input_tokens": 132,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 2,
+      "exp_rows": 2
+    },
+    "total_output_tokens": 100,
+    "latency_ms": 4339.9,
+    "score": 1.0,
+    "output_tokens": 100,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00052
+  },
+  "blind_judge_winner": null
+}

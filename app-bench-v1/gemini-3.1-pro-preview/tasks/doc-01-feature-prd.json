@@ -1,0 +1,51 @@
+{
+  "task": "doc-01-feature-prd",
+  "category": "doc_creation",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 101,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 369,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2124,
+    "latency_ms": 24051.9,
+    "score": 1.0,
+    "output_tokens": 570,
+    "cached_tokens": 0,
+    "thinking_tokens": 1554,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.02569
+  },
+  "gateway": {
+    "input_tokens": 101,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 382,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1436,
+    "latency_ms": 18400.4,
+    "score": 1.0,
+    "output_tokens": 559,
+    "cached_tokens": 0,
+    "thinking_tokens": 877,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01748
+  },
+  "blind_judge_winner": "direct"
+}

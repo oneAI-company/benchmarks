@@ -1,0 +1,45 @@
+{
+  "task": "rag-06-guidance-midpoint-delta",
+  "category": "rag",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 395,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 2,
+      "total": 2
+    },
+    "total_output_tokens": 479,
+    "latency_ms": 4193.3,
+    "score": 1.0,
+    "output_tokens": 80,
+    "cached_tokens": 0,
+    "thinking_tokens": 399,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00209
+  },
+  "gateway": {
+    "input_tokens": 395,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 2,
+      "total": 2
+    },
+    "total_output_tokens": 91,
+    "latency_ms": 2273.8,
+    "score": 1.0,
+    "output_tokens": 91,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00069
+  },
+  "blind_judge_winner": null
+}

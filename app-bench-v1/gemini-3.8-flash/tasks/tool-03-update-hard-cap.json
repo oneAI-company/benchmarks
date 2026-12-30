@@ -1,0 +1,41 @@
+{
+  "task": "tool-03-update-hard-cap",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 233,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 138,
+    "latency_ms": 1940.5,
+    "score": 1.0,
+    "output_tokens": 42,
+    "cached_tokens": 0,
+    "thinking_tokens": 96,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00069
+  },
+  "gateway": {
+    "input_tokens": 233,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 42,
+    "latency_ms": 3076.1,
+    "score": 1.0,
+    "output_tokens": 42,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00038
+  },
+  "blind_judge_winner": null
+}

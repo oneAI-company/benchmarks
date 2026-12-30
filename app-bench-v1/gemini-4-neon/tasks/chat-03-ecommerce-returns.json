@@ -1,0 +1,151 @@
+{
+  "task": "chat-03-ecommerce-returns",
+  "category": "chat",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "turns_passed": 5,
+    "input_tokens": 1875,
+    "latency_ms": 33413.9,
+    "score": 1.0,
+    "median_turn_latency_ms": 7536.5,
+    "turns_total": 5,
+    "output_tokens": 458,
+    "cached_tokens": 0,
+    "thinking_tokens": 1910,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.04115,
+    "turns": [
+      {
+        "input_tokens": 124,
+        "latency_ms": 8083.3,
+        "output_tokens": 106,
+        "cached_tokens": 0,
+        "thinking_tokens": 414,
+        "turn": 1,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00817
+      },
+      {
+        "input_tokens": 253,
+        "latency_ms": 4452.3,
+        "output_tokens": 72,
+        "cached_tokens": 0,
+        "thinking_tokens": 166,
+        "turn": 2,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00433
+      },
+      {
+        "input_tokens": 355,
+        "latency_ms": 7536.5,
+        "output_tokens": 128,
+        "cached_tokens": 0,
+        "thinking_tokens": 504,
+        "turn": 3,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.01055
+      },
+      {
+        "input_tokens": 512,
+        "latency_ms": 7747.0,
+        "output_tokens": 87,
+        "cached_tokens": 0,
+        "thinking_tokens": 554,
+        "turn": 4,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.01115
+      },
+      {
+        "input_tokens": 631,
+        "latency_ms": 5594.8,
+        "output_tokens": 65,
+        "cached_tokens": 0,
+        "thinking_tokens": 272,
+        "turn": 5,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00695
+      }
+    ]
+  },
+  "gateway": {
+    "turns_passed": 5,
+    "input_tokens": 1985,
+    "latency_ms": 28579.4,
+    "score": 1.0,
+    "median_turn_latency_ms": 5634.4,
+    "turns_total": 5,
+    "output_tokens": 461,
+    "cached_tokens": 0,
+    "thinking_tokens": 1329,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.03305,
+    "turns": [
+      {
+        "input_tokens": 124,
+        "latency_ms": 7128.3,
+        "output_tokens": 140,
+        "cached_tokens": 0,
+        "thinking_tokens": 360,
+        "turn": 1,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00792
+      },
+      {
+        "input_tokens": 287,
+        "latency_ms": 5220.7,
+        "output_tokens": 79,
+        "cached_tokens": 0,
+        "thinking_tokens": 136,
+        "turn": 2,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00414
+      },
+      {
+        "input_tokens": 396,
+        "latency_ms": 5634.4,
+        "output_tokens": 109,
+        "cached_tokens": 0,
+        "thinking_tokens": 294,
+        "turn": 3,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00728
+      },
+      {
+        "input_tokens": 534,
+        "latency_ms": 6398.7,
+        "output_tokens": 78,
+        "cached_tokens": 0,
+        "thinking_tokens": 378,
+        "turn": 4,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00849
+      },
+      {
+        "input_tokens": 644,
+        "latency_ms": 4197.3,
+        "output_tokens": 55,
+        "cached_tokens": 0,
+        "thinking_tokens": 161,
+        "turn": 5,
+        "passed": true,
+        "ok": true,
+        "cost_usd": 0.00522
+      }
+    ]
+  },
+  "blind_judge_winner": "gateway"
+}

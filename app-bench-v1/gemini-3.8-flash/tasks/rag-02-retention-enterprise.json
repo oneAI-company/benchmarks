@@ -1,0 +1,45 @@
+{
+  "task": "rag-02-retention-enterprise",
+  "category": "rag",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 544,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 645,
+    "latency_ms": 5887.2,
+    "score": 1.0,
+    "output_tokens": 79,
+    "cached_tokens": 0,
+    "thinking_tokens": 566,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00283
+  },
+  "gateway": {
+    "input_tokens": 544,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 90,
+    "latency_ms": 3360.6,
+    "score": 1.0,
+    "output_tokens": 90,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0008
+  },
+  "blind_judge_winner": null
+}

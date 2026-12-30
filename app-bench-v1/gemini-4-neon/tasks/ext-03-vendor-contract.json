@@ -1,0 +1,47 @@
+{
+  "task": "ext-03-vendor-contract",
+  "category": "extraction",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 286,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 677,
+    "latency_ms": 8657.9,
+    "score": 1.0,
+    "output_tokens": 78,
+    "cached_tokens": 0,
+    "thinking_tokens": 599,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01101
+  },
+  "gateway": {
+    "input_tokens": 286,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 677,
+    "latency_ms": 6689.8,
+    "score": 1.0,
+    "output_tokens": 94,
+    "cached_tokens": 0,
+    "thinking_tokens": 583,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01106
+  },
+  "blind_judge_winner": null
+}

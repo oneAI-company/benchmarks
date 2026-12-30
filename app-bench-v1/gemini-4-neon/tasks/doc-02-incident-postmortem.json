@@ -1,0 +1,51 @@
+{
+  "task": "doc-02-incident-postmortem",
+  "category": "doc_creation",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 150,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 350,
+      "terms_matched": 6,
+      "terms_total": 6,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2345,
+    "latency_ms": 25460.0,
+    "score": 1.0,
+    "output_tokens": 527,
+    "cached_tokens": 0,
+    "thinking_tokens": 1818,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.03562
+  },
+  "gateway": {
+    "input_tokens": 150,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 347,
+      "terms_matched": 6,
+      "terms_total": 6,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1543,
+    "latency_ms": 19982.4,
+    "score": 1.0,
+    "output_tokens": 534,
+    "cached_tokens": 0,
+    "thinking_tokens": 1009,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.02365
+  },
+  "blind_judge_winner": "tie"
+}

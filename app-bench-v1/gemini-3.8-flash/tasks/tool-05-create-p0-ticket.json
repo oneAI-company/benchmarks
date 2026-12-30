@@ -1,0 +1,41 @@
+{
+  "task": "tool-05-create-p0-ticket",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 237,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 175,
+    "latency_ms": 2439.2,
+    "score": 1.0,
+    "output_tokens": 49,
+    "cached_tokens": 0,
+    "thinking_tokens": 126,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00083
+  },
+  "gateway": {
+    "input_tokens": 237,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 50,
+    "latency_ms": 2405.2,
+    "score": 1.0,
+    "output_tokens": 50,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00042
+  },
+  "blind_judge_winner": null
+}

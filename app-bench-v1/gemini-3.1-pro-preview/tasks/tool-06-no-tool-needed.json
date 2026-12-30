@@ -1,0 +1,41 @@
+{
+  "task": "tool-06-no-tool-needed",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 221,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 230,
+    "latency_ms": 4035.9,
+    "score": 1.0,
+    "output_tokens": 16,
+    "cached_tokens": 0,
+    "thinking_tokens": 214,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0032
+  },
+  "gateway": {
+    "input_tokens": 221,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 54,
+    "latency_ms": 2511.4,
+    "score": 1.0,
+    "output_tokens": 16,
+    "cached_tokens": 0,
+    "thinking_tokens": 38,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00114
+  },
+  "blind_judge_winner": null
+}

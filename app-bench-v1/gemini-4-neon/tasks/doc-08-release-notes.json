@@ -1,0 +1,51 @@
+{
+  "task": "doc-08-release-notes",
+  "category": "doc_creation",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 157,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 217,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 3905,
+    "latency_ms": 33510.1,
+    "score": 1.0,
+    "output_tokens": 340,
+    "cached_tokens": 0,
+    "thinking_tokens": 3565,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.05905
+  },
+  "gateway": {
+    "input_tokens": 157,
+    "grade": {
+      "passed": false,
+      "score": 0.857,
+      "words": 201,
+      "terms_matched": 4,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1699,
+    "latency_ms": 17768.3,
+    "score": 0.857,
+    "output_tokens": 337,
+    "cached_tokens": 0,
+    "thinking_tokens": 1362,
+    "passed": false,
+    "ok": true,
+    "cost_usd": 0.02601
+  },
+  "blind_judge_winner": "tie"
+}

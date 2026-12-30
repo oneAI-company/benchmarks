@@ -1,0 +1,45 @@
+{
+  "task": "rag-08-hr-year1-stipend",
+  "category": "rag",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 323,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 2,
+      "total": 2
+    },
+    "total_output_tokens": 470,
+    "latency_ms": 3372.9,
+    "score": 1.0,
+    "output_tokens": 111,
+    "cached_tokens": 0,
+    "thinking_tokens": 359,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.002
+  },
+  "gateway": {
+    "input_tokens": 323,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 2,
+      "total": 2
+    },
+    "total_output_tokens": 139,
+    "latency_ms": 1850.7,
+    "score": 1.0,
+    "output_tokens": 139,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00081
+  },
+  "blind_judge_winner": null
+}

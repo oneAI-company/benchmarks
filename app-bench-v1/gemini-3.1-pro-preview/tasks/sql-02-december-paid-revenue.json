@@ -1,0 +1,45 @@
+{
+  "task": "sql-02-december-paid-revenue",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 129,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 328,
+    "latency_ms": 4124.9,
+    "score": 1.0,
+    "output_tokens": 72,
+    "cached_tokens": 0,
+    "thinking_tokens": 256,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00419
+  },
+  "gateway": {
+    "input_tokens": 129,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 230,
+    "latency_ms": 3939.9,
+    "score": 1.0,
+    "output_tokens": 72,
+    "cached_tokens": 0,
+    "thinking_tokens": 158,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00307
+  },
+  "blind_judge_winner": null
+}

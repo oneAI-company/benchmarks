@@ -1,0 +1,47 @@
+{
+  "task": "ext-06-candidate-profile",
+  "category": "extraction",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 128,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 604,
+    "latency_ms": 6794.7,
+    "score": 1.0,
+    "output_tokens": 95,
+    "cached_tokens": 0,
+    "thinking_tokens": 509,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0075
+  },
+  "gateway": {
+    "input_tokens": 128,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 449,
+    "latency_ms": 5776.3,
+    "score": 1.0,
+    "output_tokens": 95,
+    "cached_tokens": 0,
+    "thinking_tokens": 354,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00569
+  },
+  "blind_judge_winner": null
+}

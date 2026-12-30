@@ -1,0 +1,41 @@
+{
+  "task": "tool-04-get-subscription",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 224,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 288,
+    "latency_ms": 4819.4,
+    "score": 1.0,
+    "output_tokens": 38,
+    "cached_tokens": 0,
+    "thinking_tokens": 250,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0039
+  },
+  "gateway": {
+    "input_tokens": 224,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 137,
+    "latency_ms": 3394.2,
+    "score": 1.0,
+    "output_tokens": 38,
+    "cached_tokens": 0,
+    "thinking_tokens": 99,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00214
+  },
+  "blind_judge_winner": null
+}

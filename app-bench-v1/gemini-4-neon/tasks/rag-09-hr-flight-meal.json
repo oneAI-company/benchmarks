@@ -1,0 +1,45 @@
+{
+  "task": "rag-09-hr-flight-meal",
+  "category": "rag",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 373,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 4,
+      "total": 4
+    },
+    "total_output_tokens": 724,
+    "latency_ms": 8519.6,
+    "score": 1.0,
+    "output_tokens": 116,
+    "cached_tokens": 0,
+    "thinking_tokens": 608,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01198
+  },
+  "gateway": {
+    "input_tokens": 373,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 4,
+      "total": 4
+    },
+    "total_output_tokens": 609,
+    "latency_ms": 7998.1,
+    "score": 1.0,
+    "output_tokens": 105,
+    "cached_tokens": 0,
+    "thinking_tokens": 504,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0103
+  },
+  "blind_judge_winner": null
+}
