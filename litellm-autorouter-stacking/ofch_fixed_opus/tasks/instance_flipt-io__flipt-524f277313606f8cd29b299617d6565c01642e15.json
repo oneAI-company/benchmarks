@@ -1,0 +1,16 @@
+{
+  "task": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 379.6,
+  "api_calls": 8,
+  "input_tokens": 211296,
+  "cached_tokens": 160054,
+  "cache_write_tokens": 48451,
+  "output_tokens": 13478,
+  "cost_usd": 0.520835,
+  "models_used": {
+    "claude-opus-5-6": 7,
+    "claude-haiku-5-5": 1
+  }
+}

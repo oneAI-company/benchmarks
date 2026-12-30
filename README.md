@@ -5,6 +5,7 @@ Public, independently verifiable Harbor evaluation receipts across:
 1. **Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1@latest`)** — All **89 official tasks** (`445` task receipts across 5 full runs: `One AI v0.4`, `One AI v0.5`, `Claude Code`, `Antigravity CLI`).
 2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, complete `v2/hard51_ids.txt` — all 51 tasks)** — **255 task receipts** across 5 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Pi v1.12.0`, `Claude Code + One AI Drop-in Gateway`, `OpenCode V2 v2.6.7`, and raw `Claude Code`.
 3. **App-Bench v1 (`app-bench-v1/`)** — **150 paired A/B task receipts** (`492` live API calls across 3 frontier models: `gemini-3.8-flash`, `gemini-4-neon`, `gemini-3.1-pro-preview`) testing **One AI Company Gateway** on production AI app workloads (RAG, 5-turn chat, JSON extraction, document creation, function calling & SQL).
+4. **LiteLLM Auto-Router + OFCH Stacking (`litellm-autorouter-stacking/`)** — **76 paired SWE-bench Pro V2 task receipts** (`19` tasks × `4` arms) testing whether **One AI Company Harness (OFCH)** stacks additional savings on top of stock open-source **LiteLLM Proxy `1.115.1`** with **Auto-Router** (`claude-opus-5-6`, `claude-sonnet-5-6`, `claude-haiku-5-5`).
 
 Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)** · App Gateway: **[oneai.company/gateway](https://oneai.company/gateway)**
 
@@ -17,6 +18,17 @@ Direct Vertex AI vs. **One AI Company Gateway** with zero prompt edits, zero mod
 | **`gemini-3.8-flash`** | 46/50 → 45/50 | 98.2% → **98.5%** | $0.2424 | **$0.1011** | **−58.3%** | **−94.6%** | **−42.5%** | 2W / 11T / 5L |
 | **`gemini-4-neon`** | 48/50 → 47/50 | 99.4% → 99.1% | $1.6001 | **$0.9623** | **−39.9%** | **−47.6%** | **−51.9%** | **4W / 11T / 3L** |
 | **`gemini-3.1-pro-preview`** | 43/50 → **44/50** | 97.9% → 97.6% | $0.9218 | **$0.6721** | **−27.1%** | **−35.2%** | **−11.7%** | 3W / 8T / 7L |
+
+## LiteLLM Auto-Router + OFCH Stacking (19 Paired SWE-bench Pro V2 Tasks · 76 Trials)
+
+Stock open-source LiteLLM Proxy `1.115.1` (`cache_aware_routing: true`, Auto-Router across `claude-opus-5-6`, `claude-sonnet-5-6`, `claude-haiku-5-5`). Full receipts in [`litellm-autorouter-stacking/`](litellm-autorouter-stacking/README.md):
+
+| Arm | Solved | Total Cost | Cost / Solved | Total Tokens | Median Time | vs. CC Opus 5.6 |
+|---|---:|---:|---:|---:|---:|---:|
+| **Claude Code + fixed Opus 5.6** | 18 / 19 (94.7%) | $15.03 | $0.835 | 8.79M | 609.0s | Baseline |
+| **Claude Code + LiteLLM Auto-Router** | 18 / 19 (94.7%) | $7.48 | $0.415 | 7.61M | 457.9s | **−50.3%** |
+| **OFCH + fixed Opus 5.6** | 18 / 19 (94.7%) | $10.36 | $0.576 | 3.15M | 379.6s | **−31.1%** |
+| **OFCH + LiteLLM Auto-Router (stacked)** | **17 / 19 (89.5%)** | **$4.86** | **$0.286** | **3.25M** | **361.6s** | **−65.7%** *(−31.1% on top of LiteLLM)* |
 
 ## SWE-bench Pro V2 · Complete 5-Way `HARD-51` (`Claude Opus 5.5`, All 51 Tasks)
 

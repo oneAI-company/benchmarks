@@ -1,0 +1,15 @@
+{
+  "task": "instance_element-hq__element-web-772df3021201d9c73835a626df8dcb6334ad9a3e-vnan",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 986.3,
+  "api_calls": 9,
+  "input_tokens": 491130,
+  "cached_tokens": 377495,
+  "cache_write_tokens": 113615,
+  "output_tokens": 10988,
+  "cost_usd": 0.863415,
+  "models_used": {
+    "claude-opus-5-6": 9
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task": "instance_element-hq__element-web-772df3021201d9c73835a626df8dcb6334ad9a3e-vnan",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 1313.8,
+  "api_calls": 10,
+  "input_tokens": 455095,
+  "cached_tokens": 373451,
+  "cache_write_tokens": 81624,
+  "output_tokens": 8955,
+  "cost_usd": 0.330996,
+  "models_used": {
+    "claude-sonnet-5-6": 10
+  }
+}
