@@ -1,0 +1,330 @@
+{
+  "suite": "litellm-autorouter-stacking",
+  "dataset": "ScaleAI/SWE-bench_Pro (19 paired tasks from v2/hard51_ids.txt)",
+  "arm": "ofch_litellm_auto",
+  "label": "OFCH + LiteLLM Auto-Router (stacked)",
+  "agent": "One AI Company Harness + LiteLLM 1.115.1",
+  "model": "claude-auto-latest (Opus 5.6 / Sonnet 5.6 / Haiku 5.5)",
+  "total_tasks": 19,
+  "completed": 19,
+  "passed": 17,
+  "failed": 2,
+  "pass_rate_pct": 89.5,
+  "total_cost_usd": 4.8622,
+  "cost_per_task_usd": 0.2559,
+  "cost_per_solved_usd": 0.286,
+  "total_input_tokens": 3026014,
+  "total_cached_tokens": 2022147,
+  "cache_hit_pct": 66.8,
+  "total_output_tokens": 218987,
+  "total_tokens": 3245001,
+  "median_time_s": 361.6,
+  "models_used": {
+    "claude-sonnet-5-6": 150,
+    "claude-opus-5-6": 4,
+    "claude-haiku-5-5": 15
+  },
+  "tasks": [
+    {
+      "task": "instance_NodeBB__NodeBB-8168c6c40707478f71b8af60300830fe554c778c-vf2cf3cbd463b7ad942381f1c6d077626485a1e9e",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 143.2,
+      "api_calls": 5,
+      "input_tokens": 97746,
+      "cached_tokens": 67188,
+      "cache_write_tokens": 30546,
+      "output_tokens": 7083,
+      "cost_usd": 0.154035,
+      "models_used": {
+        "claude-sonnet-5-6": 5
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+      "passed": false,
+      "reward": 0.0,
+      "elapsed_s": 210.1,
+      "api_calls": 6,
+      "input_tokens": 136501,
+      "cached_tokens": 78826,
+      "cache_write_tokens": 56352,
+      "output_tokens": 22612,
+      "cost_usd": 0.461064,
+      "models_used": {
+        "claude-sonnet-5-6": 3,
+        "claude-opus-5-6": 2,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-b748edea457a4576847a10275678127895d2f02f-v1055803c3a812189a1133297f7f5468579283f86",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 122.6,
+      "api_calls": 4,
+      "input_tokens": 35794,
+      "cached_tokens": 23213,
+      "cache_write_tokens": 12571,
+      "output_tokens": 5971,
+      "cost_usd": 0.093582,
+      "models_used": {
+        "claude-sonnet-5-6": 4
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-c1f2df47538b884a43320f53e787197793b105e8-v906c969b551b346ef54a2c0b41e04f632b7b73c2",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 352.3,
+      "api_calls": 5,
+      "input_tokens": 61628,
+      "cached_tokens": 39554,
+      "cache_write_tokens": 22062,
+      "output_tokens": 7888,
+      "cost_usd": 0.138118,
+      "models_used": {
+        "claude-sonnet-5-6": 5
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-d33bedc48fdd933b5abd65a77c081876298e2f07-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 179.3,
+      "api_calls": 12,
+      "input_tokens": 180026,
+      "cached_tokens": 134243,
+      "cache_write_tokens": 43477,
+      "output_tokens": 11031,
+      "cost_usd": 0.221402,
+      "models_used": {
+        "claude-sonnet-5-6": 11,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-d62496fe416623e88b90139dc7917080cb04ce70-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 125.8,
+      "api_calls": 5,
+      "input_tokens": 53393,
+      "cached_tokens": 37442,
+      "cache_write_tokens": 15939,
+      "output_tokens": 3922,
+      "cost_usd": 0.08291,
+      "models_used": {
+        "claude-sonnet-5-6": 5
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-d72025be751c894673ba85caa063d835a0ad3a8c-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 553.5,
+      "api_calls": 7,
+      "input_tokens": 155266,
+      "cached_tokens": 111690,
+      "cache_write_tokens": 41718,
+      "output_tokens": 16013,
+      "cost_usd": 0.264503,
+      "models_used": {
+        "claude-sonnet-5-6": 6,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-de5858f48dc9e1ce9117034e0d7e76806f420ca8-v1055803c3a812189a1133297f7f5468579283f86",
+      "passed": false,
+      "reward": 0.0,
+      "elapsed_s": 244.3,
+      "api_calls": 10,
+      "input_tokens": 152722,
+      "cached_tokens": 110118,
+      "cache_write_tokens": 40794,
+      "output_tokens": 10833,
+      "cost_usd": 0.210243,
+      "models_used": {
+        "claude-sonnet-5-6": 9,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_ansible__ansible-e9e6001263f51103e96e58ad382660df0f3d0e39-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 154.6,
+      "api_calls": 7,
+      "input_tokens": 70918,
+      "cached_tokens": 47707,
+      "cache_write_tokens": 21380,
+      "output_tokens": 4710,
+      "cost_usd": 0.09423,
+      "models_used": {
+        "claude-sonnet-5-6": 6,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_element-hq__element-web-66d0b318bc6fee0d17b54c1781d6ab5d5d323135-vnan",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 724.0,
+      "api_calls": 10,
+      "input_tokens": 264987,
+      "cached_tokens": 158860,
+      "cache_write_tokens": 104579,
+      "output_tokens": 19009,
+      "cost_usd": 0.456308,
+      "models_used": {
+        "claude-sonnet-5-6": 9,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_element-hq__element-web-772df3021201d9c73835a626df8dcb6334ad9a3e-vnan",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 627.3,
+      "api_calls": 14,
+      "input_tokens": 215217,
+      "cached_tokens": 166791,
+      "cache_write_tokens": 46429,
+      "output_tokens": 10591,
+      "cost_usd": 0.227572,
+      "models_used": {
+        "claude-sonnet-5-6": 13,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_element-hq__element-web-ecfd1736e5dd9808e87911fc264e6c816653e1a9-vnan",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 361.6,
+      "api_calls": 7,
+      "input_tokens": 76378,
+      "cached_tokens": 51801,
+      "cache_write_tokens": 23430,
+      "output_tokens": 8610,
+      "cost_usd": 0.138691,
+      "models_used": {
+        "claude-sonnet-5-6": 6,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-2ca5dfb3513e4e786d2b037075617cccc286d5c3",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 826.5,
+      "api_calls": 17,
+      "input_tokens": 326714,
+      "cached_tokens": 234368,
+      "cache_write_tokens": 87732,
+      "output_tokens": 19282,
+      "cost_usd": 0.413397,
+      "models_used": {
+        "claude-sonnet-5-6": 15,
+        "claude-haiku-5-5": 2
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-3d5a345f94c2adc8a0eaa102c189c08ad4c0f8e8",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 847.6,
+      "api_calls": 15,
+      "input_tokens": 314569,
+      "cached_tokens": 182182,
+      "cache_write_tokens": 130345,
+      "output_tokens": 16357,
+      "cost_usd": 0.594877,
+      "models_used": {
+        "claude-sonnet-5-6": 12,
+        "claude-opus-5-6": 2,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 506.4,
+      "api_calls": 10,
+      "input_tokens": 163802,
+      "cached_tokens": 84947,
+      "cache_write_tokens": 76394,
+      "output_tokens": 9941,
+      "cost_usd": 0.28784,
+      "models_used": {
+        "claude-sonnet-5-6": 9,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-c1728053367c753688f114ec26e703c8fdeda125",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 169.7,
+      "api_calls": 8,
+      "input_tokens": 112143,
+      "cached_tokens": 92670,
+      "cache_write_tokens": 19455,
+      "output_tokens": 4810,
+      "cost_usd": 0.106138,
+      "models_used": {
+        "claude-sonnet-5-6": 8
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-c188284ff0c094a4ee281afebebd849555ebee59",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 724.4,
+      "api_calls": 11,
+      "input_tokens": 213074,
+      "cached_tokens": 168091,
+      "cache_write_tokens": 43305,
+      "output_tokens": 14403,
+      "cost_usd": 0.257998,
+      "models_used": {
+        "claude-sonnet-5-6": 10,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 429.4,
+      "api_calls": 8,
+      "input_tokens": 244988,
+      "cached_tokens": 152802,
+      "cache_write_tokens": 91257,
+      "output_tokens": 14720,
+      "cost_usd": 0.379432,
+      "models_used": {
+        "claude-sonnet-5-6": 7,
+        "claude-haiku-5-5": 1
+      }
+    },
+    {
+      "task": "instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+      "passed": true,
+      "reward": 1.0,
+      "elapsed_s": 427.7,
+      "api_calls": 8,
+      "input_tokens": 150148,
+      "cached_tokens": 79654,
+      "cache_write_tokens": 68383,
+      "output_tokens": 11201,
+      "cost_usd": 0.279872,
+      "models_used": {
+        "claude-sonnet-5-6": 7,
+        "claude-haiku-5-5": 1
+      }
+    }
+  ]
+}

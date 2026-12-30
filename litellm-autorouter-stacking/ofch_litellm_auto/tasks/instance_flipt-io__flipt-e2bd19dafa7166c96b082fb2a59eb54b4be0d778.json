@@ -1,0 +1,16 @@
+{
+  "task": "instance_flipt-io__flipt-e2bd19dafa7166c96b082fb2a59eb54b4be0d778",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 427.7,
+  "api_calls": 8,
+  "input_tokens": 150148,
+  "cached_tokens": 79654,
+  "cache_write_tokens": 68383,
+  "output_tokens": 11201,
+  "cost_usd": 0.279872,
+  "models_used": {
+    "claude-sonnet-5-6": 7,
+    "claude-haiku-5-5": 1
+  }
+}

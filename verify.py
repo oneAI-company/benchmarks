@@ -126,6 +126,44 @@ def verify_app_bench_run(run_dir: Path, expected_tasks: int = 50) -> None:
     )
 
 
+def verify_litellm_run(run_dir: Path, expected_tasks: int = 19) -> None:
+    summary = json.loads((run_dir / "summary.json").read_text(encoding="utf-8"))
+    tasks_dir = run_dir / "tasks"
+    tasks = summary["tasks"]
+    assert len(tasks) == expected_tasks, f"{run_dir.name}: expected {expected_tasks} tasks, got {len(tasks)}"
+    assert len({t["task"] for t in tasks}) == expected_tasks, f"{run_dir.name}: duplicate task names"
+
+    passed = 0
+    total_cost = 0.0
+    total_in = 0
+    total_cache = 0
+    total_out = 0
+    for t in tasks:
+        rec = json.loads((tasks_dir / f"{t['task']}.json").read_text(encoding="utf-8"))
+        assert bool(rec["passed"]) == bool(t["passed"])
+        assert abs(float(rec["cost_usd"]) - float(t["cost_usd"])) < 1e-5
+        assert int(rec["input_tokens"]) == int(t["input_tokens"])
+        assert int(rec["cached_tokens"]) == int(t["cached_tokens"])
+        assert int(rec["output_tokens"]) == int(t["output_tokens"])
+        if rec["passed"]:
+            passed += 1
+        total_cost += float(rec["cost_usd"])
+        total_in += int(rec["input_tokens"])
+        total_cache += int(rec["cached_tokens"])
+        total_out += int(rec["output_tokens"])
+
+    assert passed == summary["passed"]
+    assert abs(round(total_cost, 4) - summary["total_cost_usd"]) < 1e-3
+    assert total_in == summary["total_input_tokens"]
+    assert total_cache == summary["total_cached_tokens"]
+    assert total_out == summary["total_output_tokens"]
+    print(
+        f"[OK] litellm-autorouter-stacking/{summary['arm']:18s} | {passed}/{expected_tasks} ({summary['pass_rate_pct']}%) | "
+        f"${summary['total_cost_usd']:.2f} (${summary['cost_per_solved_usd']:.3f}/solved) | "
+        f"{summary['total_tokens']/1e6:.2f}M tok | {summary['cache_hit_pct']}% cache | {summary['median_time_s']}s med"
+    )
+
+
 def main() -> int:
     total_runs = 0
     for suite_name, expected_tasks in SUITES:
@@ -139,6 +177,11 @@ def main() -> int:
     if app_dir.is_dir():
         for run_dir in sorted(p for p in app_dir.iterdir() if p.is_dir()):
             verify_app_bench_run(run_dir, 50)
+            total_runs += 1
+    lt_dir = ROOT_DIR / "litellm-autorouter-stacking"
+    if lt_dir.is_dir():
+        for run_dir in sorted(p for p in lt_dir.iterdir() if p.is_dir()):
+            verify_litellm_run(run_dir, 19)
             total_runs += 1
     print(f"\nAll {total_runs} published runs verified cleanly against raw verifier files.")
     return 0

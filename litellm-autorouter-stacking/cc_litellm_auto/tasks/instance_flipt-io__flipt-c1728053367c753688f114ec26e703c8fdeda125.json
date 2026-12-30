@@ -1,0 +1,15 @@
+{
+  "task": "instance_flipt-io__flipt-c1728053367c753688f114ec26e703c8fdeda125",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 388.2,
+  "api_calls": 8,
+  "input_tokens": 225021,
+  "cached_tokens": 204345,
+  "cache_write_tokens": 20660,
+  "output_tokens": 6627,
+  "cost_usd": 0.138387,
+  "models_used": {
+    "claude-sonnet-5-6": 8
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task": "instance_ansible__ansible-d72025be751c894673ba85caa063d835a0ad3a8c-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 553.5,
+  "api_calls": 7,
+  "input_tokens": 155266,
+  "cached_tokens": 111690,
+  "cache_write_tokens": 41718,
+  "output_tokens": 16013,
+  "cost_usd": 0.264503,
+  "models_used": {
+    "claude-sonnet-5-6": 6,
+    "claude-haiku-5-5": 1
+  }
+}

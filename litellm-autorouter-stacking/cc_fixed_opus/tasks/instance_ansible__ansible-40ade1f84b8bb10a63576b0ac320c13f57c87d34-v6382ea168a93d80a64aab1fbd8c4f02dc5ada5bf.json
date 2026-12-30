@@ -1,0 +1,15 @@
+{
+  "task": "instance_ansible__ansible-40ade1f84b8bb10a63576b0ac320c13f57c87d34-v6382ea168a93d80a64aab1fbd8c4f02dc5ada5bf",
+  "passed": true,
+  "reward": 1.0,
+  "elapsed_s": 468.6,
+  "api_calls": 5,
+  "input_tokens": 260163,
+  "cached_tokens": 192872,
+  "cache_write_tokens": 67281,
+  "output_tokens": 38260,
+  "cost_usd": 1.14022,
+  "models_used": {
+    "claude-opus-5-6": 5
+  }
+}
