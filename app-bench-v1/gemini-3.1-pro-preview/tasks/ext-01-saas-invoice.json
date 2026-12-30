@@ -1,0 +1,47 @@
+{
+  "task": "ext-01-saas-invoice",
+  "category": "extraction",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 276,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 8,
+      "fields_total": 8
+    },
+    "total_output_tokens": 599,
+    "latency_ms": 7606.9,
+    "score": 1.0,
+    "output_tokens": 127,
+    "cached_tokens": 0,
+    "thinking_tokens": 472,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00774
+  },
+  "gateway": {
+    "input_tokens": 276,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 8,
+      "fields_total": 8
+    },
+    "total_output_tokens": 539,
+    "latency_ms": 5595.3,
+    "score": 1.0,
+    "output_tokens": 127,
+    "cached_tokens": 0,
+    "thinking_tokens": 412,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00707
+  },
+  "blind_judge_winner": null
+}

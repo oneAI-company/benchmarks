@@ -1,0 +1,41 @@
+{
+  "task": "tool-01-search-orders",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 224,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 150,
+    "latency_ms": 2753.1,
+    "score": 1.0,
+    "output_tokens": 37,
+    "cached_tokens": 0,
+    "thinking_tokens": 113,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00073
+  },
+  "gateway": {
+    "input_tokens": 224,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 37,
+    "latency_ms": 1704.9,
+    "score": 1.0,
+    "output_tokens": 37,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00036
+  },
+  "blind_judge_winner": null
+}

@@ -1,0 +1,47 @@
+{
+  "task": "ext-07-security-alert",
+  "category": "extraction",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 253,
+    "grade": {
+      "passed": false,
+      "score": 0.857,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 7
+    },
+    "total_output_tokens": 591,
+    "latency_ms": 5844.3,
+    "score": 0.857,
+    "output_tokens": 80,
+    "cached_tokens": 0,
+    "thinking_tokens": 511,
+    "passed": false,
+    "ok": true,
+    "cost_usd": 0.00962
+  },
+  "gateway": {
+    "input_tokens": 253,
+    "grade": {
+      "passed": false,
+      "score": 0.857,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 7
+    },
+    "total_output_tokens": 526,
+    "latency_ms": 6089.2,
+    "score": 0.857,
+    "output_tokens": 80,
+    "cached_tokens": 0,
+    "thinking_tokens": 446,
+    "passed": false,
+    "ok": true,
+    "cost_usd": 0.0087
+  },
+  "blind_judge_winner": null
+}

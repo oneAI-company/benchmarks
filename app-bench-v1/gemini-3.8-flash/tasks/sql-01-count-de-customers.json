@@ -1,0 +1,45 @@
+{
+  "task": "sql-01-count-de-customers",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 106,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 71,
+    "latency_ms": 2527.3,
+    "score": 1.0,
+    "output_tokens": 11,
+    "cached_tokens": 0,
+    "thinking_tokens": 60,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00035
+  },
+  "gateway": {
+    "input_tokens": 106,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 11,
+    "latency_ms": 2156.5,
+    "score": 1.0,
+    "output_tokens": 11,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00017
+  },
+  "blind_judge_winner": null
+}

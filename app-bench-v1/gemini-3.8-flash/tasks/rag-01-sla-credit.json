@@ -1,0 +1,45 @@
+{
+  "task": "rag-01-sla-credit",
+  "category": "rag",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 545,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 380,
+    "latency_ms": 3972.1,
+    "score": 1.0,
+    "output_tokens": 50,
+    "cached_tokens": 0,
+    "thinking_tokens": 330,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00183
+  },
+  "gateway": {
+    "input_tokens": 545,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 255,
+    "latency_ms": 3275.2,
+    "score": 1.0,
+    "output_tokens": 71,
+    "cached_tokens": 0,
+    "thinking_tokens": 184,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00141
+  },
+  "blind_judge_winner": null
+}

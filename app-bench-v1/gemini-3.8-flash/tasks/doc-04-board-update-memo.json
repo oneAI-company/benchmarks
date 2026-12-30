@@ -1,0 +1,51 @@
+{
+  "task": "doc-04-board-update-memo",
+  "category": "doc_creation",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 111,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 303,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1421,
+    "latency_ms": 18376.0,
+    "score": 1.0,
+    "output_tokens": 533,
+    "cached_tokens": 0,
+    "thinking_tokens": 888,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00541
+  },
+  "gateway": {
+    "input_tokens": 111,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 276,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 521,
+    "latency_ms": 8589.9,
+    "score": 1.0,
+    "output_tokens": 521,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00209
+  },
+  "blind_judge_winner": "direct"
+}

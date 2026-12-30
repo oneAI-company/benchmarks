@@ -1,0 +1,41 @@
+{
+  "task": "rag-10-unanswerable-401k",
+  "category": "rag",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 351,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 308,
+    "latency_ms": 4737.9,
+    "score": 1.0,
+    "output_tokens": 6,
+    "cached_tokens": 0,
+    "thinking_tokens": 302,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00567
+  },
+  "gateway": {
+    "input_tokens": 351,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 321,
+    "latency_ms": 5041.2,
+    "score": 1.0,
+    "output_tokens": 5,
+    "cached_tokens": 0,
+    "thinking_tokens": 316,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00592
+  },
+  "blind_judge_winner": null
+}

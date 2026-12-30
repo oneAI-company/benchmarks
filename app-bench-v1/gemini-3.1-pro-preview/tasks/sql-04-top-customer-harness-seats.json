@@ -1,0 +1,45 @@
+{
+  "task": "sql-04-top-customer-harness-seats",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 119,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 377,
+    "latency_ms": 4892.0,
+    "score": 1.0,
+    "output_tokens": 82,
+    "cached_tokens": 0,
+    "thinking_tokens": 295,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00476
+  },
+  "gateway": {
+    "input_tokens": 119,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 1,
+      "exp_rows": 1
+    },
+    "total_output_tokens": 407,
+    "latency_ms": 5955.3,
+    "score": 1.0,
+    "output_tokens": 83,
+    "cached_tokens": 0,
+    "thinking_tokens": 324,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00517
+  },
+  "blind_judge_winner": null
+}

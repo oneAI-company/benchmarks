@@ -1,0 +1,51 @@
+{
+  "task": "doc-05-migration-guide",
+  "category": "doc_creation",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 106,
+    "grade": {
+      "passed": false,
+      "score": 0.857,
+      "words": 312,
+      "terms_matched": 4,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 8738,
+    "latency_ms": 61041.8,
+    "score": 0.857,
+    "output_tokens": 1000,
+    "cached_tokens": 0,
+    "thinking_tokens": 7738,
+    "passed": false,
+    "ok": true,
+    "cost_usd": 0.13139
+  },
+  "gateway": {
+    "input_tokens": 106,
+    "grade": {
+      "passed": false,
+      "score": 0.857,
+      "words": 244,
+      "terms_matched": 4,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2569,
+    "latency_ms": 25475.9,
+    "score": 0.857,
+    "output_tokens": 629,
+    "cached_tokens": 0,
+    "thinking_tokens": 1940,
+    "passed": false,
+    "ok": true,
+    "cost_usd": 0.0389
+  },
+  "blind_judge_winner": "gateway"
+}

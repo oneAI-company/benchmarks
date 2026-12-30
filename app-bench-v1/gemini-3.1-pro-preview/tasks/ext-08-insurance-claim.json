@@ -1,0 +1,47 @@
+{
+  "task": "ext-08-insurance-claim",
+  "category": "extraction",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 613,
+    "latency_ms": 6541.9,
+    "score": 1.0,
+    "output_tokens": 87,
+    "cached_tokens": 0,
+    "thinking_tokens": 526,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00766
+  },
+  "gateway": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 461,
+    "latency_ms": 6338.2,
+    "score": 1.0,
+    "output_tokens": 87,
+    "cached_tokens": 0,
+    "thinking_tokens": 374,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00589
+  },
+  "blind_judge_winner": null
+}

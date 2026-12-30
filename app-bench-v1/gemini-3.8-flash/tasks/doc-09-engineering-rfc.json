@@ -1,0 +1,51 @@
+{
+  "task": "doc-09-engineering-rfc",
+  "category": "doc_creation",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 91,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 384,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1768,
+    "latency_ms": 17498.4,
+    "score": 1.0,
+    "output_tokens": 759,
+    "cached_tokens": 0,
+    "thinking_tokens": 1009,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0067
+  },
+  "gateway": {
+    "input_tokens": 91,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 379,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 682,
+    "latency_ms": 9558.5,
+    "score": 1.0,
+    "output_tokens": 682,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00268
+  },
+  "blind_judge_winner": "direct"
+}

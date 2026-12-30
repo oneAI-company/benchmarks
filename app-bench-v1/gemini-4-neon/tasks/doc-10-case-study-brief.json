@@ -1,0 +1,51 @@
+{
+  "task": "doc-10-case-study-brief",
+  "category": "doc_creation",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 173,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 269,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 4932,
+    "latency_ms": 53504.9,
+    "score": 1.0,
+    "output_tokens": 458,
+    "cached_tokens": 0,
+    "thinking_tokens": 4474,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0745
+  },
+  "gateway": {
+    "input_tokens": 173,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 246,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2959,
+    "latency_ms": 33025.4,
+    "score": 1.0,
+    "output_tokens": 404,
+    "cached_tokens": 0,
+    "thinking_tokens": 2555,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.04495
+  },
+  "blind_judge_winner": "direct"
+}

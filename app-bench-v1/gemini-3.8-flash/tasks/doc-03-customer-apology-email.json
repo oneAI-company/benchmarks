@@ -1,0 +1,51 @@
+{
+  "task": "doc-03-customer-apology-email",
+  "category": "doc_creation",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 90,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 185,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1280,
+    "latency_ms": 11038.3,
+    "score": 1.0,
+    "output_tokens": 238,
+    "cached_tokens": 0,
+    "thinking_tokens": 1042,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00487
+  },
+  "gateway": {
+    "input_tokens": 90,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 181,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 948,
+    "latency_ms": 9359.5,
+    "score": 1.0,
+    "output_tokens": 238,
+    "cached_tokens": 0,
+    "thinking_tokens": 710,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00367
+  },
+  "blind_judge_winner": "tie"
+}

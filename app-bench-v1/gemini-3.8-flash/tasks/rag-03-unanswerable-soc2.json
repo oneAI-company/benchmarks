@@ -1,0 +1,41 @@
+{
+  "task": "rag-03-unanswerable-soc2",
+  "category": "rag",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 527,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 168,
+    "latency_ms": 4219.6,
+    "score": 1.0,
+    "output_tokens": 6,
+    "cached_tokens": 0,
+    "thinking_tokens": 162,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00103
+  },
+  "gateway": {
+    "input_tokens": 527,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 6,
+    "latency_ms": 2223.2,
+    "score": 1.0,
+    "output_tokens": 6,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00047
+  },
+  "blind_judge_winner": null
+}

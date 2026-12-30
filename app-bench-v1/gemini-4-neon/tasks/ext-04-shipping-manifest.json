@@ -1,0 +1,47 @@
+{
+  "task": "ext-04-shipping-manifest",
+  "category": "extraction",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 247,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 663,
+    "latency_ms": 5883.1,
+    "score": 1.0,
+    "output_tokens": 71,
+    "cached_tokens": 0,
+    "thinking_tokens": 592,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01069
+  },
+  "gateway": {
+    "input_tokens": 247,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 317,
+    "latency_ms": 5002.6,
+    "score": 1.0,
+    "output_tokens": 71,
+    "cached_tokens": 0,
+    "thinking_tokens": 246,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00555
+  },
+  "blind_judge_winner": null
+}

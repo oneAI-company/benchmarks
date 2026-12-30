@@ -1,0 +1,45 @@
+{
+  "task": "rag-04-cli-vs-app-limits",
+  "category": "rag",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 526,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 595,
+    "latency_ms": 6465.3,
+    "score": 1.0,
+    "output_tokens": 87,
+    "cached_tokens": 0,
+    "thinking_tokens": 508,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00819
+  },
+  "gateway": {
+    "input_tokens": 526,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "hits": 3,
+      "total": 3
+    },
+    "total_output_tokens": 426,
+    "latency_ms": 5996.5,
+    "score": 1.0,
+    "output_tokens": 87,
+    "cached_tokens": 0,
+    "thinking_tokens": 339,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00621
+  },
+  "blind_judge_winner": null
+}

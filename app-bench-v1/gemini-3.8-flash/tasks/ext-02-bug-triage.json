@@ -1,0 +1,47 @@
+{
+  "task": "ext-02-bug-triage",
+  "category": "extraction",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 156,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 728,
+    "latency_ms": 5007.3,
+    "score": 1.0,
+    "output_tokens": 59,
+    "cached_tokens": 0,
+    "thinking_tokens": 669,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00285
+  },
+  "gateway": {
+    "input_tokens": 156,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 7,
+      "fields_total": 7
+    },
+    "total_output_tokens": 88,
+    "latency_ms": 2957.1,
+    "score": 1.0,
+    "output_tokens": 88,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.0005
+  },
+  "blind_judge_winner": null
+}

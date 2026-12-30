@@ -1,0 +1,41 @@
+{
+  "task": "tool-02-issue-refund",
+  "category": "tools_sql",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 232,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 142,
+    "latency_ms": 2499.9,
+    "score": 1.0,
+    "output_tokens": 44,
+    "cached_tokens": 0,
+    "thinking_tokens": 98,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00071
+  },
+  "gateway": {
+    "input_tokens": 232,
+    "grade": {
+      "passed": true,
+      "score": 1.0
+    },
+    "total_output_tokens": 44,
+    "latency_ms": 2805.5,
+    "score": 1.0,
+    "output_tokens": 44,
+    "cached_tokens": 0,
+    "thinking_tokens": 0,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00039
+  },
+  "blind_judge_winner": null
+}

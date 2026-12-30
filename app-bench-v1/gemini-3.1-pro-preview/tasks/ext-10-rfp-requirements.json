@@ -1,0 +1,47 @@
+{
+  "task": "ext-10-rfp-requirements",
+  "category": "extraction",
+  "order": [
+    "gateway",
+    "direct"
+  ],
+  "direct": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 756,
+    "latency_ms": 8084.4,
+    "score": 1.0,
+    "output_tokens": 100,
+    "cached_tokens": 0,
+    "thinking_tokens": 656,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00938
+  },
+  "gateway": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "valid_json": true,
+      "fields_matched": 6,
+      "fields_total": 6
+    },
+    "total_output_tokens": 553,
+    "latency_ms": 7065.2,
+    "score": 1.0,
+    "output_tokens": 100,
+    "cached_tokens": 0,
+    "thinking_tokens": 453,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.00699
+  },
+  "blind_judge_winner": null
+}

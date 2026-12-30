@@ -85,6 +85,47 @@ def verify_run(run_dir: Path, expected_tasks: int) -> None:
     )
 
 
+def verify_app_bench_run(run_dir: Path, expected_tasks: int = 50) -> None:
+    summary = json.loads((run_dir / "summary.json").read_text(encoding="utf-8"))
+    tasks_dir = run_dir / "tasks"
+    tasks = summary["tasks"]
+    assert len(tasks) == expected_tasks, f"{run_dir.name}: expected {expected_tasks} tasks, got {len(tasks)}"
+    assert len({t["task"] for t in tasks}) == expected_tasks, f"{run_dir.name}: duplicate task names"
+
+    d_pass = g_pass = 0
+    d_cost = g_cost = 0.0
+    d_think = g_think = 0
+    for t in tasks:
+        rec = json.loads((tasks_dir / f"{t['task']}.json").read_text(encoding="utf-8"))
+        d = rec["direct"]
+        g = rec["gateway"]
+        assert bool(d["passed"]) == bool(t["direct_passed"])
+        assert bool(g["passed"]) == bool(t["gateway_passed"])
+        assert abs(float(d["cost_usd"]) - float(t["direct_cost_usd"])) < 1e-5
+        assert abs(float(g["cost_usd"]) - float(t["gateway_cost_usd"])) < 1e-5
+        assert int(d["thinking_tokens"]) == int(t["direct_thinking_tokens"])
+        assert int(g["thinking_tokens"]) == int(t["gateway_thinking_tokens"])
+        if d["passed"]:
+            d_pass += 1
+        if g["passed"]:
+            g_pass += 1
+        d_cost += float(d["cost_usd"])
+        g_cost += float(g["cost_usd"])
+        d_think += int(d["thinking_tokens"])
+        g_think += int(g["thinking_tokens"])
+
+    ov = summary["overall"]
+    assert d_pass == ov["direct_passed"] and g_pass == ov["gateway_passed"]
+    assert abs(round(d_cost, 5) - ov["direct_cost_usd"]) < 1e-3
+    assert abs(round(g_cost, 5) - ov["gateway_cost_usd"]) < 1e-3
+    assert d_think == ov["direct_thinking_tokens"] and g_think == ov["gateway_thinking_tokens"]
+    print(
+        f"[OK] app-bench-v1/{summary['model']:26s} | D={d_pass}/{expected_tasks} G={g_pass}/{expected_tasks} | "
+        f"${ov['direct_cost_usd']:.4f} -> ${ov['gateway_cost_usd']:.4f} ({ov['cost_delta_pct']}%) | "
+        f"think {ov['thinking_delta_pct']}% | lat {ov['latency_delta_pct']}%"
+    )
+
+
 def main() -> int:
     total_runs = 0
     for suite_name, expected_tasks in SUITES:
@@ -94,7 +135,12 @@ def main() -> int:
         for run_dir in sorted(p for p in suite_dir.iterdir() if p.is_dir()):
             verify_run(run_dir, expected_tasks)
             total_runs += 1
-    print(f"\nAll {total_runs} published runs verified cleanly against raw Harbor verifier files.")
+    app_dir = ROOT_DIR / "app-bench-v1"
+    if app_dir.is_dir():
+        for run_dir in sorted(p for p in app_dir.iterdir() if p.is_dir()):
+            verify_app_bench_run(run_dir, 50)
+            total_runs += 1
+    print(f"\nAll {total_runs} published runs verified cleanly against raw verifier files.")
     return 0
 
 

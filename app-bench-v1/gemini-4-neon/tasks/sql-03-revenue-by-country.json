@@ -1,0 +1,45 @@
+{
+  "task": "sql-03-revenue-by-country",
+  "category": "tools_sql",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 160,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 3,
+      "exp_rows": 3
+    },
+    "total_output_tokens": 1479,
+    "latency_ms": 19937.4,
+    "score": 1.0,
+    "output_tokens": 110,
+    "cached_tokens": 0,
+    "thinking_tokens": 1369,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.02267
+  },
+  "gateway": {
+    "input_tokens": 160,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "got_rows": 3,
+      "exp_rows": 3
+    },
+    "total_output_tokens": 825,
+    "latency_ms": 15718.7,
+    "score": 1.0,
+    "output_tokens": 94,
+    "cached_tokens": 0,
+    "thinking_tokens": 731,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.01291
+  },
+  "blind_judge_winner": null
+}

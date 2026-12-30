@@ -4,8 +4,19 @@ Public, independently verifiable Harbor evaluation receipts across:
 
 1. **Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1@latest`)** — All **89 official tasks** (`445` task receipts across 5 full runs: `One AI v0.4`, `One AI v0.5`, `Claude Code`, `Antigravity CLI`).
 2. **SWE-bench Pro V2 (`ScaleAI/SWE-bench_Pro`, complete `v2/hard51_ids.txt` — all 51 tasks)** — **255 task receipts** across 5 same-model (`Claude Opus 5.5`) arms: `One AI Harness v0.5`, `Pi v1.12.0`, `Claude Code + One AI Drop-in Gateway`, `OpenCode V2 v2.6.7`, and raw `Claude Code`.
+3. **App-Bench v1 (`app-bench-v1/`)** — **150 paired A/B task receipts** (`492` live API calls across 3 frontier models: `gemini-3.8-flash`, `gemini-4-neon`, `gemini-3.1-pro-preview`) testing **One AI Company Gateway** on production AI app workloads (RAG, 5-turn chat, JSON extraction, document creation, function calling & SQL).
 
-Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)**
+Live interactive charts and analysis: **[oneai.company/benchmark](https://oneai.company/benchmark)** · App Gateway: **[oneai.company/gateway](https://oneai.company/gateway)**
+
+## App-Bench v1 · Production AI App Gateway (50 Tasks × 3 Models · 492 Live A/B Calls)
+
+Direct Vertex AI vs. **One AI Company Gateway** with zero prompt edits, zero model downgrades, and all-in Gateway cost (including routing overhead). Full per-category breakdown and 150 per-task receipts in [`app-bench-v1/`](app-bench-v1/README.md):
+
+| Model | Pass (Direct → Gateway) | Avg Score | Direct Cost | Gateway Cost | Net Cost Delta | Thinking Tokens | Median Latency | Blind Judge (n=18) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **`gemini-3.8-flash`** | 46/50 → 45/50 | 98.2% → **98.5%** | $0.2424 | **$0.1011** | **−58.3%** | **−94.6%** | **−42.5%** | 2W / 11T / 5L |
+| **`gemini-4-neon`** | 48/50 → 47/50 | 99.4% → 99.1% | $1.6001 | **$0.9623** | **−39.9%** | **−47.6%** | **−51.9%** | **4W / 11T / 3L** |
+| **`gemini-3.1-pro-preview`** | 43/50 → **44/50** | 97.9% → 97.6% | $0.9218 | **$0.6721** | **−27.1%** | **−35.2%** | **−11.7%** | 3W / 8T / 7L |
 
 ## SWE-bench Pro V2 · Complete 5-Way `HARD-51` (`Claude Opus 5.5`, All 51 Tasks)
 

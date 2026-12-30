@@ -1,0 +1,51 @@
+{
+  "task": "doc-07-security-questionnaire",
+  "category": "doc_creation",
+  "order": [
+    "direct",
+    "gateway"
+  ],
+  "direct": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 255,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 2725,
+    "latency_ms": 29399.8,
+    "score": 1.0,
+    "output_tokens": 353,
+    "cached_tokens": 0,
+    "thinking_tokens": 2372,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.04133
+  },
+  "gateway": {
+    "input_tokens": 153,
+    "grade": {
+      "passed": true,
+      "score": 1.0,
+      "words": 272,
+      "terms_matched": 5,
+      "terms_total": 5,
+      "len_ok": true,
+      "has_placeholder": false
+    },
+    "total_output_tokens": 1301,
+    "latency_ms": 12318.7,
+    "score": 1.0,
+    "output_tokens": 388,
+    "cached_tokens": 0,
+    "thinking_tokens": 913,
+    "passed": true,
+    "ok": true,
+    "cost_usd": 0.02002
+  },
+  "blind_judge_winner": "tie"
+}
